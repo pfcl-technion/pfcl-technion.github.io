@@ -8,6 +8,8 @@ vendor/
 .bundle/
 node_modules/
 /external/
+/assets/images/teasers/
+/_data/generated/teasers.json
 .DS_Store
 *.log
 .claude/

@@ -519,6 +519,27 @@ html:not(.has-showcase-js) .showcase-slide:first-child .showcase-category-ribbon
   width: 100%;
 }
 
+// Paper first pages: one fills the frame, two share it.
+.showcase-papers {
+  background: #ffffff;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  height: 100%;
+  padding: 3.5rem 1.25rem 0 2.25rem; // Keeps titles clear of the emblem that overlaps the corner.
+}
+
+.showcase-paper-img {
+  background: #ffffff;
+  display: block;
+  flex: 1 1 0;
+  min-height: 0;
+  object-fit: cover;
+  object-position: top;
+  width: 100%;
+}
+
 .showcase-visual-img {
   display: block;
   height: 100%;

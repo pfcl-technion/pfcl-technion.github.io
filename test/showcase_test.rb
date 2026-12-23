@@ -107,8 +107,14 @@ class ShowcaseTest < Minitest::Test
 
   def test_showcase_projects_can_be_switched_off
     content = File.read(@page_path)
-    assert_match(/^show_projects: (true|false)$/, content, "showcase.md must say whether projects are shown")
+    assert_match(/^show_projects: (true|false)\r?$/, content, "showcase.md must say whether projects are shown")
     assert_includes content, "{% unless page.show_projects %}{% assign all_projects = empty_array %}{% endunless %}"
+  end
+
+  def test_showcase_shows_paper_pages_and_falls_back_to_the_logo
+    content = File.read(@page_path)
+    assert_match(/\{% if paper_imgs\.size > 0 %\}.*?showcase-paper-img.*?\{% else %\}.*?hero_img/m, content,
+                 "papers show their first page; without one the slide keeps the picture or logo")
   end
 
   def test_showcase_names_the_poster_and_keeps_tags_above_the_title

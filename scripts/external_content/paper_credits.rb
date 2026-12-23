@@ -9,7 +9,7 @@ module PFCL
 
       def initialize(credits)
         @credits = credits
-        @by_title = credits.to_h { |credit| [title_key(credit.fetch("title")), credit] }
+        @by_title = credits.to_h { |credit| [self.class.title_key(credit.fetch("title")), credit] }
       end
 
       # Returns [{ "title" => title as quoted in the post, "authors" => [...] }]; unknown papers are left out.
@@ -19,10 +19,19 @@ module PFCL
 
         titles = text.scan(QUOTED_TITLE).flatten
         titles.filter_map do |title|
-          credit = @by_title[title_key(title)]
+          credit = find(title)
           credit ||= linked_credit(update) if titles.one?
           { "title" => title, "authors" => credit.fetch("authors") } if credit
         end
+      end
+
+      # The bibliography entry for a paper title, or nil.
+      def find(title)
+        @by_title[self.class.title_key(title)]
+      end
+
+      def self.title_key(title)
+        title.downcase.gsub("ρ", "rho").gsub(/[^[:alnum:]]/, "")
       end
 
       private
@@ -34,10 +43,6 @@ module PFCL
             links.any? { |link| link.match?(%r{/#{Regexp.escape(identifier)}(?:v\d+)?(?:\.pdf)?/?\z}) }
           end
         end
-      end
-
-      def title_key(title)
-        title.downcase.gsub("ρ", "rho").gsub(/[^[:alnum:]]/, "")
       end
     end
   end

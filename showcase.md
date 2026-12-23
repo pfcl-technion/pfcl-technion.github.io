@@ -86,6 +86,18 @@ show_projects: false
     {% include showcase_fallback_logo.html lab_id=item.lab_id %}
     {% assign hero_img = own_img | default: fallback_logo %}
 
+    {% comment %} First pages of the papers in this item, made by scripts/render_paper_teasers.rb. {% endcomment %}
+    {% assign paper_imgs = empty_array %}
+    {% unless own_img %}
+      {% assign teasers = site.data.generated.teasers %}
+      {% if item.publication_id and teasers[item.title] %}
+        {% assign paper_imgs = paper_imgs | push: teasers[item.title] %}
+      {% endif %}
+      {% for paper in item.papers %}
+        {% if teasers[paper.title] and paper_imgs.size < 2 %}{% assign paper_imgs = paper_imgs | push: teasers[paper.title] %}{% endif %}
+      {% endfor %}
+    {% endunless %}
+
     <article class="showcase-slide" data-category="{% if is_pub %}RESEARCH PUBLICATION{% else %}LAB NEWS{% endif %}" data-accent="{% if is_pub %}cyan{% else %}amber{% endif %}">
       <div class="showcase-hero-layer">
         <img src="{{ hero_img | escape }}" alt="" class="showcase-hero-bg" loading="lazy">
@@ -125,7 +137,15 @@ show_projects: false
 
         <div class="showcase-slide-visual">
           <div class="showcase-visual-frame">
-            <img src="{{ hero_img | escape }}" alt="{{ item.title | escape }}" class="showcase-visual-img{% unless own_img %} is-logo{% endunless %}" loading="lazy">
+            {% if paper_imgs.size > 0 %}
+              <div class="showcase-papers">
+                {% for paper_img in paper_imgs %}
+                  <img src="{{ paper_img | escape }}" alt="First page of the paper" class="showcase-paper-img" loading="lazy">
+                {% endfor %}
+              </div>
+            {% else %}
+              <img src="{{ hero_img | escape }}" alt="{{ item.title | escape }}" class="showcase-visual-img{% unless own_img %} is-logo{% endunless %}" loading="lazy">
+            {% endif %}
           </div>
         </div>
       </div>

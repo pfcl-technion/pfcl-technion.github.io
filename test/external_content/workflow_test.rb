@@ -56,6 +56,15 @@ class ExternalContentWorkflowTest < Minitest::Test
     assert_includes @workflow, "--output-dir _data/generated"
   end
 
+  def test_paper_teasers_are_optional_and_run_between_sync_and_build
+    block = step_block("Render paper teasers")
+
+    assert_includes block, "continue-on-error: true"
+    teasers = @workflow.index("scripts/render_paper_teasers.rb")
+    assert_operator teasers, :>, @workflow.index("scripts/sync_external_content.rb")
+    assert_operator teasers, :<, @workflow.index("jekyll build --trace")
+  end
+
   def test_captures_source_revisions_on_the_runner_and_passes_them_to_the_container
     block = step_block("Capture source revisions")
 

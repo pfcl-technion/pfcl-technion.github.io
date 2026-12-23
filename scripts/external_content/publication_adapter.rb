@@ -47,7 +47,8 @@ module PFCL
       end
 
       # Title and authors of every paper, including preprints and accepted work that `records` leaves out.
-      # Used only to credit authors when a news post quotes the paper.
+      # Used to credit authors when a news post quotes the paper, and to picture its first page.
+      # The PDF address is for building only; it is never written to the generated catalogs.
       def credits
         entries.filter_map do |entry|
           next if THESIS_TYPES.include?(entry.type) || text(entry[:title]).to_s.empty? || text(entry[:author]).to_s.empty?
@@ -56,7 +57,8 @@ module PFCL
             "title" => text(entry[:title]),
             "authors" => normalized_authors(entry),
             "doi" => normalized_doi(entry),
-            "arxiv" => normalized_arxiv(entry)
+            "arxiv" => normalized_arxiv(entry),
+            "pdf_url" => pdf_url(entry)
           }
         end
       end
@@ -245,6 +247,15 @@ module PFCL
         return "https://arxiv.org/abs/#{arxiv}" if arxiv
 
         @source.publications_url || @source.site_url
+      end
+
+      def pdf_url(entry)
+        value = text(entry[:pdf]).to_s
+        value = "#{@source.site_url}#{value}" if value.start_with?("/")
+        return value.sub(/\Ahttp:/i, "https:") if value.match?(%r{\Ahttps?://}i)
+
+        arxiv = normalized_arxiv(entry)
+        "https://arxiv.org/pdf/#{arxiv}" if arxiv
       end
 
       def safe_external_url(value)

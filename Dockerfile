@@ -1,7 +1,7 @@
 FROM ruby:3.3-slim-bookworm
 
 RUN apt-get update -qq \
-    && apt-get install -y --no-install-recommends build-essential git \
+    && apt-get install -y --no-install-recommends build-essential git poppler-utils \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /site
