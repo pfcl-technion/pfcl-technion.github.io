@@ -2,6 +2,8 @@
 layout: showcase
 title: PFCL Laboratory Showcase
 permalink: /showcase/
+# Set to true to show the available student projects again.
+show_projects: false
 ---
 
 <div id="showcase-slider" class="showcase-slider">
@@ -14,6 +16,7 @@ permalink: /showcase/
   {% assign native_projects = site.projects | where: 'published', true | where: 'recruitment_status', 'available' | where_exp: 'p', 'p.external != true' | sort: 'order' %}
   {% assign generated_projects = site.data.generated.projects | default: empty_array | where: 'recruitment_status', 'available' | sort_natural: 'title' %}
   {% assign all_projects = native_projects | concat: generated_projects %}
+  {% unless page.show_projects %}{% assign all_projects = empty_array %}{% endunless %}
 
   {% for project in all_projects %}
     {% assign own_img = project.thumbnail | default: project.image | default: nil %}
