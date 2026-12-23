@@ -98,7 +98,11 @@ permalink: /showcase/
           {% assign title_text = item.title | strip | downcase %}
           {% assign excerpt_text = item.excerpt | strip | downcase %}
           {% if title_text == excerpt_text %}
-            <h2 class="showcase-title is-full">{{ item.title }}</h2>
+            {% if title_text.size > 140 %}
+              <h2 class="showcase-title is-full is-long">{% include showcase_long_text.html text=item.title %}</h2>
+            {% else %}
+              <h2 class="showcase-title is-full">{{ item.title }}</h2>
+            {% endif %}
           {% else %}
             <h2 class="showcase-title">{{ item.title }}</h2>
 

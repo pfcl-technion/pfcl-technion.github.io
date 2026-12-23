@@ -435,6 +435,28 @@ html:not(.has-showcase-js) .showcase-slide:first-child .showcase-category-ribbon
   overflow: visible;
 }
 
+// Long texts: quiet connecting words, with each paper title as its own bold block.
+.showcase-title.is-long {
+  color: #cbd5e1;
+  font-size: 2.2rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.showcase-quote {
+  color: #ffffff;
+  display: block;
+  font-weight: 700;
+  margin: 0.45em 0;
+}
+
+@media (min-height: 1300px) {
+  .showcase-title.is-long {
+    font-size: 3.2rem;
+    line-height: 1.45;
+  }
+}
+
 // Shorter screens: raise that text so the longest one clears the QR box.
 @media (max-height: 1299px) {
   .showcase-title.is-full {

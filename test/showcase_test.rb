@@ -101,7 +101,7 @@ class ShowcaseTest < Minitest::Test
 
   def test_showcase_shows_a_repeated_excerpt_only_once
     content = File.read(@page_path)
-    assert_match(/\{% if title_text == excerpt_text %\}\s*<h2 class="showcase-title is-full">\{\{ item\.title \}\}<\/h2>\s*\{% else %\}/, content,
+    assert_match(/\{% if title_text == excerpt_text %\}.*?<h2 class="showcase-title is-full">\{\{ item\.title \}\}<\/h2>\s*\{% endif %\}\s*\{% else %\}/m, content,
                  "news whose excerpt repeats the title must show that text once, in full")
   end
 
