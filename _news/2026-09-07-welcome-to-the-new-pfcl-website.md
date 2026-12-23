@@ -7,7 +7,7 @@ excerpt: "[To be updated: one-sentence announcement of the new PFCL website.]"
 canonical_url: /news/
 source_name: PFCL
 featured: false
-show_on_showcase: true
+show_on_showcase: false
 ---
 
 [To be updated: welcome news item — replace or delete in the content phase.]
