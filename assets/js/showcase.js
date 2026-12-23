@@ -76,9 +76,8 @@
     const elapsed = Date.now() - startTime;
     if (elapsed >= DURATION_MS) {
       nextSlide();
-    } else {
-      animationFrameId = requestAnimationFrame(tick);
     }
+    animationFrameId = requestAnimationFrame(tick);
   }
 
   // Key navigation

@@ -85,6 +85,13 @@ class ShowcaseTest < Minitest::Test
     refute_includes content, "showcase-progress", "showcase.js must NOT control progress bar"
   end
 
+  def test_showcase_js_keeps_rotating_after_a_slide_change
+    skip unless File.exist?(@script_path)
+    content = File.read(@script_path)
+    assert_match(/nextSlide\(\);\s*\}\s*animationFrameId = requestAnimationFrame\(tick\);/, content,
+                 "tick() must schedule the next frame after changing slides, or rotation stops after one change")
+  end
+
   def test_showcase_styles_match_site_typography
     skip unless File.exist?(@style_path)
     content = File.read(@style_path)
