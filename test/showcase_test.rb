@@ -92,6 +92,13 @@ class ShowcaseTest < Minitest::Test
                  "tick() must schedule the next frame after changing slides, or rotation stops after one change")
   end
 
+  def test_showcase_items_without_pictures_show_their_group_logo
+    content = File.read(@page_path)
+    refute_includes content, "drone2.jpg", "showcase.md must not use an unrelated photo as a stand-in"
+    assert_equal 2, content.scan("include showcase_fallback_logo.html").size, "projects and news must both fall back to the group logo"
+    assert_equal 2, content.scan("{% unless own_img %} is-logo{% endunless %}").size, "stand-in logos must be shown uncropped"
+  end
+
   def test_showcase_styles_match_site_typography
     skip unless File.exist?(@style_path)
     content = File.read(@style_path)

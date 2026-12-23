@@ -1,0 +1,3 @@
+{%- comment -%} Sets fallback_logo: the research group's own logo, or the PFCL emblem. {%- endcomment -%}
+{%- assign fallback_group = site.labs | where: 'slug', include.lab_id | first -%}
+{%- assign fallback_logo = fallback_group.logo | default: '/assets/images/PFCL-1_edited.png' -%}

@@ -16,7 +16,9 @@ permalink: /showcase/
   {% assign all_projects = native_projects | concat: generated_projects %}
 
   {% for project in all_projects %}
-    {% assign hero_img = project.thumbnail | default: project.image | default: '/assets/images/drone2.jpg' %}
+    {% assign own_img = project.thumbnail | default: project.image | default: nil %}
+    {% include showcase_fallback_logo.html lab_id=project.lab_id %}
+    {% assign hero_img = own_img | default: fallback_logo %}
 
     <article class="showcase-slide" data-category="STUDENT PROJECT" data-accent="emerald">
       <div class="showcase-hero-layer">
@@ -54,7 +56,7 @@ permalink: /showcase/
 
         <div class="showcase-slide-visual">
           <div class="showcase-visual-frame">
-            <img src="{{ hero_img | escape }}" alt="{{ project.title | escape }}" class="showcase-visual-img" loading="lazy">
+            <img src="{{ hero_img | escape }}" alt="{{ project.title | escape }}" class="showcase-visual-img{% unless own_img %} is-logo{% endunless %}" loading="lazy">
           </div>
         </div>
       </div>
@@ -74,13 +76,9 @@ permalink: /showcase/
       {% assign is_pub = true %}
     {% endif %}
 
-    {% assign fallback_hero = '/assets/images/drone2.jpg' %}
-    {% if item.lab_id == 'anpl' %}
-      {% assign fallback_hero = '/assets/images/drone2.jpg' %}
-    {% elsif item.lab_id == 'connect' %}
-      {% assign fallback_hero = '/assets/images/PFCL-1.png' %}
-    {% endif %}
-    {% assign hero_img = item.image | default: fallback_hero %}
+    {% assign own_img = item.image | default: nil %}
+    {% include showcase_fallback_logo.html lab_id=item.lab_id %}
+    {% assign hero_img = own_img | default: fallback_logo %}
 
     <article class="showcase-slide" data-category="{% if is_pub %}RESEARCH PUBLICATION{% else %}LAB NEWS{% endif %}" data-accent="{% if is_pub %}cyan{% else %}amber{% endif %}">
       <div class="showcase-hero-layer">
@@ -108,7 +106,7 @@ permalink: /showcase/
 
         <div class="showcase-slide-visual">
           <div class="showcase-visual-frame">
-            <img src="{{ hero_img | escape }}" alt="{{ item.title | escape }}" class="showcase-visual-img" loading="lazy">
+            <img src="{{ hero_img | escape }}" alt="{{ item.title | escape }}" class="showcase-visual-img{% unless own_img %} is-logo{% endunless %}" loading="lazy">
           </div>
         </div>
       </div>

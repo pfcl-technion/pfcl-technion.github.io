@@ -327,6 +327,7 @@ html:not(.has-showcase-js) .showcase-slide:first-child .showcase-category-ribbon
   display: -webkit-box;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
+  flex-shrink: 0;
   font-size: 2.75rem;
   font-weight: 700;
   line-height: 1.25;
@@ -348,6 +349,23 @@ html:not(.has-showcase-js) .showcase-slide:first-child .showcase-category-ribbon
   max-width: calc(100% - 260px);
   overflow: hidden;
   text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8);
+}
+
+// Roomier text where the layout is tall enough (1440p, or a smaller screen scaled down to it).
+@media (min-height: 1300px) {
+  .showcase-slide-text {
+    padding-top: 9.25rem;
+  }
+
+  .showcase-title {
+    line-height: 1.4;
+    margin-bottom: 2.25rem;
+  }
+
+  .showcase-summary {
+    line-height: 1.75;
+    margin-bottom: 2rem;
+  }
 }
 
 // 4. Tags: Research Group, Advisor, Duration, Prerequisites, Date
@@ -434,6 +452,13 @@ html:not(.has-showcase-js) .showcase-slide:first-child .showcase-category-ribbon
 
   .showcase-slide.is-active & {
     transform: scale(1.05);
+  }
+
+  // Stand-in logo for items without their own picture: show it whole, never cropped.
+  &.is-logo {
+    box-sizing: border-box;
+    object-fit: contain;
+    padding: 12%;
   }
 }
 
