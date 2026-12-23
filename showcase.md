@@ -94,9 +94,16 @@ permalink: /showcase/
         </div>
 
         <div class="showcase-slide-text">
-          <h2 class="showcase-title">{{ item.title }}</h2>
+          {% comment %} When the excerpt only repeats the title, show the text once, in full. {% endcomment %}
+          {% assign title_text = item.title | strip | downcase %}
+          {% assign excerpt_text = item.excerpt | strip | downcase %}
+          {% if title_text == excerpt_text %}
+            <h2 class="showcase-title is-full">{{ item.title }}</h2>
+          {% else %}
+            <h2 class="showcase-title">{{ item.title }}</h2>
 
-          <p class="showcase-summary">{{ item.excerpt }}</p>
+            <p class="showcase-summary">{{ item.excerpt }}</p>
+          {% endif %}
 
           <div class="showcase-tags-strip">
             <span class="showcase-tag-item tag-lab"><i class="fas fa-flask mr-1"></i>{{ item.source_name | default: 'PFCL' }}</span>

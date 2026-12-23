@@ -99,6 +99,12 @@ class ShowcaseTest < Minitest::Test
     assert_equal 2, content.scan("{% unless own_img %} is-logo{% endunless %}").size, "stand-in logos must be shown uncropped"
   end
 
+  def test_showcase_shows_a_repeated_excerpt_only_once
+    content = File.read(@page_path)
+    assert_match(/\{% if title_text == excerpt_text %\}\s*<h2 class="showcase-title is-full">\{\{ item\.title \}\}<\/h2>\s*\{% else %\}/, content,
+                 "news whose excerpt repeats the title must show that text once, in full")
+  end
+
   def test_showcase_styles_match_site_typography
     skip unless File.exist?(@style_path)
     content = File.read(@style_path)

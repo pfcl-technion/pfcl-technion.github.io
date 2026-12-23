@@ -352,23 +352,6 @@ html:not(.has-showcase-js) .showcase-slide:first-child .showcase-category-ribbon
   text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8);
 }
 
-// Roomier text where the layout is tall enough (1440p, or a smaller screen scaled down to it).
-@media (min-height: 1300px) {
-  .showcase-slide-text {
-    padding-top: 9.25rem;
-  }
-
-  .showcase-title {
-    line-height: 1.4;
-    margin-bottom: 2.25rem;
-  }
-
-  .showcase-summary {
-    line-height: 1.75;
-    margin-bottom: 2rem;
-  }
-}
-
 // 4. Tags: Research Group, Advisor, Duration, Prerequisites, Date
 .showcase-tags-strip {
   align-items: center;
@@ -417,6 +400,45 @@ html:not(.has-showcase-js) .showcase-slide:first-child .showcase-category-ribbon
   &.tag-prereq {
     border-color: rgba(16, 185, 129, 0.5);
     color: #a7f3d0;
+  }
+}
+
+// Larger, roomier text where the layout is tall enough (1440p, or a smaller screen scaled down to it).
+@media (min-height: 1300px) {
+  .showcase-slide-text {
+    padding-top: 9.25rem;
+  }
+
+  .showcase-title {
+    -webkit-line-clamp: 4;
+    font-size: 4rem;
+    line-height: 1.35;
+    margin-bottom: 2.25rem;
+  }
+
+  .showcase-summary {
+    font-size: 2.75rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    max-width: 100%;
+  }
+
+  .showcase-tag-item {
+    font-size: 1.75rem;
+  }
+}
+
+// Text shown once because the excerpt repeats the title: never shortened.
+.showcase-title.is-full {
+  -webkit-line-clamp: none;
+  display: block;
+  overflow: visible;
+}
+
+// Shorter screens: raise that text so the longest one clears the QR box.
+@media (max-height: 1299px) {
+  .showcase-title.is-full {
+    margin-bottom: 10rem;
   }
 }
 
