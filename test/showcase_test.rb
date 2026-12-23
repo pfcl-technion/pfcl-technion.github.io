@@ -117,6 +117,15 @@ class ShowcaseTest < Minitest::Test
                  "papers show their first page; without one the slide keeps the picture or logo")
   end
 
+  def test_logo_placeholder_zooms_and_fades_in_time_with_the_slide
+    script = File.read(File.expand_path("../assets/js/showcase.js", __dir__))
+    styles = File.read(File.expand_path("../_sass/showcase.scss", __dir__))
+
+    assert_includes script, "setProperty('--showcase-slide-time', `${DURATION_MS}ms`)"
+    assert_match(/prefers-reduced-motion: no-preference\) \{.*?\.is-logo \{\s*animation: showcase-logo-drift var\(--showcase-slide-time/m, styles,
+                 "only the logo placeholder moves, and only when motion is welcome")
+  end
+
   def test_showcase_names_the_poster_and_keeps_tags_above_the_title
     content = File.read(@page_path)
     assert_includes content, "Posted by {{ item.posted_by }}", "personal posts must name who posted them"

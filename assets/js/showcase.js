@@ -7,6 +7,9 @@
   const DURATION_MS = 12000; // 12 seconds per slide
   const RELOAD_INTERVAL_MS = 30 * 60 * 1000; // 30 minutes silent refresh
 
+  // The logo zoom in showcase.scss lasts exactly as long as a slide.
+  document.documentElement.style.setProperty('--showcase-slide-time', `${DURATION_MS}ms`);
+
   const slides = Array.from(document.querySelectorAll('.showcase-slider > .showcase-slide'));
 
   const clockEl = document.getElementById('showcase-clock');
@@ -62,6 +65,7 @@
 
   function togglePause() {
     isPaused = !isPaused;
+    document.documentElement.classList.toggle('is-showcase-paused', isPaused);
     if (isPaused) {
       if (animationFrameId) cancelAnimationFrame(animationFrameId);
     } else {

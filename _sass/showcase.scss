@@ -540,6 +540,39 @@ html:not(.has-showcase-js) .showcase-slide:first-child .showcase-category-ribbon
   width: 100%;
 }
 
+// A group logo standing in for a picture: zooms for the whole slide and fades out near its end.
+// It stays hidden on inactive slides so it cannot flash back while the slide cross-fades away.
+@media (prefers-reduced-motion: no-preference) {
+  .has-showcase-js:not(.is-showcase-paused) .showcase-visual-img.is-logo {
+    opacity: 0;
+    transition: none;
+  }
+
+  .has-showcase-js:not(.is-showcase-paused) .showcase-slide.is-active .showcase-visual-img.is-logo {
+    animation: showcase-logo-drift var(--showcase-slide-time, 12s) linear infinite;
+  }
+}
+
+@keyframes showcase-logo-drift {
+  0% {
+    opacity: 0;
+    transform: scale(1);
+  }
+
+  6%, 72% {
+    opacity: 1;
+  }
+
+  97% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1.22);
+  }
+}
+
 .showcase-visual-img {
   display: block;
   height: 100%;
