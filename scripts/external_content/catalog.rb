@@ -3,6 +3,8 @@
 require "date"
 require "set"
 
+require_relative "paper_credits"
+
 module PFCL
   module ExternalContent
     class Catalog
@@ -11,8 +13,9 @@ module PFCL
 
       attr_reader :updates, :publications, :projects
 
-      def initialize(source_updates:, publications:, projects:, as_of:)
+      def initialize(source_updates:, publications:, projects:, as_of:, credits: [])
         @as_of = as_of
+        @paper_credits = PaperCredits.new(credits)
         @publications = publications.sort_by { |record| publication_sort_key(record) }
         @projects = projects.sort_by { |record| [record.fetch("title").downcase, record.fetch("id")] }
         @updates = build_updates(source_updates)
@@ -23,9 +26,14 @@ module PFCL
       def build_updates(source_updates)
         blocked = linked_publication_ids(source_updates)
         automatic = publication_updates(blocked)
-        (source_updates + automatic).sort_by do |record|
+        (source_updates.map { |update| credit_papers(update) } + automatic).sort_by do |record|
           [record.fetch("date"), record.fetch("id")]
         end.reverse
+      end
+
+      def credit_papers(update)
+        papers = @paper_credits.for_update(update)
+        papers.empty? ? update : update.merge("papers" => papers)
       end
 
       def publication_updates(blocked)

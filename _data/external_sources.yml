@@ -9,6 +9,9 @@ sources:
       news: _data/tweets.json
       publications: _bibliography/VadimIndelman.bib
       projects: _student-projects
+    # Personal accounts in the news feed; their posts are shown as posted by this person.
+    account_names:
+      vadim_indelman: Vadim Indelman
     legacy_project_slugs:
       autonomous-semantic-perception: "AutonomousViewpoint-DependentSemantic Perception.md"
       collaborative-aerial-navigation: "Collaborative_Multi-Robot_Aerial_Autonomous_Navigation_and 3D_Reconstruction.md"

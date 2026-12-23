@@ -1,0 +1,26 @@
+{%- comment -%}
+  Breaks a post into easy-to-scan parts: each quoted title gets its own block, with the paper's
+  authors under it when the importer found them, and each bullet or link line starts on a new line.
+  Text with an unpaired quotation mark is printed without quote styling.
+{%- endcomment -%}
+{%- assign post_text = include.item.title | replace: '“', '"' | replace: '”', '"' | replace: '•', '<br>•' | replace: '🔗', '<br>🔗' -%}
+{%- assign post_parts = post_text | split: '"' -%}
+{%- assign unpaired = post_text | replace: '"', '""' | size | minus: post_text.size | modulo: 2 -%}
+{%- if unpaired == 0 -%}
+  {%- for part in post_parts -%}
+    {%- assign is_quoted = forloop.index0 | modulo: 2 -%}
+    {%- assign bare_part = part | strip -%}
+    {%- if is_quoted == 1 -%}
+      {%- assign paper = nil -%}
+      {%- for candidate in include.item.papers -%}
+        {%- if candidate.title == part -%}{%- assign paper = candidate -%}{%- endif -%}
+      {%- endfor -%}
+      <span class="showcase-quote">“{{ part }}”</span>
+      {%- if paper -%}<span class="showcase-authors">{{ paper.authors | join: ', ' }}</span>{%- endif -%}
+    {%- elsif bare_part != '.' and bare_part != ':' and bare_part != ',' -%}
+      {{- part -}}
+    {%- endif -%}
+  {%- endfor -%}
+{%- else -%}
+  {{- include.item.title -}}
+{%- endif -%}

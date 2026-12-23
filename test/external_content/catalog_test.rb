@@ -71,6 +71,27 @@ class ExternalContentCatalogTest < Minitest::Test
     assert_equal ["anpl:x:1"], updates.map { |item| item.fetch("id") }
   end
 
+  def test_credits_the_authors_of_quoted_papers
+    credits = [
+      { "title" => "Planning in rhoPOMDPs", "authors" => ["A. One", "B. Two"], "doi" => nil, "arxiv" => nil },
+      { "title" => "Renamed Since", "authors" => ["C. Three"], "doi" => nil, "arxiv" => "2601.00001" }
+    ]
+    posts = {
+      "by-title" => 'We will present the papers “Planning in ρPOMDPs” and "Unknown Paper".',
+      "by-link" => 'A preprint entitled "Old Name" has been published on arXiv.',
+      "seminar" => 'A seminar on "Planning in rhoPOMDPs".'
+    }
+    updates = posts.map do |id, text|
+      source_update(id, expanded_urls: ["https://arxiv.org/abs/2601.00001v2"]).merge("title" => text)
+    end
+
+    result = catalog(source_updates: updates, credits: credits).updates.to_h { |item| [item.fetch("id"), item["papers"]] }
+
+    assert_equal [{ "title" => "Planning in ρPOMDPs", "authors" => ["A. One", "B. Two"] }], result.fetch("by-title")
+    assert_equal [{ "title" => "Old Name", "authors" => ["C. Three"] }], result.fetch("by-link")
+    assert_nil result.fetch("seminar")
+  end
+
   def test_all_catalogs_are_deterministically_ordered
     publications = [publication("older", 2025, 12), publication("newer", 2026, 1)]
     projects = [{ "id" => "z", "title" => "Zulu" }, { "id" => "a", "title" => "Alpha" }]
@@ -87,12 +108,13 @@ class ExternalContentCatalogTest < Minitest::Test
 
   private
 
-  def catalog(source_updates: [], publications: [], projects: [])
+  def catalog(source_updates: [], publications: [], projects: [], credits: [])
     catalog_class.new(
       source_updates: source_updates,
       publications: publications,
       projects: projects,
-      as_of: AS_OF
+      as_of: AS_OF,
+      credits: credits
     )
   end
 

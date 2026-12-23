@@ -331,7 +331,7 @@ html:not(.has-showcase-js) .showcase-slide:first-child .showcase-category-ribbon
   font-size: 2.75rem;
   font-weight: 700;
   line-height: 1.25;
-  // Auto top margin (paired with the tags strip's) centers the text in the free height.
+  // Auto margins here and below the last block center the text in the free height.
   margin: auto 0 1.6rem 0;
   overflow: hidden;
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
@@ -352,12 +352,32 @@ html:not(.has-showcase-js) .showcase-slide:first-child .showcase-category-ribbon
   text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8);
 }
 
-// 4. Tags: Research Group, Advisor, Duration, Prerequisites, Date
-.showcase-tags-strip {
+// Keep post text above the QR box.
+.showcase-slide-text.is-post {
+  padding-bottom: 19rem;
+}
+
+.showcase-slide-text > :last-child {
+  margin-bottom: auto;
+}
+
+// 4. Tags under the ribbon: Research Group, Poster or Advisor, Date or Duration
+.showcase-tags-strip,
+.showcase-requirements {
   align-items: center;
   display: flex;
+  flex-shrink: 0;
   flex-wrap: wrap;
   gap: 0.85rem;
+}
+
+.showcase-tags-strip {
+  margin-bottom: 1.6rem;
+}
+
+// Project prerequisites stay at the bottom, clear of the QR box.
+.showcase-slide-text > .showcase-requirements {
+  margin-bottom: 0;
   margin-top: auto;
   max-width: calc(100% - 260px);
 }
@@ -409,6 +429,10 @@ html:not(.has-showcase-js) .showcase-slide:first-child .showcase-category-ribbon
     padding-top: 9.25rem;
   }
 
+  .showcase-slide-text.is-post {
+    padding-bottom: 10rem;
+  }
+
   .showcase-title {
     -webkit-line-clamp: 4;
     font-size: 4rem;
@@ -435,10 +459,10 @@ html:not(.has-showcase-js) .showcase-slide:first-child .showcase-category-ribbon
   overflow: visible;
 }
 
-// Long texts: quiet connecting words, with each paper title as its own bold block.
-.showcase-title.is-long {
+// Posts split into parts: quiet connecting words around bold titles, with authors under each title.
+.showcase-title.is-parts {
   color: #cbd5e1;
-  font-size: 2.2rem;
+  font-size: 2.1rem;
   font-weight: 500;
   line-height: 1.4;
 }
@@ -446,21 +470,30 @@ html:not(.has-showcase-js) .showcase-slide:first-child .showcase-category-ribbon
 .showcase-quote {
   color: #ffffff;
   display: block;
+  font-size: 1.15em;
   font-weight: 700;
-  margin: 0.45em 0;
+  line-height: 1.3;
+  margin: 0.4em 0 0.65em;
+}
+
+.showcase-authors {
+  color: #7dd3ec;
+  display: block;
+  font-size: 0.85em;
+  margin: -0.45em 0 0.75em;
+}
+
+.showcase-title.is-long {
+  font-size: 1.85rem;
 }
 
 @media (min-height: 1300px) {
-  .showcase-title.is-long {
-    font-size: 3.2rem;
-    line-height: 1.45;
+  .showcase-title.is-parts {
+    font-size: 3.1rem;
   }
-}
 
-// Shorter screens: raise that text so the longest one clears the QR box.
-@media (max-height: 1299px) {
-  .showcase-title.is-full {
-    margin-bottom: 10rem;
+  .showcase-title.is-long {
+    font-size: 2.75rem;
   }
 }
 

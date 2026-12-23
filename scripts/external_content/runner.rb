@@ -44,28 +44,29 @@ module PFCL
 
         source_updates = anpl.updates + connect.updates
         projects = anpl.projects
-        publication_sets = [
+        publication_adapters = [
           PublicationAdapter.new(
             source: anpl_source,
             root: roots.fetch("anpl"),
             revision: revisions.fetch("anpl"),
             as_of: @as_of,
             warn_io: warnings
-          ).records,
+          ),
           PublicationAdapter.new(
             source: connect_source,
             root: roots.fetch("connect"),
             revision: revisions.fetch("connect"),
             as_of: @as_of,
             warn_io: warnings
-          ).records
+          )
         ]
-        publications = PublicationCatalog.merge(publication_sets)
+        publications = PublicationCatalog.merge(publication_adapters.map(&:records))
         catalog = Catalog.new(
           source_updates: source_updates,
           publications: publications,
           projects: projects,
-          as_of: @as_of
+          as_of: @as_of,
+          credits: publication_adapters.flat_map(&:credits)
         )
 
         JsonWriter.write_all(

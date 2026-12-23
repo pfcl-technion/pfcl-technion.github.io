@@ -101,8 +101,16 @@ class ShowcaseTest < Minitest::Test
 
   def test_showcase_shows_a_repeated_excerpt_only_once
     content = File.read(@page_path)
-    assert_match(/\{% if title_text == excerpt_text %\}.*?<h2 class="showcase-title is-full">\{\{ item\.title \}\}<\/h2>\s*\{% endif %\}\s*\{% else %\}/m, content,
+    assert_match(/\{% if title_text == excerpt_text %\}.*?showcase_post_text\.html.*?\{% else %\}.*?item\.excerpt/m, content,
                  "news whose excerpt repeats the title must show that text once, in full")
+  end
+
+  def test_showcase_names_the_poster_and_keeps_tags_above_the_title
+    content = File.read(@page_path)
+    assert_includes content, "Posted by {{ item.posted_by }}", "personal posts must name who posted them"
+    content.scan(/<div class="showcase-slide-text.*?<div class="showcase-slide-visual">/m).each do |slide|
+      assert_operator slide.index("showcase-tags-strip"), :<, slide.index("showcase-title"), "tags belong under the ribbon"
+    end
   end
 
   def test_showcase_styles_match_site_typography

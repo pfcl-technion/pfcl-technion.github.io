@@ -68,6 +68,24 @@ class AnplAdapterTest < Minitest::Test
     end
   end
 
+  def test_names_the_person_behind_a_personal_account_only
+    lab_post, personal_post = adapter.updates
+
+    refute lab_post.key?("posted_by")
+    assert_equal "Vadim Indelman", personal_post.fetch("posted_by")
+  end
+
+  def test_tidies_what_removed_links_and_mentions_leave_behind
+    with_fixture_copy do |root|
+      tweets_path = File.join(root, "_data", "tweets.json")
+      tweets = JSON.parse(File.read(tweets_path, encoding: "UTF-8"))
+      tweets.first["text"] = "Two talks at : • One• Two 🚀 My talk:🔗 See our website:\nhttps://t.co/x"
+      File.write(tweets_path, JSON.pretty_generate(tweets))
+
+      assert_equal "Two talks at: • One • Two 🚀 My talk: 🔗 See our website.", adapter(root).updates.first.fetch("title")
+    end
+  end
+
   def test_orders_updates_newest_first
     assert_equal(
       %w[anpl:x:2097017262284693848 anpl:x:2038310187577073944],

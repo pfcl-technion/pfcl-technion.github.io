@@ -175,7 +175,7 @@ The generated catalogs are:
 
 | File | Contents |
 | --- | --- |
-| `_data/generated/updates.json` | Attributed ANPL/ConNeCt news plus the eligible recent-publication subset |
+| `_data/generated/updates.json` | Attributed ANPL/ConNeCt news plus the eligible recent-publication subset; posts gain `papers` (authors of quoted papers, from the lab's `.bib`) and `posted_by` (from `account_names` in `external_sources.yml`) |
 | `_data/generated/publications.json` | Deduplicated metadata for final, non-future publications |
 | `_data/generated/projects.json` | ANPL external project-card metadata and original-site links |
 

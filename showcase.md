@@ -32,10 +32,6 @@ permalink: /showcase/
         </div>
 
         <div class="showcase-slide-text">
-          <h2 class="showcase-title">{{ project.title }}</h2>
-
-          <p class="showcase-summary">{{ project.summary }}</p>
-
           <div class="showcase-tags-strip">
             <span class="showcase-tag-item tag-lab"><i class="fas fa-flask mr-1"></i>{{ project.source_name | default: 'PFCL' }}</span>
             {% if project.advisor_names and project.advisor_names.size > 0 %}
@@ -46,12 +42,19 @@ permalink: /showcase/
             {% elsif project.student_levels %}
               <span class="showcase-tag-item tag-level"><i class="fas fa-graduation-cap mr-1"></i>{{ project.student_levels | join: ', ' | upcase }}</span>
             {% endif %}
-            {% if project.prerequisites and project.prerequisites.size > 0 %}
+          </div>
+
+          <h2 class="showcase-title">{{ project.title }}</h2>
+
+          <p class="showcase-summary">{{ project.summary }}</p>
+
+          {% if project.prerequisites and project.prerequisites.size > 0 %}
+            <div class="showcase-requirements">
               {% for prereq in project.prerequisites %}
                 <span class="showcase-tag-item tag-prereq"><i class="fas fa-check-circle mr-1"></i>{{ prereq }}</span>
               {% endfor %}
-            {% endif %}
-          </div>
+            </div>
+          {% endif %}
         </div>
 
         <div class="showcase-slide-visual">
@@ -93,26 +96,28 @@ permalink: /showcase/
           </h1>
         </div>
 
-        <div class="showcase-slide-text">
+        <div class="showcase-slide-text is-post">
+          <div class="showcase-tags-strip">
+            <span class="showcase-tag-item tag-lab"><i class="fas fa-flask mr-1"></i>{{ item.source_name | default: 'PFCL' }}</span>
+            {% if item.posted_by %}
+              <span class="showcase-tag-item tag-advisor"><i class="fas fa-user mr-1"></i>Posted by {{ item.posted_by }}</span>
+            {% endif %}
+            {% assign date_format = '%B %-d, %Y' %}
+            {% if item.date_precision == 'month' %}{% assign date_format = '%B %Y' %}{% endif %}
+            <span class="showcase-tag-item tag-date"><i class="far fa-calendar-alt mr-1"></i>{{ item.date | date: date_format }}</span>
+          </div>
+
           {% comment %} When the excerpt only repeats the title, show the text once, in full. {% endcomment %}
           {% assign title_text = item.title | strip | downcase %}
           {% assign excerpt_text = item.excerpt | strip | downcase %}
           {% if title_text == excerpt_text %}
-            {% if title_text.size > 140 %}
-              <h2 class="showcase-title is-full is-long">{% include showcase_long_text.html text=item.title %}</h2>
-            {% else %}
-              <h2 class="showcase-title is-full">{{ item.title }}</h2>
-            {% endif %}
+            {% capture post_html %}{% include showcase_post_text.html item=item %}{% endcapture %}
+            <h2 class="showcase-title is-full{% if post_html contains 'showcase-quote' or title_text.size > 140 %} is-parts{% endif %}{% if post_html contains 'showcase-quote' and title_text.size > 140 %} is-long{% endif %}">{{ post_html }}</h2>
           {% else %}
             <h2 class="showcase-title">{{ item.title }}</h2>
 
             <p class="showcase-summary">{{ item.excerpt }}</p>
           {% endif %}
-
-          <div class="showcase-tags-strip">
-            <span class="showcase-tag-item tag-lab"><i class="fas fa-flask mr-1"></i>{{ item.source_name | default: 'PFCL' }}</span>
-            <span class="showcase-tag-item tag-date"><i class="far fa-calendar-alt mr-1"></i>{{ item.date | date: "%B %-d, %Y" }}</span>
-          </div>
         </div>
 
         <div class="showcase-slide-visual">

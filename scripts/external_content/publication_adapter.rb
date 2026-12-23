@@ -11,6 +11,7 @@ module PFCL
   module ExternalContent
     class PublicationAdapter
       SUPPORTED_TYPES = %i[article inproceedings incollection book phdthesis mastersthesis].freeze
+      THESIS_TYPES = %i[phdthesis mastersthesis].freeze
       WORK_IN_PROGRESS = /\b(?:submitted|accepted|in[ -]press|forthcoming|to appear)\b/i
       MONTHS = {
         "1" => 1, "01" => 1, "jan" => 1, "january" => 1,
@@ -37,10 +38,6 @@ module PFCL
 
       def records
         path = configured_path
-        bibliography = parse(path)
-        entries = bibliography.each.select { |item| item.is_a?(BibTeX::Entry) }
-        raise SourceError, "#{path}: publication bibliography is empty" if entries.empty?
-
         entries.filter_map { |entry| normalize(entry) }
           .sort_by { |record| publication_sort_key(record) }
       rescue SourceError
@@ -49,7 +46,31 @@ module PFCL
         raise SourceError, "#{path || configured_path}: invalid BibTeX: #{e.message}"
       end
 
+      # Title and authors of every paper, including preprints and accepted work that `records` leaves out.
+      # Used only to credit authors when a news post quotes the paper.
+      def credits
+        entries.filter_map do |entry|
+          next if THESIS_TYPES.include?(entry.type) || text(entry[:title]).to_s.empty? || text(entry[:author]).to_s.empty?
+
+          {
+            "title" => text(entry[:title]),
+            "authors" => normalized_authors(entry),
+            "doi" => normalized_doi(entry),
+            "arxiv" => normalized_arxiv(entry)
+          }
+        end
+      end
+
       private
+
+      def entries
+        @entries ||= begin
+          found = parse(configured_path).each.select { |item| item.is_a?(BibTeX::Entry) }
+          raise SourceError, "#{configured_path}: publication bibliography is empty" if found.empty?
+
+          found
+        end
+      end
 
       def configured_path
         relative = @source.paths.fetch("publications")

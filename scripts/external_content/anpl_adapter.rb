@@ -55,9 +55,10 @@ module PFCL
         id = required_string(item, "id")
         text = required_string(item, "text")
         timestamp = DateTime.iso8601(required_string(item, "created_at"))
-        clean_text = PlainText.from_markdown(text)
+        clean_text = tidy_post(PlainText.from_markdown(text))
+        posted_by = @source.account_names[item["account"].to_s.delete_prefix("@")]
 
-        {
+        update = {
           "id" => "anpl:x:#{id}",
           "content_type" => "social",
           "title" => clean_text,
@@ -76,6 +77,15 @@ module PFCL
           "display_weight" => 0,
           "provenance" => provenance(configured_path)
         }
+        update["posted_by"] = posted_by if posted_by
+        update
+      end
+
+      # Repairs what is left behind when links and mentions are removed from a post. Never adds words.
+      def tidy_post(text)
+        text.gsub(/\s+([:,.;])(?=\s|\z)/, "\\1")
+            .gsub(/(?<=\S)(?=[•🔗])/, " ")
+            .sub(/\s*:\z/, ".")
       end
 
       def normalize_project(path, configured_directory)

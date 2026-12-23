@@ -69,6 +69,14 @@ class PublicationAdapterTest < Minitest::Test
     assert_equal ["Carol Lee"], records.fetch("Final Planning Conference Paper").fetch("authors")
   end
 
+  def test_credits_cover_preprints_but_not_theses
+    credits = adapter.credits.to_h { |credit| [credit.fetch("title"), credit] }
+
+    assert_equal ["Preprint Author"], credits.fetch("ArXiv Only Preprint").fetch("authors")
+    assert_equal "2608.12345", credits.fetch("ArXiv Only Preprint").fetch("arxiv")
+    refute credits.key?("Completed Doctoral Thesis")
+  end
+
   def test_discards_every_pdf_field_and_pdf_url
     serialized = adapter.records.inspect
 

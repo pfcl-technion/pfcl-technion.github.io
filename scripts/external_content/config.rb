@@ -14,7 +14,8 @@ module PFCL
       :site_url,
       :publications_url,
       :paths,
-      :legacy_project_slugs
+      :legacy_project_slugs,
+      :account_names
     )
 
     class Config
@@ -50,6 +51,7 @@ module PFCL
 
         paths = validate_paths(id, values["paths"])
         legacy_slugs = validate_string_mapping(id, "legacy_project_slugs", values.fetch("legacy_project_slugs", {}))
+        account_names = validate_string_mapping(id, "account_names", values.fetch("account_names", {}))
         publications_url = values["publications_url"]
         validate_http_url(id, "site_url", values["site_url"])
         validate_http_url(id, "publications_url", publications_url) if publications_url
@@ -62,7 +64,8 @@ module PFCL
           site_url: values["site_url"].sub(%r{/+\z}, "").freeze,
           publications_url: publications_url&.freeze,
           paths: paths,
-          legacy_project_slugs: legacy_slugs
+          legacy_project_slugs: legacy_slugs,
+          account_names: account_names
         ).freeze
       end
       private_class_method :build_source
