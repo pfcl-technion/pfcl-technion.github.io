@@ -126,11 +126,16 @@ class ShowcaseTest < Minitest::Test
                  "only the logo placeholder moves, and only when motion is welcome")
   end
 
+  def test_showcase_avoids_effects_the_raspberry_pi_cannot_animate
+    styles = File.read(File.expand_path("../_sass/showcase.scss", __dir__))
+    refute_includes styles, "backdrop-filter", "backdrop blurs cut the Pi from 45 to 6 frames per second while a logo zooms"
+  end
+
   def test_showcase_names_the_poster_and_keeps_tags_above_the_title
     content = File.read(@page_path)
     assert_includes content, "Posted by {{ item.posted_by }}", "personal posts must name who posted them"
     content.scan(/<div class="showcase-slide-text.*?<div class="showcase-slide-visual">/m).each do |slide|
-      assert_operator slide.index("showcase-tags-strip"), :<, slide.index("showcase-title"), "tags belong under the ribbon"
+      assert_operator slide.index("showcase-tags-strip"), :<, slide.index("showcase-title"), "tags come right before the text"
     end
   end
 

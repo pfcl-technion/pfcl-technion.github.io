@@ -28,8 +28,6 @@ body.showcase-body {
 .showcase-header {
   align-items: center;
   background: rgba(0, 10, 25, 0.94);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
   border-bottom: 2.5px solid #31bfe4;
   box-shadow: 0 6px 28px rgba(0, 0, 0, 0.6);
   box-sizing: border-box;
@@ -352,16 +350,24 @@ html:not(.has-showcase-js) .showcase-slide:first-child .showcase-category-ribbon
   text-shadow: 0 1px 6px rgba(0, 0, 0, 0.8);
 }
 
-// Keep post text above the QR box.
+// Keep post text above the QR box, with its tags directly on top of the text.
 .showcase-slide-text.is-post {
   padding-bottom: 19rem;
+
+  .showcase-tags-strip {
+    margin-top: auto;
+  }
+
+  .showcase-title {
+    margin-top: 0;
+  }
 }
 
 .showcase-slide-text > :last-child {
   margin-bottom: auto;
 }
 
-// 4. Tags under the ribbon: Research Group, Poster or Advisor, Date or Duration
+// 4. Tags above the text: Research Group, Poster or Advisor, Date or Duration
 .showcase-tags-strip,
 .showcase-requirements {
   align-items: center;
@@ -384,7 +390,6 @@ html:not(.has-showcase-js) .showcase-slide:first-child .showcase-category-ribbon
 
 .showcase-tag-item {
   align-items: center;
-  backdrop-filter: blur(8px);
   background: rgba(0, 27, 84, 0.85);
   border: 1.5px solid rgba(49, 191, 228, 0.45);
   border-radius: 0 !important;
@@ -600,8 +605,6 @@ html:not(.has-showcase-js) .showcase-slide:first-child .showcase-category-ribbon
 .showcase-footer {
   align-items: flex-end;
   background: rgba(0, 10, 25, 0.9);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
   border-top: 1.5px solid rgba(49, 191, 228, 0.4);
   bottom: 0;
   box-shadow: 0 -6px 28px rgba(0, 0, 0, 0.6);
@@ -620,9 +623,7 @@ html:not(.has-showcase-js) .showcase-slide:first-child .showcase-category-ribbon
 
 .showcase-qr-anchor {
   align-items: center;
-  background: rgba(0, 10, 25, 0.96);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  background: rgba(0, 10, 25, 0.98);
   border: 3px solid #31bfe4;
   border-bottom: none;
   border-radius: 0 !important;
