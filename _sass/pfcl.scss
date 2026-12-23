@@ -1107,7 +1107,20 @@ select,
   }
 }
 
-// ---- Student Projects Showcase (Frontpage Rotating) ----
+// First page of the paper: tall enough for the title and abstract.
+.pfcl-paper-card .pfcl-project-thumb-wrapper {
+  aspect-ratio: 4 / 3;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+
+  .pfcl-project-thumb {
+    box-sizing: border-box;
+    object-position: top;
+    padding: 0.5rem 0.75rem 0; // Some papers print close to the page edge.
+  }
+}
+
+// ---- Student Projects & Papers Showcase (Frontpage Rotating) ----
 .pfcl-project-showcase-section {
   position: relative;
 }

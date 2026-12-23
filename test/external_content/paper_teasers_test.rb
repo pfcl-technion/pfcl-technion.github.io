@@ -8,7 +8,7 @@ require_relative "../../scripts/external_content/paper_teasers"
 
 class PaperTeasersTest < Minitest::Test
   CREDITS = [
-    { "title" => "Planning in rhoPOMDPs", "authors" => ["A"], "pdf_url" => "https://lab.example/a.pdf" },
+    { "id" => "publication:x", "title" => "Planning in rhoPOMDPs", "authors" => ["A"], "pdf_url" => "https://lab.example/a.pdf" },
     { "title" => "No File", "authors" => ["B"], "pdf_url" => nil }
   ].freeze
 
@@ -20,7 +20,7 @@ class PaperTeasersTest < Minitest::Test
     calls = 0
     updates = [
       { "title" => "Post", "papers" => [{ "title" => "Planning in ρPOMDPs" }, { "title" => "No File" }, { "title" => "Unknown" }] },
-      { "title" => "Planning in rhoPOMDPs", "publication_id" => "x" }
+      { "title" => "Planning in rhoPOMDPs", "publication_id" => "publication:x" }
     ]
 
     assert_equal({}, render(updates) { calls += 1; raise "offline" })
@@ -28,11 +28,21 @@ class PaperTeasersTest < Minitest::Test
     assert_includes @warnings.string, "offline"
   end
 
+  def test_papers_with_the_same_title_keep_their_own_picture
+    twins = %w[a b].map { |id| { "id" => id, "title" => "Same Title", "authors" => ["A"], "pdf_url" => "https://lab.example/#{id}.pdf" } }
+    asked = []
+    Dir.mktmpdir do |dir|
+      fetcher = ->(url) { asked << url; raise "offline" }
+      teasers(dir, twins, fetcher: fetcher).render(%w[a b].map { |id| { "publication_id" => id } })
+    end
+    assert_equal %w[https://lab.example/a.pdf https://lab.example/b.pdf], asked
+  end
+
   def test_only_allowed_https_sites_are_contacted
     %w[http://lab.example/a.pdf https://other.example/a.pdf file:///etc/passwd].each do |url|
       Dir.mktmpdir do |dir|
         teasers = teasers(dir, [CREDITS.first.merge("pdf_url" => url)])
-        assert_equal({}, teasers.render([{ "title" => "Planning in rhoPOMDPs", "publication_id" => "x" }]))
+        assert_equal({}, teasers.render([{ "title" => "Planning in rhoPOMDPs", "publication_id" => "publication:x" }]))
       end
     end
     assert_equal 3, @warnings.string.scan("not on an allowed site").size
@@ -42,11 +52,12 @@ class PaperTeasersTest < Minitest::Test
     skip "pdftoppm is not installed" unless system("which pdftoppm > /dev/null 2>&1")
 
     Dir.mktmpdir do |dir|
-      result = teasers(dir, CREDITS, fetcher: ->(_url) { sample_pdf }).render([{ "title" => "Planning in rhoPOMDPs", "publication_id" => "x" }])
+      result = teasers(dir, CREDITS, fetcher: ->(_url) { sample_pdf }).render([{ "title" => "Planning in rhoPOMDPs", "publication_id" => "publication:x" }])
 
       assert_equal "", @warnings.string
-      assert_equal ["Planning in rhoPOMDPs"], result.keys
+      assert_equal ["publication:x"], result.keys
       assert File.binread(File.join(dir, result.values.first), 2) == "\xFF\xD8".b, "expected a JPEG"
+      assert_path_exists File.join(dir, result.values.first.sub(".jpg", "-small.jpg"))
 
       pdf = File.join(dir, "sample.pdf")
       File.binwrite(pdf, sample_pdf)

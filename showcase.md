@@ -90,8 +90,8 @@ show_projects: false
     {% assign paper_imgs = empty_array %}
     {% unless own_img %}
       {% assign teasers = site.data.generated.teasers %}
-      {% if item.publication_id and teasers[item.title] %}
-        {% assign paper_imgs = paper_imgs | push: teasers[item.title] %}
+      {% if item.publication_id and teasers[item.publication_id] %}
+        {% assign paper_imgs = paper_imgs | push: teasers[item.publication_id] %}
       {% endif %}
       {% for paper in item.papers %}
         {% if teasers[paper.title] and paper_imgs.size < 2 %}{% assign paper_imgs = paper_imgs | push: teasers[paper.title] %}{% endif %}

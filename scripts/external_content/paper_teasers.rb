@@ -14,7 +14,8 @@ module PFCL
     # Pictures the top of the first page of papers shown on the showcase.
     # Every problem is a warning: a paper without a picture simply keeps the group logo.
     class PaperTeasers
-      WIDTH = 1200
+      # Showcase picture, and a small copy for cards on the home page.
+      SIZES = { "" => 1200, "-small" => 720 }.freeze
       HEIGHT_RATIO = 1.05
       SCAN_DPI = 60
       INK = 195
@@ -26,51 +27,55 @@ module PFCL
       MAX_REDIRECTS = 3
 
       def initialize(credits:, allowed_hosts:, output_dir:, warn_io: $stderr, fetcher: nil)
-        @credits = PaperCredits.new(credits)
+        @by_title = PaperCredits.new(credits)
+        @by_id = credits.to_h { |credit| [credit["id"], credit] }
         @allowed_hosts = allowed_hosts.map(&:downcase)
         @output_dir = output_dir
         @warn_io = warn_io
         @fetcher = fetcher || method(:download)
       end
 
-      # Returns { title as shown on the slide => image file name }.
+      # Returns { publication id, or title as quoted in a post => image file name }.
+      # Two papers can share a title, so publications are matched by id.
       def render(updates)
         FileUtils.mkdir_p(@output_dir)
         files = {}
-        titles(updates).each_with_object({}) do |title, result|
-          url = @credits.find(title)&.fetch("pdf_url", nil)
+        papers(updates).each_with_object({}) do |(key, credit), result|
+          url = credit&.fetch("pdf_url", nil)
           next unless url
 
           files[url] = picture(url) unless files.key?(url)
-          result[title] = files[url] if files[url]
+          result[key] = files[url] if files[url]
         end
       end
 
       private
 
-      def titles(updates)
-        updates.flat_map do |update|
-          next [update.fetch("title")] if update["publication_id"]
+      def papers(updates)
+        updates.each_with_object({}) do |update, found|
+          id = update["publication_id"]
+          next found[id] = @by_id[id] if id
 
-          Array(update["papers"]).map { |paper| paper.fetch("title") }
-        end.uniq
+          Array(update["papers"]).each { |paper| found[paper.fetch("title")] = @by_title.find(paper.fetch("title")) }
+        end
       end
 
       def picture(url)
-        name = "#{Digest::SHA256.hexdigest(url)[0, 16]}.jpg"
+        name = Digest::SHA256.hexdigest(url)[0, 16]
         Dir.mktmpdir do |dir|
           pdf = File.join(dir, "paper.pdf")
           File.binwrite(pdf, @fetcher.call(url))
           x, y, width = crop_box(pdf)
-          dpi = (WIDTH / width).round
-          target = File.join(dir, "teaser")
-          run("pdftoppm", "-f", "1", "-l", "1", "-singlefile", "-r", dpi.to_s,
-              "-x", (x * dpi).round.to_s, "-y", (y * dpi).round.to_s,
-              "-W", WIDTH.to_s, "-H", (WIDTH * HEIGHT_RATIO).round.to_s,
-              "-jpeg", pdf, target)
-          FileUtils.cp("#{target}.jpg", File.join(@output_dir, name))
+          SIZES.each do |suffix, pixels|
+            dpi = (pixels / width).round
+            run("pdftoppm", "-f", "1", "-l", "1", "-singlefile", "-r", dpi.to_s,
+                "-x", (x * dpi).round.to_s, "-y", (y * dpi).round.to_s,
+                "-W", pixels.to_s, "-H", (pixels * HEIGHT_RATIO).round.to_s,
+                "-jpeg", pdf, File.join(dir, "teaser#{suffix}"))
+          end
+          SIZES.each_key { |suffix| FileUtils.cp(File.join(dir, "teaser#{suffix}.jpg"), File.join(@output_dir, "#{name}#{suffix}.jpg")) }
         end
-        name
+        "#{name}.jpg"
       rescue StandardError => e
         @warn_io.puts "warning: no teaser for #{url}: #{e.message}"
         nil

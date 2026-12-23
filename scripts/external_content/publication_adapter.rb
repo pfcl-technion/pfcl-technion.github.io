@@ -54,6 +54,7 @@ module PFCL
           next if THESIS_TYPES.include?(entry.type) || text(entry[:title]).to_s.empty? || text(entry[:author]).to_s.empty?
 
           {
+            "id" => identity(normalized_doi(entry), normalized_arxiv(entry), text(entry[:title]), text(entry[:year]).to_i),
             "title" => text(entry[:title]),
             "authors" => normalized_authors(entry),
             "doi" => normalized_doi(entry),

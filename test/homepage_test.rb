@@ -64,12 +64,29 @@ class HomepageTest < Minitest::Test
     assert_includes @content, "project-showcase.js", "Homepage must load project-showcase.js script"
   end
 
+  def test_recent_papers_follow_projects_and_need_a_picture
+    papers = @content.index("## Recent papers")
+    refute_nil papers
+    assert_operator papers, :>, @content.index("## Selected projects looking for students")
+    assert_operator papers, :<, @content.index("## News &amp; updates")
+    assert_operator @content.index("{% if recent_papers.size > 0 %}"), :<, papers
+    assert_includes @content, "teasers[paper.id]"
+    assert_includes @content, "paper_card.html"
+    assert_includes @content, "{{ '/publications/' | relative_url }}"
+  end
+
+  def test_every_carousel_on_the_page_is_started
+    assert_equal 2, @content.scan("data-project-showcase>").size
+    script = File.read(File.expand_path("../assets/js/project-showcase.js", __dir__))
+    assert_includes script, "querySelectorAll('[data-project-showcase]').forEach(initShowcase)"
+  end
+
   def test_welcome_buttons_removed
     refute_includes @content, "Available student projects", "Welcome CTA button 'Available student projects' should be removed"
   end
 
   def test_homepage_has_section_dividers
     divider_count = @content.scan('<hr class="pfcl-section-divider">').length
-    assert_equal 3, divider_count, "Expected 3 section dividers separating the homepage sections"
+    assert_equal 4, divider_count, "Expected 4 section dividers separating the homepage sections"
   end
 end

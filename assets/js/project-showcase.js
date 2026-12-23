@@ -2,9 +2,10 @@
   'use strict';
 
   document.addEventListener('DOMContentLoaded', function () {
-    var showcase = document.querySelector('[data-project-showcase]');
-    if (!showcase) return;
+    document.querySelectorAll('[data-project-showcase]').forEach(initShowcase);
+  });
 
+  function initShowcase(showcase) {
     var track = showcase.querySelector('[data-showcase-track]');
     var slides = showcase.querySelectorAll('[data-showcase-slide]');
     var prevBtn = showcase.querySelector('[data-showcase-prev]');
@@ -131,5 +132,5 @@
     showcase.addEventListener('touchend', startTimer, { passive: true });
 
     startTimer();
-  });
+  }
 })();

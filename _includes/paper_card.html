@@ -1,0 +1,38 @@
+{% assign p = include.paper %}
+{% assign source_label = p.source_names | first | default: 'PFCL' %}
+{% assign has_paper_page = false %}
+{% if p.doi or p.arxiv %}{% assign has_paper_page = true %}{% endif %}
+{% assign month_names = 'January,February,March,April,May,June,July,August,September,October,November,December' | split: ',' %}
+<div class="card pfcl-card pfcl-project-card pfcl-paper-card">
+  <div class="pfcl-project-thumb-wrapper">
+    <a href="{{ p.canonical_url | escape }}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+      <img src="{{ include.preview | replace: '.jpg', '-small.jpg' | relative_url }}" alt="" class="pfcl-project-thumb" loading="lazy">
+    </a>
+  </div>
+
+  <div class="card-content pfcl-project-body">
+    <h3 class="title is-5 pfcl-project-title mb-2">
+      <a href="{{ p.canonical_url | escape }}" target="_blank" rel="noopener noreferrer">{{ p.title | escape }}</a>
+    </h3>
+
+    <div class="content pfcl-project-summary is-size-6 mb-3">
+      <p class="mb-2">{{ p.authors | join: ', ' | escape }}</p>
+      <p>{% if p.venue %}<em>{{ p.venue | escape }}</em>, {% endif %}{% if p.month %}{% assign month_index = p.month | minus: 1 %}{{ month_names[month_index] }} {% endif %}{{ p.year }}</p>
+    </div>
+
+    <div class="pfcl-project-tags tags mb-3">
+      {% for source_name in p.source_names %}
+        <span class="tag is-info is-light" title="Research Group">
+          <i class="fas fa-flask mr-1"></i>{{ source_name | escape }}
+        </span>
+      {% endfor %}
+    </div>
+
+    <div class="pfcl-project-footer mt-auto buttons are-small">
+      <a href="{{ p.canonical_url | escape }}" target="_blank" rel="noopener noreferrer"
+         class="button is-primary is-outlined is-flex-grow-1">
+        {% if has_paper_page %}Read the paper{% else %}View on {{ source_label | escape }}{% endif %} &rarr;
+      </a>
+    </div>
+  </div>
+</div>
