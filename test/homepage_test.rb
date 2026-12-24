@@ -64,11 +64,11 @@ class HomepageTest < Minitest::Test
     assert_includes @content, "project-showcase.js", "Homepage must load project-showcase.js script"
   end
 
-  def test_recent_papers_follow_projects_and_need_a_picture
-    papers = @content.index("## Recent papers")
+  def test_recent_publications_come_before_projects_and_need_a_picture
+    papers = @content.index("## Recent publications")
     refute_nil papers
-    assert_operator papers, :>, @content.index("## Selected projects looking for students")
-    assert_operator papers, :<, @content.index("## News &amp; updates")
+    assert_operator papers, :>, @content.index("## Welcome")
+    assert_operator papers, :<, @content.index("## Selected projects looking for students")
     assert_operator @content.index("{% if recent_papers.size > 0 %}"), :<, papers
     assert_includes @content, "teasers[paper.id]"
     assert_includes @content, "paper_card.html"

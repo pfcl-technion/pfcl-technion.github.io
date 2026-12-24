@@ -169,7 +169,7 @@ PFCL aggregates public content owned by two constituent research groups:
 
 The PFCL build treats both repositories as untrusted data. It checks out only the paths allowlisted in `_data/external_sources.yml`; it does not execute source-repository code, plugins, or build scripts. ANPL news is read from its committed cache, so PFCL never contacts X or uses X credentials.
 
-Aggregation is metadata-only, with one exception: `scripts/render_paper_teasers.rb` pictures the top of the first page of papers shown on the showcase and in the home page's Recent papers section, from PDFs on the labs' own sites or arXiv. The pictures are made at build time and not committed; on the showcase a paper without one keeps the group logo, and the home page leaves it out. Aggregation does not copy publication PDFs, full news bodies, full project pages, or source-site assets. Imported records retain their source name, canonical external URL, repository, commit revision, and source path. A constituent lab's content is never presented as PFCL-authored.
+Aggregation is metadata-only, with one exception: `scripts/render_paper_teasers.rb` pictures the top of the first page of papers shown on the showcase and in the home page's Recent publications section, from PDFs on the labs' own sites or arXiv. The pictures are made at build time and not committed; on the showcase a paper without one keeps the group logo, and the home page leaves it out. Aggregation does not copy publication PDFs, full news bodies, full project pages, or source-site assets. Imported records retain their source name, canonical external URL, repository, commit revision, and source path. A constituent lab's content is never presented as PFCL-authored.
 
 The generated catalogs are:
 

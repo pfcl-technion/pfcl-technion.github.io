@@ -10,6 +10,66 @@ hero_image: "/assets/images/drone2.jpg"
 
 The Philadelphia Flight Control Laboratory, also known as the Control Lab in the Stephen B. Klein faculty of Aerospace Engineering, is comprised of research groups and teaching labs in the fields of Guidance, Navigation, and Control (GNC).
 
+{% comment %} Newest publications that have a first-page picture (scripts/render_paper_teasers.rb). {% endcomment %}
+{% assign teasers = site.data.generated.teasers %}
+{% assign recent_papers = '' | split: '' %}
+{% assign seen_titles = '|' %}
+{% for paper in site.data.generated.publications %}
+  {% capture title_key %}|{{ paper.title | downcase }}|{% endcapture %}
+  {% if recent_papers.size < 9 and teasers[paper.id] %}
+    {% unless seen_titles contains title_key or paper.publication_type contains 'thesis' %}
+      {% assign recent_papers = recent_papers | push: paper %}
+      {% assign seen_titles = seen_titles | append: title_key %}
+    {% endunless %}
+  {% endif %}
+{% endfor %}
+{% if recent_papers.size > 0 %}
+<hr class="pfcl-section-divider">
+
+## Recent publications
+
+<div class="pfcl-project-showcase-section" data-project-showcase>
+  <div class="level is-mobile mb-3">
+    <div class="level-left">
+      <div class="pfcl-showcase-dots" data-showcase-dots aria-label="Publication slide indicators"></div>
+    </div>
+    <div class="level-right pfcl-showcase-nav-desktop">
+      <div class="buttons has-addons mb-0">
+        <button class="button is-small is-outlined is-primary pfcl-showcase-btn" data-showcase-prev aria-label="Previous publications">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="button is-small is-outlined is-primary pfcl-showcase-btn" data-showcase-next aria-label="Next publications">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="pfcl-showcase-track" data-showcase-track tabindex="0" aria-label="Recent publications showcase">
+    {% for first_paper in recent_papers %}
+      {% assign offset = forloop.index0 %}
+      {% assign position = forloop.index0 | modulo: 3 %}
+      {% if position == 0 %}
+        <div class="pfcl-showcase-slide" data-showcase-slide>
+          <div class="columns is-multiline">
+            {% for paper in recent_papers limit: 3 offset: offset %}
+              <div class="column is-4-desktop is-6-tablet is-12-mobile">
+                {% assign paper_preview = teasers[paper.id] %}
+                {% include paper_card.html paper=paper preview=paper_preview %}
+              </div>
+            {% endfor %}
+          </div>
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+
+  <div class="buttons mt-4">
+    <a href="{{ '/publications/' | relative_url }}" class="button is-primary is-outlined">All publications &rarr;</a>
+  </div>
+</div>
+{% endif %}
+
 {% assign empty_projects = '' | split: '' %}
 {% assign native_available = site.projects | where: 'published', true | where: 'recruitment_status', 'available' | where_exp: 'project', 'project.external != true' | sort: 'order' %}
 {% assign generated_available = site.data.generated.projects | default: empty_projects | where: 'recruitment_status', 'available' | sort_natural: 'title' %}
@@ -59,66 +119,6 @@ The Philadelphia Flight Control Laboratory, also known as the Control Lab in the
 
   <div class="buttons mt-4">
     <a href="{{ '/projects/' | relative_url }}" class="button is-primary is-outlined">All student projects &rarr;</a>
-  </div>
-</div>
-{% endif %}
-
-{% comment %} Newest publications that have a first-page picture (scripts/render_paper_teasers.rb). {% endcomment %}
-{% assign teasers = site.data.generated.teasers %}
-{% assign recent_papers = '' | split: '' %}
-{% assign seen_titles = '|' %}
-{% for paper in site.data.generated.publications %}
-  {% capture title_key %}|{{ paper.title | downcase }}|{% endcapture %}
-  {% if recent_papers.size < 9 and teasers[paper.id] %}
-    {% unless seen_titles contains title_key or paper.publication_type contains 'thesis' %}
-      {% assign recent_papers = recent_papers | push: paper %}
-      {% assign seen_titles = seen_titles | append: title_key %}
-    {% endunless %}
-  {% endif %}
-{% endfor %}
-{% if recent_papers.size > 0 %}
-<hr class="pfcl-section-divider">
-
-## Recent papers
-
-<div class="pfcl-project-showcase-section" data-project-showcase>
-  <div class="level is-mobile mb-3">
-    <div class="level-left">
-      <div class="pfcl-showcase-dots" data-showcase-dots aria-label="Paper slide indicators"></div>
-    </div>
-    <div class="level-right pfcl-showcase-nav-desktop">
-      <div class="buttons has-addons mb-0">
-        <button class="button is-small is-outlined is-primary pfcl-showcase-btn" data-showcase-prev aria-label="Previous papers">
-          <i class="fas fa-chevron-left"></i>
-        </button>
-        <button class="button is-small is-outlined is-primary pfcl-showcase-btn" data-showcase-next aria-label="Next papers">
-          <i class="fas fa-chevron-right"></i>
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <div class="pfcl-showcase-track" data-showcase-track tabindex="0" aria-label="Recent papers showcase">
-    {% for first_paper in recent_papers %}
-      {% assign offset = forloop.index0 %}
-      {% assign position = forloop.index0 | modulo: 3 %}
-      {% if position == 0 %}
-        <div class="pfcl-showcase-slide" data-showcase-slide>
-          <div class="columns is-multiline">
-            {% for paper in recent_papers limit: 3 offset: offset %}
-              <div class="column is-4-desktop is-6-tablet is-12-mobile">
-                {% assign paper_preview = teasers[paper.id] %}
-                {% include paper_card.html paper=paper preview=paper_preview %}
-              </div>
-            {% endfor %}
-          </div>
-        </div>
-      {% endif %}
-    {% endfor %}
-  </div>
-
-  <div class="buttons mt-4">
-    <a href="{{ '/publications/' | relative_url }}" class="button is-primary is-outlined">All publications &rarr;</a>
   </div>
 </div>
 {% endif %}
