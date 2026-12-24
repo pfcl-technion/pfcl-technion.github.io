@@ -18,9 +18,9 @@ class HomepageTest < Minitest::Test
     refute_nil projects_pos, "Expected '## Selected projects looking for students' section in index.md"
     refute_nil labs_pos, "Expected '## Research groups' section in index.md"
 
-    assert projects_pos > welcome_pos, "Selected projects looking for students should appear after Welcome"
-    assert news_pos > projects_pos, "News & updates should appear after Selected projects looking for students"
-    assert labs_pos > news_pos, "Research groups should appear after News & updates"
+    assert news_pos > welcome_pos, "News & updates should appear after Welcome"
+    assert projects_pos > news_pos, "Selected projects looking for students should appear after News & updates"
+    assert labs_pos > projects_pos, "Research groups should appear after Selected projects looking for students"
     refute_includes @content, "carousel.html", "Homepage should not include carousel"
   end
 
@@ -67,7 +67,7 @@ class HomepageTest < Minitest::Test
   def test_recent_publications_come_before_projects_and_need_a_picture
     papers = @content.index("## Recent publications")
     refute_nil papers
-    assert_operator papers, :>, @content.index("## Welcome")
+    assert_operator papers, :>, @content.index("## News &amp; updates")
     assert_operator papers, :<, @content.index("## Selected projects looking for students")
     assert_operator @content.index("{% if recent_papers.size > 0 %}"), :<, papers
     assert_includes @content, "teasers[paper.id]"

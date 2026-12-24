@@ -10,6 +10,16 @@ hero_image: "/assets/images/drone2.jpg"
 
 The Philadelphia Flight Control Laboratory, also known as the Control Lab in the Stephen B. Klein faculty of Aerospace Engineering, is comprised of research groups and teaching labs in the fields of Guidance, Navigation, and Control (GNC).
 
+<hr class="pfcl-section-divider">
+
+## News &amp; updates
+
+{% include news_feed.html limit=4 %}
+
+<div class="buttons">
+  <a href="{{ '/news/' | relative_url }}" class="button is-primary is-outlined">All news &amp; updates</a>
+</div>
+
 {% comment %} Newest publications that have a first-page picture (scripts/render_paper_teasers.rb). {% endcomment %}
 {% assign teasers = site.data.generated.teasers %}
 {% assign recent_papers = '' | split: '' %}
@@ -122,16 +132,6 @@ The Philadelphia Flight Control Laboratory, also known as the Control Lab in the
   </div>
 </div>
 {% endif %}
-
-<hr class="pfcl-section-divider">
-
-## News &amp; updates
-
-{% include news_feed.html limit=4 %}
-
-<div class="buttons">
-  <a href="{{ '/news/' | relative_url }}" class="button is-primary is-outlined">All news &amp; updates</a>
-</div>
 
 <hr class="pfcl-section-divider">
 
