@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 require "minitest/autorun"
+require "yaml"
 
 class HeroTest < Minitest::Test
   def setup
@@ -27,6 +28,30 @@ class HeroTest < Minitest::Test
     refute_nil small_block, "Expected an &.is-small block in _sass/pfcl.scss"
     refute_includes small_block, "margin-top: auto", "Small heroes are compact strips and must stay top-anchored"
     refute_includes small_block, "justify-content: flex-end", "Small heroes are compact strips and must stay top-anchored"
+  end
+
+  def test_home_banner_shows_the_faculty_and_technion_logos
+    root = File.expand_path("..", __dir__)
+    front_matter = YAML.safe_load(File.read(File.join(root, "index.md"), encoding: "UTF-8")[/\A---\r?\n(.*?)\r?\n---/m, 1])
+    logos = front_matter.fetch("hero_logos")
+
+    assert_equal ["The Stephen B. Klein Faculty of Aerospace Engineering", "Technion - Israel Institute of Technology"],
+                 logos.map { |logo| logo.fetch("name") }
+    logos.each do |logo|
+      path = File.join(root, logo.fetch("image"))
+      assert File.file?(path), "Missing #{logo['image']}"
+      assert_equal [logo.fetch("width"), logo.fetch("height")], File.binread(path, 8, 16).unpack("NN")
+    end
+    assert_includes File.read(File.join(root, "_includes/hero.html")), 'alt="{{ logo.name | escape }}"'
+  end
+
+  def test_home_banner_artwork_is_decorative_and_exists
+    root = File.expand_path("..", __dir__)
+    art = File.read(File.join(root, "index.md"), encoding: "UTF-8")[/^hero_art: (\S+)/, 1]
+
+    refute_nil art
+    assert File.file?(File.join(root, art)), "Missing #{art}"
+    assert_match(/<img class="pfcl-hero-art"[^\n]*alt=""/, File.read(File.join(root, "_includes/hero.html")))
   end
 
   def test_hero_defaults_to_small_height_across_pages

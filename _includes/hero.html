@@ -6,11 +6,14 @@
 {% assign hero_height_class = page.hero_height | default: 'is-small' %}
 
 <section
-  class="hero {{ hero_height_class }} is-primary pfcl-hero {% if hero_img %}has-background-image{% endif %}"
+  class="hero {{ hero_height_class }} is-primary pfcl-hero {% if hero_img %}has-background-image{% endif %}{% if page.hero_art %} has-hero-art{% endif %}"
   {% if hero_img %}
     style="background-image: url('{{ hero_img | relative_url }}');"
   {% endif %}
 >
+  {% if page.hero_art %}
+    <img class="pfcl-hero-art" src="{{ page.hero_art | relative_url }}" alt="" width="1320" height="780">
+  {% endif %}
   <div class="hero-body">
     <div class="container">
       <h1 class="title is-2">{{ page.title }}</h1>
@@ -19,6 +22,15 @@
       {% endif %}
       {% if page.subtitle %}
         <p class="subtitle is-4 pfcl-hero-subtitle">{{ page.subtitle }}</p>
+      {% endif %}
+      {% if page.hero_logos %}
+        <div class="pfcl-hero-logos">
+          {% for logo in page.hero_logos %}
+            <a href="{{ logo.url }}" target="_blank" rel="noopener noreferrer">
+              <img src="{{ logo.image | relative_url }}" alt="{{ logo.name | escape }}" width="{{ logo.width }}" height="{{ logo.height }}">
+            </a>
+          {% endfor %}
+        </div>
       {% endif %}
       {% if page.hero_link %}
         <div class="my-4">
