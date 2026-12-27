@@ -71,18 +71,25 @@ class HeroTest < Minitest::Test
     refute_includes hero_include, "default: 'is-medium'", "Hero template must not default home page to is-medium"
   end
 
-  def test_content_column_shadow_does_not_cover_or_trap_the_content
-    block = File.read(@style_path)[/body > \.section > \.container::before \{.*?\n  \}/m]
+  def test_content_sheet_overlaps_the_banner_without_covering_or_trapping_the_content
+    block = File.read(@style_path)[/^\/\/ ---- Page content sheet.*?\n\}/m]
 
-    refute_nil block, "Expected the content column shadow in _sass/pfcl.scss"
-    assert_includes block, "box-shadow:"
-    assert_includes block, "pointer-events: none"
-    refute_match(/z-index|background/, block)
+    refute_nil block, "Expected the content sheet in _sass/pfcl.scss"
+    assert_includes block, "margin-top: calc(-1 * var(--sheet-overlap))"
+    assert_includes block, "padding-bottom: var(--sheet-overlap)"
+    assert_match(/> \* \{\s*position: relative/, block)
+    refute_includes block, "z-index:"
   end
 
   def test_home_banner_gradient_is_measured_from_the_middle
     block = File.read(@style_path)[/&\.has-hero-art\s*\{.*?\n  \}/m]
 
     assert_equal 3, block.scan(/#\h{6} calc\(50% [+-] min\(\d+%, [\d.]+rem\)\)/).size
+  end
+
+  def test_home_banner_drone_stays_inside_the_content_on_ultrawide_screens
+    block = File.read(@style_path)[/^  \.pfcl-hero-art\s*\{.*?\n  \}/m]
+
+    assert_match(/left: min\(73%, 50% \+ [\d.]+rem\)/, block)
   end
 end

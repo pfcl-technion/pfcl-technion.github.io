@@ -278,7 +278,7 @@ a {
 
   .pfcl-hero-art {
     height: 122%;
-    left: 73%;
+    left: min(73%, 50% + 32.5rem); // on ultrawide screens, stay inside the content edge
     max-width: none;
     pointer-events: none;
     position: absolute;
@@ -1216,17 +1216,42 @@ select,
   padding: 1.5rem;
 }
 
-// ---- Page content column: soft shadow falling outwards from its left and right edges ----
-// The frame has no fill and no z-index, so it neither covers the content nor traps the inquiry modal.
+// ---- Page content sheet: overlaps the bottom of the banner, with a soft shadow at its sides ----
+// No z-index here, so the sheet neither covers the content nor traps the inquiry modal.
 @media screen and (min-width: 1024px) {
-  body > .section > .container::before {
-    content: "";
-    position: absolute;
-    inset-block: -2.25rem; // section padding less the columns' negative margin: banner to footer
-    inset-inline: calc(-1 * clamp(1.5rem, (100vw - 100%) / 2 - 2.5rem, 4rem));
-    box-shadow: 0 0 2.25rem rgba(0, 27, 84, 0.2);
-    clip-path: inset(0 -4rem); // sides only
-    pointer-events: none;
+  body {
+    --sheet-overlap: 2.5rem;
+    background-color: #eef2f7;
+  }
+
+  .pfcl-hero.is-primary {
+    isolation: isolate; // the sheet paints over the banner's own layers
+    padding-bottom: var(--sheet-overlap); // keeps the logos and title centered in the visible part
+
+    .pfcl-hero-art {
+      height: calc((100% - var(--sheet-overlap)) * 1.22);
+      top: calc(50% - var(--sheet-overlap) / 2);
+    }
+
+    + .section {
+      margin-top: calc(-1 * var(--sheet-overlap));
+    }
+  }
+
+  body > .section > .container {
+    &::before {
+      content: "";
+      position: absolute;
+      inset-block: -2.25rem; // section padding less the columns' negative margin: down to the footer
+      inset-inline: calc(-1 * clamp(1.5rem, (100vw - 100%) / 2 - 2.5rem, 4rem));
+      background: #ffffff;
+      box-shadow: 0 0 2.25rem rgba(0, 27, 84, 0.2);
+      clip-path: inset(0 -4rem); // sides only
+    }
+
+    > * {
+      position: relative; // above the sheet
+    }
   }
 }
 
