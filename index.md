@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Control Lab
+title: Control Labs
 hero_logos:
   - name: Technion - Israel Institute of Technology
     image: /assets/images/hero_symbol_technion.png
