@@ -7,11 +7,15 @@ hero_logos:
     url: https://www.technion.ac.il/en/home-2/
     width: 171
     height: 270
+    letter_top: 47.5
+    letter_bottom: 230
   - name: The Stephen B. Klein Faculty of Aerospace Engineering
     image: /assets/images/hero_logo_aerospace.png
     url: https://aerospace.technion.ac.il/
     width: 706
     height: 270
+    letter_top: 102.7
+    letter_bottom: 268.7
 hide_hero: false
 hero_image: none
 hero_art: /assets/images/hero_drone.webp

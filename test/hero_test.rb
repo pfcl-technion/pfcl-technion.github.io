@@ -41,6 +41,8 @@ class HeroTest < Minitest::Test
       path = File.join(root, logo.fetch("image"))
       assert File.file?(path), "Missing #{logo['image']}"
       assert_equal [logo.fetch("width"), logo.fetch("height")], File.binread(path, 8, 16).unpack("NN")
+      assert_operator logo.fetch("letter_top"), :<, logo.fetch("letter_bottom")
+      assert_operator logo.fetch("letter_bottom"), :<=, logo.fetch("height")
     end
     assert_includes File.read(File.join(root, "_includes/hero.html")), 'alt="{{ logo.name | escape }}"'
   end

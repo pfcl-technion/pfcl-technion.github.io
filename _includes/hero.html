@@ -27,7 +27,7 @@
         <div class="pfcl-hero-logos">
           {% for logo in page.hero_logos %}
             <a href="{{ logo.url }}" target="_blank" rel="noopener noreferrer">
-              <img src="{{ logo.image | relative_url }}" alt="{{ logo.name | escape }}" width="{{ logo.width }}" height="{{ logo.height }}">
+              <img src="{{ logo.image | relative_url }}" alt="{{ logo.name | escape }}" width="{{ logo.width }}" height="{{ logo.height }}" style="--logo-height: {{ logo.height }}; --letter-top: {{ logo.letter_top }}; --letter-bottom: {{ logo.letter_bottom }}">
             </a>
           {% endfor %}
         </div>

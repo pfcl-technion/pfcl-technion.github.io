@@ -231,12 +231,12 @@ a {
     // Wide screens: one row, logos first and the page title beside them.
     @media screen and (min-width: 1024px) {
       &.is-small .hero-body {
-        padding-bottom: 5.6rem;
-        padding-top: 5.6rem;
+        padding-bottom: 5.25rem;
+        padding-top: 5.25rem;
       }
 
       .container {
-        align-items: center;
+        align-items: stretch;
         display: flex;
         gap: 1.5rem;
       }
@@ -248,10 +248,11 @@ a {
       &.is-small .title {
         border-left: 1px solid rgba(255, 255, 255, 0.45);
         font-size: 2.75rem;
-        line-height: 5rem;
+        line-height: 0.9;
         margin-bottom: 0;
         order: 1;
         padding-left: 1.5rem;
+        padding-top: calc(var(--tet-above) + var(--tet-height) / 2 - 0.45em); // centered on the letter
         white-space: nowrap;
       }
     }
@@ -264,7 +265,7 @@ a {
 
     @media screen and (min-width: 1408px) {
       &.is-small .title {
-        font-size: 4.5rem;
+        font-size: 4.2rem; // capitals as tall as the letter
       }
     }
   }
@@ -308,8 +309,18 @@ a {
     margin-bottom: 0.5rem !important;
   }
 
+  // Both logos are drawn around the Hebrew letter tet. Each one is scaled and
+  // shifted so the letter's top and bottom edges line up between them.
+  // letter_top and letter_bottom in the front matter are measured in image pixels.
+  --tet-height: 3.07rem;
+  --tet-above: calc(var(--tet-height) * 0.62); // room for the tallest part over the letter
+
+  @media screen and (max-width: 768px) {
+    --tet-height: 2.46rem;
+  }
+
   .pfcl-hero-logos {
-    align-items: center;
+    align-items: stretch;
     display: flex;
     gap: 1.5rem;
     margin-top: 1rem;
@@ -336,7 +347,10 @@ a {
     img {
       display: block;
       filter: drop-shadow(0 1px 4px rgba(0, 14, 31, 0.5));
-      height: 5rem;
+      --tet-scale: calc(var(--tet-height) / (var(--letter-bottom) - var(--letter-top)));
+
+      height: calc(var(--tet-scale) * var(--logo-height));
+      margin-top: calc(var(--tet-above) - var(--tet-scale) * var(--letter-top));
       max-width: none;
       width: auto;
     }
@@ -346,10 +360,6 @@ a {
 
       a + a {
         padding-left: 1.1rem;
-      }
-
-      img {
-        height: 4rem;
       }
     }
   }
