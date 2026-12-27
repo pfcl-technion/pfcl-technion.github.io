@@ -210,7 +210,13 @@ a {
   }
 
   &.has-hero-art {
-    background: linear-gradient(100deg, #000e1f 0%, #001b54 55%, #00235f 100%);
+    // Measured from the middle: past 1440px the end colors continue outwards, so the center stays the same.
+    background: linear-gradient(
+      100deg,
+      #000e1f calc(50% - min(50%, 45rem)),
+      #001b54 calc(50% + min(5%, 4.5rem)),
+      #00235f calc(50% + min(50%, 45rem))
+    );
     overflow: hidden;
 
     .hero-body {
@@ -1208,6 +1214,20 @@ select,
   border-left: 3px solid #31bfe4;
   background: #f8fafc;
   padding: 1.5rem;
+}
+
+// ---- Page content column: soft shadow falling outwards from its left and right edges ----
+// The frame has no fill and no z-index, so it neither covers the content nor traps the inquiry modal.
+@media screen and (min-width: 1024px) {
+  body > .section > .container::before {
+    content: "";
+    position: absolute;
+    inset-block: -2.25rem; // section padding less the columns' negative margin: banner to footer
+    inset-inline: calc(-1 * clamp(1.5rem, (100vw - 100%) / 2 - 2.5rem, 4rem));
+    box-shadow: 0 0 2.25rem rgba(0, 27, 84, 0.2);
+    clip-path: inset(0 -4rem); // sides only
+    pointer-events: none;
+  }
 }
 
 // ---- Directions Google Maps embed container ----

@@ -70,5 +70,19 @@ class HeroTest < Minitest::Test
     assert_includes hero_include, "hero_height | default: 'is-small'", "Hero template should default to is-small"
     refute_includes hero_include, "default: 'is-medium'", "Hero template must not default home page to is-medium"
   end
-end
 
+  def test_content_column_shadow_does_not_cover_or_trap_the_content
+    block = File.read(@style_path)[/body > \.section > \.container::before \{.*?\n  \}/m]
+
+    refute_nil block, "Expected the content column shadow in _sass/pfcl.scss"
+    assert_includes block, "box-shadow:"
+    assert_includes block, "pointer-events: none"
+    refute_match(/z-index|background/, block)
+  end
+
+  def test_home_banner_gradient_is_measured_from_the_middle
+    block = File.read(@style_path)[/&\.has-hero-art\s*\{.*?\n  \}/m]
+
+    assert_equal 3, block.scan(/#\h{6} calc\(50% [+-] min\(\d+%, [\d.]+rem\)\)/).size
+  end
+end
