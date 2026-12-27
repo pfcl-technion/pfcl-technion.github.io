@@ -2,15 +2,15 @@
 layout: page
 title: Control Lab
 hero_logos:
-  - name: The Stephen B. Klein Faculty of Aerospace Engineering
-    image: /assets/images/hero_logo_aerospace.png
-    url: https://aerospace.technion.ac.il/
-    width: 706
-    height: 270
   - name: Technion - Israel Institute of Technology
     image: /assets/images/hero_symbol_technion.png
     url: https://www.technion.ac.il/en/home-2/
     width: 171
+    height: 270
+  - name: The Stephen B. Klein Faculty of Aerospace Engineering
+    image: /assets/images/hero_logo_aerospace.png
+    url: https://aerospace.technion.ac.il/
+    width: 706
     height: 270
 hide_hero: false
 hero_image: none

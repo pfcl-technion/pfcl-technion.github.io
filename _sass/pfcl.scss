@@ -227,6 +227,40 @@ a {
         padding-top: 2.75rem;
       }
     }
+
+    // Wide screens: one row, logos first and the page title beside them.
+    @media screen and (min-width: 1024px) {
+      &.is-small .hero-body {
+        padding-bottom: 5.6rem;
+        padding-top: 5.6rem;
+      }
+
+      .container {
+        align-items: center;
+        display: flex;
+        gap: 1.5rem;
+      }
+
+      .pfcl-hero-logos {
+        margin-top: 0;
+      }
+
+      &.is-small .title {
+        border-left: 1px solid rgba(255, 255, 255, 0.45);
+        font-size: 3rem;
+        line-height: 5rem;
+        margin-bottom: 0;
+        order: 1;
+        padding-left: 1.5rem;
+        white-space: nowrap;
+      }
+    }
+
+    @media screen and (min-width: 1216px) {
+      &.is-small .title {
+        font-size: 4.5rem;
+      }
+    }
   }
 
   .pfcl-hero-art {
@@ -239,6 +273,10 @@ a {
     transform: translate(-50%, -50%);
     width: auto;
     z-index: 1;
+
+    @media screen and (max-width: 1407px) {
+      left: 84%;
+    }
 
     @media screen and (max-width: 768px) {
       left: 88%;

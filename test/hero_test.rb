@@ -30,12 +30,12 @@ class HeroTest < Minitest::Test
     refute_includes small_block, "justify-content: flex-end", "Small heroes are compact strips and must stay top-anchored"
   end
 
-  def test_home_banner_shows_the_faculty_and_technion_logos
+  def test_home_banner_shows_the_technion_and_faculty_logos
     root = File.expand_path("..", __dir__)
     front_matter = YAML.safe_load(File.read(File.join(root, "index.md"), encoding: "UTF-8")[/\A---\r?\n(.*?)\r?\n---/m, 1])
     logos = front_matter.fetch("hero_logos")
 
-    assert_equal ["The Stephen B. Klein Faculty of Aerospace Engineering", "Technion - Israel Institute of Technology"],
+    assert_equal ["Technion - Israel Institute of Technology", "The Stephen B. Klein Faculty of Aerospace Engineering"],
                  logos.map { |logo| logo.fetch("name") }
     logos.each do |logo|
       path = File.join(root, logo.fetch("image"))
@@ -52,6 +52,15 @@ class HeroTest < Minitest::Test
     refute_nil art
     assert File.file?(File.join(root, art)), "Missing #{art}"
     assert_match(/<img class="pfcl-hero-art"[^\n]*alt=""/, File.read(File.join(root, "_includes/hero.html")))
+  end
+
+  def test_home_banner_title_sits_beside_the_logos_on_wide_screens
+    block = File.read(@style_path)[/&\.has-hero-art\s*\{.*?\n  \}/m]
+
+    refute_nil block, "Expected an &.has-hero-art block in _sass/pfcl.scss"
+    wide = block[/@media screen and \(min-width: 1024px\).*/m]
+    assert_match(/\.container \{[^}]*display: flex;/m, wide)
+    assert_match(/\.title \{[^}]*order: 1;/m, wide, "The title must follow the logos")
   end
 
   def test_hero_defaults_to_small_height_across_pages
