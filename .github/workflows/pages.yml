@@ -97,12 +97,12 @@ jobs:
         with:
           node-version: 24
 
-      - name: Render still showcase
+      - name: Render static showcase
         continue-on-error: true
         timeout-minutes: 5
         run: |
           sudo chown -R "$USER" _site
-          node scripts/render_showcase_still.mjs
+          node scripts/render_showcase_static.mjs
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
