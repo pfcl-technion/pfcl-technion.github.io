@@ -36,6 +36,7 @@ The website is built with:
 - Dedication (`/dedication/`, `dedication.md`): Historical dedication to the Philadelphia community.
 - Contact (`/contact/`, `contact.md`): Address, map, email, and phone contact details.
 - Showcase (`/showcase/`, `showcase.md`): Digital signage display mode for hallway displays (high contrast, sharp borders, live rotating slides).
+- Still showcase (`/showcase-still/`): the showcase slides as plain 1080p pictures for displays that cannot run Chromium. Not a source page: `scripts/render_showcase_still.mjs` adds it to `_site` after the build in the daily deploy.
 - Compliance & Policy: `accessibility.md`, `privacy.md`.
 
 ### Shared Data (`_data/`)

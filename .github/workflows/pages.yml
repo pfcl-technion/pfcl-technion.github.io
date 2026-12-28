@@ -91,6 +91,19 @@ jobs:
       - name: Build site (production)
         run: docker compose run -e JEKYLL_ENV=production --rm site bundle exec jekyll build --trace
 
+      # Optional extra: the live showcase works without it, and displays keep the pictures they have.
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Render still showcase
+        continue-on-error: true
+        timeout-minutes: 5
+        run: |
+          sudo chown -R "$USER" _site
+          node scripts/render_showcase_still.mjs
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
