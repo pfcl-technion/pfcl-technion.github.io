@@ -67,7 +67,7 @@ class HomepageTest < Minitest::Test
   def test_recent_publications_come_before_projects_and_need_a_picture
     papers = @content.index("## Recent publications")
     refute_nil papers
-    assert_operator papers, :>, @content.index("## News &amp; updates")
+    assert_operator papers, :<, @content.index("## News &amp; updates")
     assert_operator papers, :<, @content.index("## Selected projects looking for students")
     assert_operator @content.index("{% if recent_papers.size > 0 %}"), :<, papers
     assert_includes @content, "teasers[paper.id]"
