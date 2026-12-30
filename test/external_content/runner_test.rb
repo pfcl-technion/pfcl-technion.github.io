@@ -73,11 +73,12 @@ class ExternalContentRunnerTest < Minitest::Test
       run_pipeline(dir)
 
       records = JSON.parse(File.read(File.join(dir, "publications.json")))
-      paper = records.find { |record| record["doi"] == "10.1109/tcst.2018.2870571" }
+      casy = records.select { |record| record.fetch("lab_ids").include?("casy") }
+      assert_equal [2025, 2026], casy.map { |record| record.fetch("year") }.uniq.sort
+      paper = casy.find { |record| record["doi"] == "10.1002/oca.70090" }
       refute_nil paper
-      assert_includes paper.fetch("lab_ids"), "casy"
       assert_includes paper.fetch("source_names"), "Tal Shima on Google Scholar"
-      assert_equal "https://doi.org/10.1109/tcst.2018.2870571", paper.fetch("canonical_url")
+      assert_equal "https://doi.org/10.1002/oca.70090", paper.fetch("canonical_url")
     end
   end
 

@@ -7,7 +7,7 @@ permalink: /publications/
 
 {% assign publications = site.data.generated.publications %}
 {% if publications and publications.size > 0 %}
-  <p class="mb-5">The CASY listing follows Tal Shima’s Google Scholar profile and includes work published before the lab was founded.</p>
+  <p class="mb-5">The CASY listing covers Tal Shima’s publications from 2025 and 2026.</p>
   {% assign publication_groups = publications | group_by: 'year' | sort: 'name' | reverse %}
   <div class="pfcl-publications">
     {% for group in publication_groups %}
