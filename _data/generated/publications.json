@@ -48,7 +48,7 @@
       {
         "lab_id": "casy",
         "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
+        "revision": "ce6d637473290c4e28cc59f1c2549c6654f44292",
         "source_key": "shima-TIZ-Mc8IlK0C",
         "source_name": "Tal Shima on Google Scholar",
         "source_path": "_bibliography/TalShima.bib"
@@ -342,7 +342,7 @@
       {
         "lab_id": "casy",
         "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
+        "revision": "ce6d637473290c4e28cc59f1c2549c6654f44292",
         "source_key": "shima-g3aElNc5_aQC",
         "source_name": "Tal Shima on Google Scholar",
         "source_path": "_bibliography/TalShima.bib"
@@ -412,7 +412,7 @@
       {
         "lab_id": "casy",
         "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
+        "revision": "ce6d637473290c4e28cc59f1c2549c6654f44292",
         "source_key": "shima-hMsQuOkrut0C",
         "source_name": "Tal Shima on Google Scholar",
         "source_path": "_bibliography/TalShima.bib"
@@ -475,7 +475,7 @@
       {
         "lab_id": "casy",
         "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
+        "revision": "ce6d637473290c4e28cc59f1c2549c6654f44292",
         "source_key": "shima-EYYDruWGBe4C",
         "source_name": "Tal Shima on Google Scholar",
         "source_path": "_bibliography/TalShima.bib"
@@ -609,7 +609,7 @@
       {
         "lab_id": "casy",
         "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
+        "revision": "ce6d637473290c4e28cc59f1c2549c6654f44292",
         "source_key": "shima-p__nRnzSRKYC",
         "source_name": "Tal Shima on Google Scholar",
         "source_path": "_bibliography/TalShima.bib"
@@ -741,7 +741,7 @@
       {
         "lab_id": "casy",
         "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
+        "revision": "ce6d637473290c4e28cc59f1c2549c6654f44292",
         "source_key": "shima-L7CI7m0gUJcC",
         "source_name": "Tal Shima on Google Scholar",
         "source_path": "_bibliography/TalShima.bib"
@@ -773,7 +773,7 @@
       {
         "lab_id": "casy",
         "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
+        "revision": "ce6d637473290c4e28cc59f1c2549c6654f44292",
         "source_key": "shima-BUYA1_V_uYcC",
         "source_name": "Tal Shima on Google Scholar",
         "source_path": "_bibliography/TalShima.bib"
@@ -865,7 +865,7 @@
       {
         "lab_id": "casy",
         "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
+        "revision": "ce6d637473290c4e28cc59f1c2549c6654f44292",
         "source_key": "shima-AvfA0Oy_GE0C",
         "source_name": "Tal Shima on Google Scholar",
         "source_path": "_bibliography/TalShima.bib"
@@ -897,7 +897,7 @@
       {
         "lab_id": "casy",
         "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
+        "revision": "ce6d637473290c4e28cc59f1c2549c6654f44292",
         "source_key": "shima-vDijr-p_gm4C",
         "source_name": "Tal Shima on Google Scholar",
         "source_path": "_bibliography/TalShima.bib"
@@ -932,7 +932,7 @@
       {
         "lab_id": "casy",
         "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
+        "revision": "ce6d637473290c4e28cc59f1c2549c6654f44292",
         "source_key": "shima-URolC5Kub84C",
         "source_name": "Tal Shima on Google Scholar",
         "source_path": "_bibliography/TalShima.bib"
@@ -1375,69 +1375,6 @@
   },
   {
     "authors": [
-      "Maximillian Fainkich",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.23919/ecc64448.2024.10590802",
-    "date_precision": "month",
-    "doi": "10.23919/ecc64448.2024.10590802",
-    "id": "publication:doi:10.23919/ecc64448.2024.10590802",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 6,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-epqYDVWIO7EC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Cooperative Guidance for Simultaneous Interception Using Multiple Sliding Surfaces",
-    "venue": "2024 European Control Conference (ECC)",
-    "year": 2024
-  },
-  {
-    "authors": [
-      "Vitaly Shalumov",
-      "Gleb Merkulov",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/med61351.2024.10566176",
-    "date_precision": "month",
-    "doi": "10.1109/med61351.2024.10566176",
-    "id": "publication:doi:10.1109/med61351.2024.10566176",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 6,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-zLWjf1WUPmwC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Delayed Decision Guidance in an Integrated Midcourse-Terminal Engagement for Conventional Interceptors",
-    "venue": "2024 32nd Mediterranean Conference on Control and Automation (MED)",
-    "year": 2024
-  },
-  {
-    "authors": [
       "Miel Sharf",
       "Daniel Zelazo"
     ],
@@ -1592,69 +1529,6 @@
   },
   {
     "authors": [
-      "Gleb Merkulov",
-      "Vladimir Turetsky",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/control60310.2024.10532056",
-    "date_precision": "month",
-    "doi": "10.1109/control60310.2024.10532056",
-    "id": "publication:doi:10.1109/control60310.2024.10532056",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 4,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-EkHepimYqZsC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Non-Linear-Quadratic Optimal Control Problem for a Unicycle: Maximin Solution",
-    "venue": "2024 UKACC 14th International Conference on Control (CONTROL)",
-    "year": 2024
-  },
-  {
-    "authors": [
-      "Siddhardha Kedarisetty",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g007753",
-    "date_precision": "month",
-    "doi": "10.2514/1.g007753",
-    "id": "publication:doi:10.2514/1.g007753",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 3,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-uc_IGeMz5qoC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Sinusoidal Guidance",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2024
-  },
-  {
-    "authors": [
       "I. Lev-Yehudi",
       "M. Barenboim",
       "V. Indelman"
@@ -1714,73 +1588,6 @@
     ],
     "title": "Bearing-Based Formation Stabilization Using Event-Triggered Control",
     "venue": "International Journal on Robust and Nonlinear Control",
-    "year": 2024
-  },
-  {
-    "authors": [
-      "Twinkle Tripathy",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1016/j.automatica.2023.111315",
-    "date_precision": "month",
-    "doi": "10.1016/j.automatica.2023.111315",
-    "id": "publication:doi:10.1016/j.automatica.2023.111315",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-0KyAp5RtaNEC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "On convergence results for nonlinear cyclic pursuit strategies",
-    "venue": "Automatica",
-    "year": 2024
-  },
-  {
-    "authors": [
-      "Gleb Merkulov",
-      "Eran Iceland",
-      "Shay Michaeli",
-      "Yosef Riechkind",
-      "Oren Gal",
-      "Ariel Barel",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2024-0125",
-    "date_precision": "month",
-    "doi": "10.2514/6.2024-0125",
-    "id": "publication:doi:10.2514/6.2024-0125",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-ipzZ9siozwsC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Reinforcement Learning Based Decentralized Weapon-Target Assignment and Guidance",
-    "venue": "AIAA SCITECH 2024 Forum",
     "year": 2024
   },
   {
@@ -1870,37 +1677,6 @@
     ],
     "title": "Novel Class of Expected Value Bounds and Applications in Belief Space Planning",
     "venue": "Technion - Israel Institute of Technology",
-    "year": 2024
-  },
-  {
-    "authors": [
-      "Gleb Merkulov",
-      "Vladimir Turetsky",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.23952/cot.2024.39",
-    "date_precision": "year",
-    "doi": "10.23952/cot.2024.39",
-    "id": "publication:doi:10.23952/cot.2024.39",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-uWiczbcajpAC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Optimization of impact-time control for variable speed interceptor: Numerical aspects",
-    "venue": "Communications in Optimization Theory",
     "year": 2024
   },
   {
@@ -2496,39 +2272,6 @@
   },
   {
     "authors": [
-      "Bhargav Jha",
-      "Ujjwal Gupta",
-      "Vladimir Turetsky",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/tcst.2022.3215462",
-    "date_precision": "month",
-    "doi": "10.1109/tcst.2022.3215462",
-    "id": "publication:doi:10.1109/tcst.2022.3215462",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 5,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-t7zJ5fGR-2UC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Game Theoretic Approach for Robust Trajectory Tracking by a Multirotor",
-    "venue": "IEEE Transactions on Control Systems Technology",
-    "year": 2023
-  },
-  {
-    "authors": [
       "Daniel Zelazo",
       "Marco Fabris",
       "Liat Peled-Eitan"
@@ -2556,38 +2299,6 @@
     ],
     "title": "Distributed Identification of Leader Agents in Semi-Autonomous Networks",
     "venue": "62nd Israel Annual Conference on Aerospace Sciences",
-    "year": 2023
-  },
-  {
-    "authors": [
-      "Gleb Merkulov",
-      "Martin Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2023-1472",
-    "date_precision": "month",
-    "doi": "10.2514/6.2023-1472",
-    "id": "publication:doi:10.2514/6.2023-1472",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-9Nmd_mFXekcC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Virtual Target Approach for Emulating Advanced Guidance Laws on Conventional Interceptors",
-    "venue": "AIAA SCITECH 2023 Forum",
     "year": 2023
   },
   {
@@ -2738,38 +2449,6 @@
     "title": "Nonmyopic Distilled Data Association Belief Space Planning Under Budget Constraints",
     "venue": "Robotics Research",
     "year": 2023
-  },
-  {
-    "authors": [
-      "Bhargav Jha",
-      "Zheng Chen",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1016/j.automatica.2022.110637",
-    "date_precision": "month",
-    "doi": "10.1016/j.automatica.2022.110637",
-    "id": "publication:doi:10.1016/j.automatica.2022.110637",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 12,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-XD-gHx7UXLsC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Time-optimal Dubins trajectory for moving obstacle avoidance",
-    "venue": "Automatica",
-    "year": 2022
   },
   {
     "authors": [
@@ -3013,38 +2692,6 @@
     ],
     "title": "Adaptive Information Belief Space Planning",
     "venue": "the 31st International Joint Conference on Artificial Intelligence and the 25th European Conference on Artificial Intelligence (IJCAI-ECAI)",
-    "year": 2022
-  },
-  {
-    "authors": [
-      "Gleb Merkulov",
-      "Martin Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.23919/ecc55457.2022.9838427",
-    "date_precision": "month",
-    "doi": "10.23919/ecc55457.2022.9838427",
-    "id": "publication:doi:10.23919/ecc55457.2022.9838427",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 7,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-VLnqNzywnoUC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Virtual Target Approach for Multi-Evader Intercept",
-    "venue": "2022 European Control Conference (ECC)",
     "year": 2022
   },
   {
@@ -3297,38 +2944,6 @@
   },
   {
     "authors": [
-      "Gleb Merkulov",
-      "Martin Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g006190",
-    "date_precision": "month",
-    "doi": "10.2514/1.g006190",
-    "id": "publication:doi:10.2514/1.g006190",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 2,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-2KloaMYe4IUC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Minimum-Effort Impact-Time Control Guidance Using Quadratic Kinematics Approximation",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2022
-  },
-  {
-    "authors": [
       "Miel Sharf",
       "Anne Romer",
       "Daniel Zelazo",
@@ -3392,103 +3007,6 @@
     ],
     "title": "Economic Dispatch of a Single Micro-Gas Turbine Under CHP Operation with Uncertain Demands",
     "venue": "Applied Energy",
-    "year": 2022
-  },
-  {
-    "authors": [
-      "Gleb Merkulov",
-      "Martin Weiss",
-      "Tal Y. Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2022-2038",
-    "date_precision": "month",
-    "doi": "10.2514/6.2022-2038",
-    "id": "publication:doi:10.2514/6.2022-2038",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-35r97b3x0nAC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Minimum-Effort Guidance Using Quadratic Kinematics Approximation",
-    "venue": "AIAA SCITECH 2022 Forum",
-    "year": 2022
-  },
-  {
-    "authors": [
-      "Bhargav Jha",
-      "Ujjwal Gupta",
-      "Vladimir Turetsky",
-      "Tal Y. Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2022-1396",
-    "date_precision": "month",
-    "doi": "10.2514/6.2022-1396",
-    "id": "publication:doi:10.2514/6.2022-1396",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-j8SEvjWlNXcC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Robust Trajectory Tracking by a Multicopter Platform: A Game Against Nature",
-    "venue": "AIAA SCITECH 2022 Forum",
-    "year": 2022
-  },
-  {
-    "authors": [
-      "Bhargav Jha",
-      "Zheng Chen",
-      "Tal Y. Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2022-1086",
-    "date_precision": "month",
-    "doi": "10.2514/6.2022-1086",
-    "id": "publication:doi:10.2514/6.2022-1086",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-fEOibwPWpKIC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Shortest Bounded Curvature Trajectory Via A Moving Circle: Theory and Applications",
-    "venue": "AIAA SCITECH 2022 Forum",
     "year": 2022
   },
   {
@@ -3603,36 +3121,6 @@
     ],
     "title": "Introducing PIVOT: Predictive Incremental Variable Ordering Tactic for Efficient Belief Space Planning",
     "venue": "Robotics Research",
-    "year": 2022
-  },
-  {
-    "authors": [
-      "M Weiss",
-      "V Shalumov",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3AuJ-U7cs_P_0C",
-    "date_precision": "year",
-    "id": "publication:sha256:ca5c7b8aa022e7f15309",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-uJ-U7cs_P_0C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Minimum effort pursuit guidance with multiple delayed engagement decisions",
-    "venue": "Journal of Guidance, Control, and Dynamics",
     "year": 2022
   },
   {
@@ -3820,71 +3308,6 @@
   },
   {
     "authors": [
-      "Vladimir Turetsky",
-      "Martin Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/taes.2021.3083574",
-    "date_precision": "month",
-    "doi": "10.1109/taes.2021.3083574",
-    "id": "publication:doi:10.1109/taes.2021.3083574",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 10,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-tzM49s52ZIMC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "A Combined Linear–Quadratic/Bounded Control Differential Game Guidance Law",
-    "venue": "IEEE Transactions on Aerospace and Electronic Systems",
-    "year": 2021
-  },
-  {
-    "authors": [
-      "David Löbl",
-      "Florian Holzapfel",
-      "Martin Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g004425",
-    "date_precision": "month",
-    "doi": "10.2514/1.g004425",
-    "id": "publication:doi:10.2514/1.g004425",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 9,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-_Re3VWB3Y0AC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Cooperative Docking Guidance and Control with Application to Civil Autonomous Aerial Refueling",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2021
-  },
-  {
-    "authors": [
       "Y. Feldman",
       "V. Indelman"
     ],
@@ -4004,37 +3427,6 @@
     ],
     "title": "Efficient Modification of the Upper Triangular Square Root Matrix on Variable Reordering",
     "venue": "IEEE Robotics and Automation Letters (RA-L)",
-    "year": 2021
-  },
-  {
-    "authors": [
-      "Martin Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g005017",
-    "date_precision": "month",
-    "doi": "10.2514/1.g005017",
-    "id": "publication:doi:10.2514/1.g005017",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 3,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-tKAzc9rXhukC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Linear Quadratic Minimum-Effort, Specify-Performance Approach to Missile Guidance",
-    "venue": "Journal of Guidance, Control, and Dynamics",
     "year": 2021
   },
   {
@@ -4212,39 +3604,6 @@
   },
   {
     "authors": [
-      "Benjamin Zadka",
-      "Twinkle Tripathy",
-      "Ronny Tsalik",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g005065",
-    "date_precision": "month",
-    "doi": "10.2514/1.g005065",
-    "id": "publication:doi:10.2514/1.g005065",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 12,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-W5xh706n7nkC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Consensus-Based Cooperative Geometrical Rules for Simultaneous Target Interception",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2020
-  },
-  {
-    "authors": [
       "Elad Michael",
       "Daniel Zelazo",
       "Tony A. Wood",
@@ -4275,38 +3634,6 @@
     ],
     "title": "Optimization with Networked Zeroth-Order Oracles",
     "venue": "IEEE Conference on Decision and Control",
-    "year": 2020
-  },
-  {
-    "authors": [
-      "Bhargav Jha",
-      "Zheng Chen",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1016/j.automatica.2020.109192",
-    "date_precision": "month",
-    "doi": "10.1016/j.automatica.2020.109192",
-    "id": "publication:doi:10.1016/j.automatica.2020.109192",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 11,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-Fu2w8maKXqMC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "On shortest Dubins path via a circular boundary",
-    "venue": "Automatica",
     "year": 2020
   },
   {
@@ -4470,70 +3797,6 @@
   },
   {
     "authors": [
-      "Robert Fonod",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/taes.2019.2935642",
-    "date_precision": "month",
-    "doi": "10.1109/taes.2019.2935642",
-    "id": "publication:doi:10.1109/taes.2019.2935642",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 6,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-1yQoGdGgb4wC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Wingman-Based Estimation and Guidance for a Sensorless PN-Guided Pursuer",
-    "venue": "IEEE Transactions on Aerospace and Electronic Systems",
-    "year": 2020
-  },
-  {
-    "authors": [
-      "Benjamin Zadka",
-      "Twinkle Tripathy",
-      "Ronny Tsalik",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.23919/ecc51009.2020.9143934",
-    "date_precision": "month",
-    "doi": "10.23919/ecc51009.2020.9143934",
-    "id": "publication:doi:10.23919/ecc51009.2020.9143934",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 5,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-uLbwQdceFCQC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "A Max-Consensus Cyclic Pursuit Based Guidance Law for Simultaneous Target Interception",
-    "venue": "2020 European Control Conference (ECC)",
-    "year": 2020
-  },
-  {
-    "authors": [
       "Hao Chen",
       "Daniel Zelazo",
       "Xiangke Wang",
@@ -4563,36 +3826,6 @@
     ],
     "title": "Convergence Analysis of Signed Nonlinear Networks",
     "venue": "IEEE Transactions on Control of Network Systems",
-    "year": 2020
-  },
-  {
-    "authors": [
-      "V Turetsky",
-      "M Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3AevX43VCCuoAC",
-    "date_precision": "year",
-    "id": "publication:sha256:a62643d083694938814f",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-evX43VCCuoAC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "incollection",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Combined linear quadratic/bounded control differential game with delayed pursuit decision",
-    "venue": "Control Theory and Theory of Generalized Solutions of Hamilton–Jacobi Equations",
     "year": 2020
   },
   {
@@ -4681,67 +3914,6 @@
     ],
     "title": "Pointing Consensus and Bearing-Based Solutions to the Fermat–Weber Location Problem",
     "venue": "IEEE Transactions on Automatic Control",
-    "year": 2020
-  },
-  {
-    "authors": [
-      "V Turetsky",
-      "M Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3AyB1At4FlUx8C",
-    "date_precision": "year",
-    "id": "publication:sha256:23d5e6ee1ba47f6cf16d",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-yB1At4FlUx8C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Pursuit-evasion game with delayed pursuit decision",
-    "venue": "IACAS 2020-60th Israel Annual Conference on Aerospace Sciences",
-    "year": 2020
-  },
-  {
-    "authors": [
-      "Bhargav Jha",
-      "Zheng Chen",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1016/j.ifacol.2020.12.2554",
-    "date_precision": "year",
-    "doi": "10.1016/j.ifacol.2020.12.2554",
-    "id": "publication:doi:10.1016/j.ifacol.2020.12.2554",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-ZfRJV9d4-WMC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Shortest Bounded-Curvature Paths Via Circumferential Envelope of a Circle",
-    "venue": "IFAC-PapersOnLine",
     "year": 2020
   },
   {
@@ -4835,38 +4007,6 @@
     ],
     "title": "Maximum Hands-Off Distributed Bearing-Based Formation Control",
     "venue": "IEEE Conference on Decision and Control",
-    "year": 2019
-  },
-  {
-    "authors": [
-      "Vladimir Turetsky",
-      "Martin Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g004393",
-    "date_precision": "month",
-    "doi": "10.2514/1.g004393",
-    "id": "publication:doi:10.2514/1.g004393",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 12,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-PR6Y55bgFSsC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Minimum Effort Pursuit Guidance with Delayed Engagement Decision",
-    "venue": "Journal of Guidance, Control, and Dynamics",
     "year": 2019
   },
   {
@@ -5025,69 +4165,6 @@
   },
   {
     "authors": [
-      "Zheng Chen",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g004341",
-    "date_precision": "month",
-    "doi": "10.2514/1.g004341",
-    "id": "publication:doi:10.2514/1.g004341",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 11,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-ye4kPcJQO24C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Nonlinear Optimal Guidance for Intercepting a Stationary Target",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2019
-  },
-  {
-    "authors": [
-      "Bhargav Jha",
-      "Vladimir Turetsky",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/tcst.2018.2870571",
-    "date_precision": "month",
-    "doi": "10.1109/tcst.2018.2870571",
-    "id": "publication:doi:10.1109/tcst.2018.2870571",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 11,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-_B80troHkn4C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Robust Path Tracking by a Dubins Ground Vehicle",
-    "venue": "IEEE Transactions on Control Systems Technology",
-    "year": 2019
-  },
-  {
-    "authors": [
       "K. Elimelech",
       "V. Indelman"
     ],
@@ -5148,70 +4225,6 @@
   },
   {
     "authors": [
-      "Ronny Tsalik",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g004074",
-    "date_precision": "month",
-    "doi": "10.2514/1.g004074",
-    "id": "publication:doi:10.2514/1.g004074",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-LjlpjdlvIbIC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Circular Impact-Time Guidance",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2019
-  },
-  {
-    "authors": [
-      "Bhargav Jha",
-      "Ronny Tsalik",
-      "Martin Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g004139",
-    "date_precision": "month",
-    "doi": "10.2514/1.g004139",
-    "id": "publication:doi:10.2514/1.g004139",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 7,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-eq2jaN3J8jMC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Cooperative Guidance and Collision Avoidance for Multiple Pursuers",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2019
-  },
-  {
-    "authors": [
       "Mayank Sewlia",
       "Daniel Zelazo"
     ],
@@ -5243,38 +4256,6 @@
   },
   {
     "authors": [
-      "Vladimir Turetsky",
-      "Martin Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/med.2019.8798499",
-    "date_precision": "month",
-    "doi": "10.1109/med.2019.8798499",
-    "id": "publication:doi:10.1109/med.2019.8798499",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 7,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-ZuybSZzF8UAC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Minimum Control Effort Guidance with Delayed Pursuit Decision",
-    "venue": "2019 27th Mediterranean Conference on Control and Automation (MED)",
-    "year": 2019
-  },
-  {
-    "authors": [
       "Miel Sharf",
       "Daniel Zelazo"
     ],
@@ -5302,68 +4283,6 @@
     ],
     "title": "Network Feedback Passivation of Passivity-Short Multi-Agent Systems",
     "venue": "IEEE Control Systems Letters",
-    "year": 2019
-  },
-  {
-    "authors": [
-      "Zheng Chen",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/med.2019.8798584",
-    "date_precision": "month",
-    "doi": "10.1109/med.2019.8798584",
-    "id": "publication:doi:10.1109/med.2019.8798584",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 7,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-VL0QpB8kHFEC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Relaxed Dubins Problems through Three Points",
-    "venue": "2019 27th Mediterranean Conference on Control and Automation (MED)",
-    "year": 2019
-  },
-  {
-    "authors": [
-      "Zheng Chen",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1016/j.automatica.2019.04.007",
-    "date_precision": "month",
-    "doi": "10.1016/j.automatica.2019.04.007",
-    "id": "publication:doi:10.1016/j.automatica.2019.04.007",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 7,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-WqliGbK-hY8C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Shortest Dubins paths through three points",
-    "venue": "Automatica",
     "year": 2019
   },
   {
@@ -5460,37 +4379,6 @@
     ],
     "title": "Finite-Time Bearing-Only Formation Control via Distributed Global Orientation Estimation",
     "venue": "IEEE Transactions on Control of Network Systems",
-    "year": 2019
-  },
-  {
-    "authors": [
-      "Twinkle Tripathy",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g004016",
-    "date_precision": "month",
-    "doi": "10.2514/1.g004016",
-    "id": "publication:doi:10.2514/1.g004016",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 5,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-9vf0nzSNQJEC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Archimedean Spiral-Based Intercept Angle Guidance",
-    "venue": "Journal of Guidance, Control, and Dynamics",
     "year": 2019
   },
   {
@@ -5711,66 +4599,6 @@
   },
   {
     "authors": [
-      "Martin Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/taes.2018.2849901",
-    "date_precision": "month",
-    "doi": "10.1109/taes.2018.2849901",
-    "id": "publication:doi:10.1109/taes.2018.2849901",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 2,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-Y5dfb0dijaUC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Linear Quadratic Optimal Control-Based Missile Guidance Law With Obstacle Avoidance",
-    "venue": "IEEE Transactions on Aerospace and Electronic Systems",
-    "year": 2019
-  },
-  {
-    "authors": [
-      "J Shinar",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3AGnPB-g6toBAC",
-    "date_precision": "year",
-    "id": "publication:sha256:6032b7e694fb24974a97",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-GnPB-g6toBAC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "incollection",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Differential game-based interceptor missile guidance",
-    "venue": "Advances in Missile Guidance, Control, and Estimation",
-    "year": 2019
-  },
-  {
-    "authors": [
       "K. Elimelech",
       "V. Indelman"
     ],
@@ -5796,64 +4624,6 @@
     ],
     "title": "Efficient Belief Space Planning using Sparse Approximations",
     "venue": "RSS Pioneers Workshop",
-    "year": 2019
-  },
-  {
-    "authors": [
-      "J Shinar",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3AHoB7MX3m0LUC",
-    "date_precision": "year",
-    "id": "publication:sha256:65ca77c4a79a1b18fc28",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-HoB7MX3m0LUC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "incollection",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Integrated Design of Estimator and Guidance Law",
-    "venue": "Advances in Missile Guidance, Control, and Estimation",
-    "year": 2019
-  },
-  {
-    "authors": [
-      "M Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3AN5tVd3kTz84C",
-    "date_precision": "year",
-    "id": "publication:sha256:bd7416cb195dc1eb181e",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-N5tVd3kTz84C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Practical optimal intercept guidance algorithm with bounded lateral acceleration",
-    "venue": "2019 27th Mediterranean Conference on Control and Automation (MED)",
     "year": 2019
   },
   {
@@ -5921,38 +4691,6 @@
   },
   {
     "authors": [
-      "Riley Livermore",
-      "Ronny Tsalik",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g003565",
-    "date_precision": "month",
-    "doi": "10.2514/1.g003565",
-    "id": "publication:doi:10.2514/1.g003565",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 11,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-eMMeJKvmdy0C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Elliptic Guidance",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2018
-  },
-  {
-    "authors": [
       "D. Kopitkov",
       "V. Indelman"
     ],
@@ -6015,69 +4753,6 @@
   },
   {
     "authors": [
-      "Zheng Wen Tan",
-      "Robert Fonod",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g003357",
-    "date_precision": "month",
-    "doi": "10.2514/1.g003357",
-    "id": "publication:doi:10.2514/1.g003357",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-Mojj43d5GZwC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Cooperative Guidance Law for Target Pair to Lure Two Pursuers into Collision",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2018
-  },
-  {
-    "authors": [
-      "Riley Livermore",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g003179",
-    "date_precision": "month",
-    "doi": "10.2514/1.g003179",
-    "id": "publication:doi:10.2514/1.g003179",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-AXPGKjj_ei8C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Deviated Pure-Pursuit-Based Optimal Guidance Law for Imposing Intercept Time and Angle",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2018
-  },
-  {
-    "authors": [
       "Anoop Jain",
       "Miel Sharf",
       "Daniel Zelazo"
@@ -6106,70 +4781,6 @@
     ],
     "title": "Regularization and Feedback Passivation in Cooperative Control of Passivity-Short Systems: A Network Optimization Perspective",
     "venue": "IEEE Control Systems Letters",
-    "year": 2018
-  },
-  {
-    "authors": [
-      "Bhargav Jha",
-      "Vladimir Turetsky",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.23919/ecc.2018.8550513",
-    "date_precision": "month",
-    "doi": "10.23919/ecc.2018.8550513",
-    "id": "publication:doi:10.23919/ecc.2018.8550513",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 6,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-dTyEYWd-f8wC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Linear-quadratic Robust Path Tracking for a Dubins Vehicle",
-    "venue": "2018 European Control Conference (ECC)",
-    "year": 2018
-  },
-  {
-    "authors": [
-      "Shashi Ranjan Kumar",
-      "Martin Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g003223",
-    "date_precision": "month",
-    "doi": "10.2514/1.g003223",
-    "id": "publication:doi:10.2514/1.g003223",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 6,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-XiVPGOgt02cC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Minimum-Effort Intercept Angle Guidance with Multiple-Obstacle Avoidance",
-    "venue": "Journal of Guidance, Control, and Dynamics",
     "year": 2018
   },
   {
@@ -6297,37 +4908,6 @@
   },
   {
     "authors": [
-      "Shmuel Y. Hayoun",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g003052",
-    "date_precision": "month",
-    "doi": "10.2514/1.g003052",
-    "id": "publication:doi:10.2514/1.g003052",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 4,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-J-pR_7NvFogC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Necessary Conditions for “Hit-to-Kill” in Missile Interception Engagements",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2018
-  },
-  {
-    "authors": [
       "Dwaipayan Mukherjee",
       "Daniel Zelazo"
     ],
@@ -6354,37 +4934,6 @@
     ],
     "title": "Robust Consensus of Higher Order Agents over Cycle Graphs",
     "venue": "58th Israel Annual Conference on Aerospace Sciences",
-    "year": 2018
-  },
-  {
-    "authors": [
-      "Robert Fonod",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/taes.2017.2747098",
-    "date_precision": "month",
-    "doi": "10.1109/taes.2017.2747098",
-    "id": "publication:doi:10.1109/taes.2017.2747098",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 2,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-1qzjygNMrQYC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Blinding Guidance Against Missiles Sharing Bearings-Only Measurements",
-    "venue": "IEEE Transactions on Aerospace and Electronic Systems",
     "year": 2018
   },
   {
@@ -6448,70 +4997,6 @@
     ],
     "title": "The Aggregating Consensus Protocol: A Case Study of Behavioral Multi-Agent Systems",
     "venue": "58th Israel Annual Conference on Aerospace Sciences",
-    "year": 2018
-  },
-  {
-    "authors": [
-      "David Löbl",
-      "Martin Weiss",
-      "Florian Holzapfel",
-      "Tal Y. Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2018-1598",
-    "date_precision": "month",
-    "doi": "10.2514/6.2018-1598",
-    "id": "publication:doi:10.2514/6.2018-1598",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-t6usbXjVLHcC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Cooperative Docking Guidance and Control with Application to Autonomous Aerial Refueling",
-    "venue": "2018 AIAA Guidance, Navigation, and Control Conference",
-    "year": 2018
-  },
-  {
-    "authors": [
-      "Vladimir Turetsky",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1137/17m1142764",
-    "date_precision": "month",
-    "doi": "10.1137/17m1142764",
-    "id": "publication:doi:10.1137/17m1142764",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-tkaPQYYpVKoC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Pursuit-Evasion Guidance in a Switched System",
-    "venue": "SIAM Journal on Control and Optimization",
     "year": 2018
   },
   {
@@ -6671,36 +5156,6 @@
   },
   {
     "authors": [
-      "M Levy",
-      "Tal Shima",
-      "S Gutman"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3AWA5NYHcadZ8C",
-    "date_precision": "year",
-    "id": "publication:sha256:77083b74375498038fbb",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-WA5NYHcadZ8C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Full-state autopilot-guidance design under a linear quadratic differential game formulation",
-    "venue": "Control Engineering Practice",
-    "year": 2018
-  },
-  {
-    "authors": [
       "X. Yan",
       "V. Indelman",
       "B. Boots"
@@ -6757,162 +5212,6 @@
     ],
     "title": "Inference over Distribution of Posterior Class Probabilities for Reliable Bayesian Classification and Object-Level Perception",
     "venue": "IEEE Robotics and Automation Letters (RA-L)",
-    "year": 2018
-  },
-  {
-    "authors": [
-      "Y Gottlieb",
-      "JG Manathara",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3Awbdj-CoPYUoC",
-    "date_precision": "year",
-    "id": "publication:sha256:79c9794a4ffd71620197",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-wbdj-CoPYUoC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Multi-target motion planning amidst obstacles for autonomous aerial and ground vehicles",
-    "venue": "Journal of Intelligent & Robotic Systems",
-    "year": 2018
-  },
-  {
-    "authors": [
-      "Vladimir Turetsky",
-      "Shmuel Y. Hayoun",
-      "Tal Shima",
-      "Alexander Tarasyev"
-    ],
-    "canonical_url": "https://doi.org/10.1016/j.ifacol.2018.11.463",
-    "date_precision": "year",
-    "doi": "10.1016/j.ifacol.2018.11.463",
-    "id": "publication:doi:10.1016/j.ifacol.2018.11.463",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-JoZmwDi-zQgC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "On the value of differential game with asymmetric control constraints",
-    "venue": "IFAC-PapersOnLine",
-    "year": 2018
-  },
-  {
-    "authors": [
-      "A. Tsukerman",
-      "M. Weiss",
-      "Tal Shima",
-      "D. Löbl",
-      "F. Holzapfel"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g003154",
-    "date_precision": "year",
-    "doi": "10.2514/1.g003154",
-    "id": "publication:doi:10.2514/1.g003154",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-HE397vMXCloC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Optimal Rendezvous Guidance Laws with Application to Civil Autonomous Aerial Refueling",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2018
-  },
-  {
-    "authors": [
-      "B Jha",
-      "Tal Shima",
-      "V Turetsky"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3ANJ774b8OgUMC",
-    "date_precision": "year",
-    "id": "publication:sha256:0419e990a1e4ad04be3e",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-NJ774b8OgUMC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Path tracking by a dubins vehicle in the presence of disturbance",
-    "venue": "58th Israel Annual Conference on Aerospace Sciences, IACAS",
-    "year": 2018
-  },
-  {
-    "authors": [
-      "Arie Shraiber",
-      "Per-Olof Gutman",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1016/j.ifacol.2018.11.126",
-    "date_precision": "year",
-    "doi": "10.1016/j.ifacol.2018.11.126",
-    "id": "publication:doi:10.1016/j.ifacol.2018.11.126",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-PELIpwtuRlgC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Robust Roll-Over Avoidance Control for a Laboratory Vehicle",
-    "venue": "IFAC-PapersOnLine",
     "year": 2018
   },
   {
@@ -7037,37 +5336,6 @@
   },
   {
     "authors": [
-      "Ronny Tsalik",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g002786",
-    "date_precision": "month",
-    "doi": "10.2514/1.g002786",
-    "id": "publication:doi:10.2514/1.g002786",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 12,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-kRWSkSYxWN8C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Inscribed-Angle Guidance Against Moving Targets",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2017
-  },
-  {
-    "authors": [
       "Shiyu Zhao",
       "Zhiyong Sun",
       "Daniel Zelazo",
@@ -7102,68 +5370,6 @@
   },
   {
     "authors": [
-      "Shmuel Yonatan Hayoun",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1016/j.automatica.2017.07.054",
-    "date_precision": "month",
-    "doi": "10.1016/j.automatica.2017.07.054",
-    "id": "publication:doi:10.1016/j.automatica.2017.07.054",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 11,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-V3AGJWp-ZtQC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "On guaranteeing point capture in linear n-on-1 endgame interception engagements with bounded controls",
-    "venue": "Automatica",
-    "year": 2017
-  },
-  {
-    "authors": [
-      "Vitaly Shaferman",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g002594",
-    "date_precision": "month",
-    "doi": "10.2514/1.g002594",
-    "id": "publication:doi:10.2514/1.g002594",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 10,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-vRqMK49ujn8C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Cooperative Differential Games Guidance Laws for Imposing a Relative Intercept Angle",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2017
-  },
-  {
-    "authors": [
       "J. M. Montenbruck",
       "D. Zelazo",
       "F. Allgöwer"
@@ -7192,68 +5398,6 @@
     ],
     "title": "Fekete Points, Formation Control, and the Balancing Problem",
     "venue": "IEEE Transactions on Automatic Control",
-    "year": 2017
-  },
-  {
-    "authors": [
-      "Vitaly Shalumov",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g002598",
-    "date_precision": "month",
-    "doi": "10.2514/1.g002598",
-    "id": "publication:doi:10.2514/1.g002598",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 10,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-BrmTIyaxlBUC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Weapon–Target-Allocation Strategies in Multiagent Target–Missile–Defender Engagement",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2017
-  },
-  {
-    "authors": [
-      "Shmuel Y. Hayoun",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1007/s10957-017-1142-z",
-    "date_precision": "month",
-    "doi": "10.1007/s10957-017-1142-z",
-    "id": "publication:doi:10.1007/s10957-017-1142-z",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 9,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-mvPsJ3kp5DgC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "A Two-on-One Linear Pursuit–Evasion Game with Bounded Controls",
-    "venue": "Journal of Optimization Theory and Applications",
     "year": 2017
   },
   {
@@ -7349,38 +5493,6 @@
   },
   {
     "authors": [
-      "Maital Levy",
-      "Tal Shima",
-      "Shaul Gutman"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g002722",
-    "date_precision": "month",
-    "doi": "10.2514/1.g002722",
-    "id": "publication:doi:10.2514/1.g002722",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-D_sINldO8mEC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Single Versus Two-Loop Full-State Guidance and Control",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2017
-  },
-  {
-    "authors": [
       "Miel Sharf",
       "Daniel Zelazo"
     ],
@@ -7412,37 +5524,6 @@
   },
   {
     "authors": [
-      "Robert Fonod",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g002379",
-    "date_precision": "month",
-    "doi": "10.2514/1.g002379",
-    "id": "publication:doi:10.2514/1.g002379",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 7,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-VOx2b1Wkg3QC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Estimation Enhancement by Cooperatively Imposing Relative Intercept Angles",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2017
-  },
-  {
-    "authors": [
       "Noam Leiter",
       "D Zelazo"
     ],
@@ -7470,38 +5551,6 @@
     ],
     "title": "Graph-Based Model Reduction of the Controlled Consensus Protocol",
     "venue": "IFAC World Congress",
-    "year": 2017
-  },
-  {
-    "authors": [
-      "Shashi Ranjan Kumar",
-      "Ronny Tsalik",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g002461",
-    "date_precision": "month",
-    "doi": "10.2514/1.g002461",
-    "id": "publication:doi:10.2514/1.g002461",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 7,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-tOudhMTPpwUC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Nonlinear Robust Inscribed Angle Guidance for Stationary Targets",
-    "venue": "Journal of Guidance, Control, and Dynamics",
     "year": 2017
   },
   {
@@ -7539,69 +5588,6 @@
   },
   {
     "authors": [
-      "Nadav Balhance",
-      "Martin Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g002250",
-    "date_precision": "month",
-    "doi": "10.2514/1.g002250",
-    "id": "publication:doi:10.2514/1.g002250",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 6,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-sSrBHYA8nusC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Cooperative Guidance Law for Intrasalvo Tracking",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2017
-  },
-  {
-    "authors": [
-      "Vladimir Tchuiev",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g002355",
-    "date_precision": "month",
-    "doi": "10.2514/1.g002355",
-    "id": "publication:doi:10.2514/1.g002355",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 6,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-8AbLer7MMksC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Intercept Angle Guidance in an Obstacle-Rich Environment",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2017
-  },
-  {
-    "authors": [
       "D. Zelazo",
       "M. Bürger"
     ],
@@ -7629,39 +5615,6 @@
     ],
     "title": "On the Robustness of Uncertain Consensus Networks",
     "venue": "IEEE Transactions on Control of Network Systems",
-    "year": 2017
-  },
-  {
-    "authors": [
-      "Martin Weiss",
-      "Tal Shima",
-      "David Castaneda",
-      "Ilan Rusnak"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g002315",
-    "date_precision": "month",
-    "doi": "10.2514/1.g002315",
-    "id": "publication:doi:10.2514/1.g002315",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 5,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-5Ul4iDaHHb8C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Combined and Cooperative Minimum-Effort Guidance Algorithms in an Active Aircraft Defense Scenario",
-    "venue": "Journal of Guidance, Control, and Dynamics",
     "year": 2017
   },
   {
@@ -7853,38 +5806,6 @@
   },
   {
     "authors": [
-      "Izack Cohen",
-      "Chen Epstein",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1080/0740817x.2016.1217101",
-    "date_precision": "month",
-    "doi": "10.1080/0740817x.2016.1217101",
-    "id": "publication:doi:10.1080/0740817x.2016.1217101",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 2,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-Tiz5es2fbqcC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "On the discretized Dubins Traveling Salesman Problem",
-    "venue": "IISE Transactions",
-    "year": 2017
-  },
-  {
-    "authors": [
       "J. F. Rist",
       "M. F. Dias",
       "Daniel Zelazo",
@@ -7914,136 +5835,6 @@
     ],
     "title": "Optimal Combined Heat and Power Integration of a Micro-Gas Turbine Unit in Distributed Energy Generation",
     "venue": "57th Israel Annual Conference on Aerospace Sciences",
-    "year": 2017
-  },
-  {
-    "authors": [
-      "Shashi Ranjan Kumar",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g000659",
-    "date_precision": "month",
-    "doi": "10.2514/1.g000659",
-    "id": "publication:doi:10.2514/1.g000659",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-WbkHhVStYXYC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Cooperative Nonlinear Guidance Strategies for Aircraft Defense",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2017
-  },
-  {
-    "authors": [
-      "Izack Cohen",
-      "Chen Epstein",
-      "Pantelis Isaiah",
-      "Saar Kuzi",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/tase.2016.2602385",
-    "date_precision": "month",
-    "doi": "10.1109/tase.2016.2602385",
-    "id": "publication:doi:10.1109/tase.2016.2602385",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-738O_yMBCRsC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Discretization-Based and Look-Ahead Algorithms for the Dubins Traveling Salesperson Problem",
-    "venue": "IEEE Transactions on Automation Science and Engineering",
-    "year": 2017
-  },
-  {
-    "authors": [
-      "Robert Fonod",
-      "Tal Y. Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2017-1018",
-    "date_precision": "month",
-    "doi": "10.2514/6.2017-1018",
-    "id": "publication:doi:10.2514/6.2017-1018",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-tS2w5q8j5-wC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Estimation Enhancement by Imposing a Relative Intercept Angle for Defending Missiles",
-    "venue": "AIAA Guidance, Navigation, and Control Conference",
-    "year": 2017
-  },
-  {
-    "authors": [
-      "Alexander Tsukerman",
-      "Martin Weiss",
-      "Tal Y. Shima",
-      "David Löbl",
-      "Florian Holzapfel"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2017-1025",
-    "date_precision": "month",
-    "doi": "10.2514/6.2017-1025",
-    "id": "publication:doi:10.2514/6.2017-1025",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-08ZZubdj9fEC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Trajectory Shaping Autopilot-Guidance Design for Civil Autonomous Aerial Refueling",
-    "venue": "AIAA Guidance, Navigation, and Control Conference",
     "year": 2017
   },
   {
@@ -8278,35 +6069,6 @@
   },
   {
     "authors": [
-      "V Turetsky",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3AkzcrU_BdoSEC",
-    "date_precision": "year",
-    "id": "publication:sha256:8030c8d3f787608e3c93",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-kzcrU_BdoSEC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "On matrix games associated with pursuit-evasion problem for a switched system",
-    "venue": "57th Israel Annual Conference on Aerospace Sciences, IACAS 2017",
-    "year": 2017
-  },
-  {
-    "authors": [
       "M. Chojnacki"
     ],
     "canonical_url": "https://anpl-technion.github.io/publications/",
@@ -8332,38 +6094,6 @@
     "title": "Vision-based Target Tracking and Ego-Motion Estimation using Incremental Light Bundle Adjustment",
     "venue": "Technion - Israel Institute of Technology",
     "year": 2017
-  },
-  {
-    "authors": [
-      "Shmuel Y. Hayoun",
-      "Martin Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/taes.2016.150915",
-    "date_precision": "month",
-    "doi": "10.1109/taes.2016.150915",
-    "id": "publication:doi:10.1109/taes.2016.150915",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 12,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-nb7KW1ujOQ8C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "A mixed L2/Lα differential game approach to pursuit-evasion guidance",
-    "venue": "IEEE Transactions on Aerospace and Electronic Systems",
-    "year": 2016
   },
   {
     "authors": [
@@ -8428,39 +6158,6 @@
   },
   {
     "authors": [
-      "Martin Weiss",
-      "Tal Shima",
-      "David Castaneda",
-      "Ilan Rusnak"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g000558",
-    "date_precision": "month",
-    "doi": "10.2514/1.g000558",
-    "id": "publication:doi:10.2514/1.g000558",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 10,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-XiSMed-E-HIC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Minimum Effort Intercept and Evasion Guidance Algorithms for Active Aircraft Defense",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2016
-  },
-  {
-    "authors": [
       "T. Regev",
       "V. Indelman"
     ],
@@ -8487,37 +6184,6 @@
     ],
     "title": "Multi-Robot Decentralized Belief Space Planning in Unknown Environments via Efficient Re-Evaluation of Impacted Paths",
     "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-    "year": 2016
-  },
-  {
-    "authors": [
-      "Vladimir Turetsky",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g000461",
-    "date_precision": "month",
-    "doi": "10.2514/1.g000461",
-    "id": "publication:doi:10.2514/1.g000461",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 10,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-p2g8aNsByqUC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Target Evasion from a Missile Performing Multiple Switches in Guidance Law",
-    "venue": "Journal of Guidance, Control, and Dynamics",
     "year": 2016
   },
   {
@@ -8618,37 +6284,6 @@
   },
   {
     "authors": [
-      "Vladimir Turetsky",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/acc.2016.7525399",
-    "date_precision": "month",
-    "doi": "10.1109/acc.2016.7525399",
-    "id": "publication:doi:10.1109/acc.2016.7525399",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 7,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-u9iWguZQMMsC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Hybrid evasion strategy against a missile with guidance law of variable structure",
-    "venue": "2016 American Control Conference (ACC)",
-    "year": 2016
-  },
-  {
-    "authors": [
       "S. Zhao",
       "D. Zelazo"
     ],
@@ -8680,99 +6315,6 @@
   },
   {
     "authors": [
-      "Robert Fonod",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g000404",
-    "date_precision": "month",
-    "doi": "10.2514/1.g000404",
-    "id": "publication:doi:10.2514/1.g000404",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 7,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-uWQEDVKXjbEC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Multiple Model Adaptive Evasion Against a Homing Missile",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2016
-  },
-  {
-    "authors": [
-      "Ronny Tsalik",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g001759",
-    "date_precision": "month",
-    "doi": "10.2514/1.g001759",
-    "id": "publication:doi:10.2514/1.g001759",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 6,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-SP6oXDckpogC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Optimal Guidance Around Circular Trajectories for Impact-Angle Interception",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2016
-  },
-  {
-    "authors": [
-      "Robert Fonod",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/ecc.2016.7810363",
-    "date_precision": "month",
-    "doi": "10.1109/ecc.2016.7810363",
-    "id": "publication:doi:10.1109/ecc.2016.7810363",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 6,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-4fKUyHm3Qg0C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Target evasion strategy against a finite set of missile guidance laws",
-    "venue": "2016 European Control Conference (ECC)",
-    "year": 2016
-  },
-  {
-    "authors": [
       "D. Kopitkov",
       "V. Indelman"
     ],
@@ -8799,37 +6341,6 @@
     ],
     "title": "Computationally Efficient Active Inference in High-Dimensional State Spaces",
     "venue": "AI for Long-term Autonomy, workshop in conjunction with IEEE International Conference on Robotics and Automation (ICRA)",
-    "year": 2016
-  },
-  {
-    "authors": [
-      "Martin Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g001623",
-    "date_precision": "month",
-    "doi": "10.2514/1.g001623",
-    "id": "publication:doi:10.2514/1.g001623",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 5,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-1sJd4Hv_s6UC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Minimum Effort Pursuit/Evasion Guidance with Specified Miss Distance",
-    "venue": "Journal of Guidance, Control, and Dynamics",
     "year": 2016
   },
   {
@@ -8903,38 +6414,6 @@
   },
   {
     "authors": [
-      "Raviv Pryluk",
-      "Tal Shima",
-      "Oded M. Golan"
-    ],
-    "canonical_url": "https://doi.org/10.1109/jsyst.2014.2344755",
-    "date_precision": "month",
-    "doi": "10.1109/jsyst.2014.2344755",
-    "id": "publication:doi:10.1109/jsyst.2014.2344755",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 3,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-u_35RYKgDlwC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Shoot–Shoot–Look for an Air Defense System",
-    "venue": "IEEE Systems Journal",
-    "year": 2016
-  },
-  {
-    "authors": [
       "D Mukherjee",
       "M. H. Trinh",
       "D Zelazo",
@@ -8963,35 +6442,6 @@
     ],
     "title": "Robustness of Heterogeneous Cyclic Pursuit",
     "venue": "56th Israel Annual Conference on Aerospace Sciences",
-    "year": 2016
-  },
-  {
-    "authors": [
-      "V Shaferman",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3Az_wVstp3MssC",
-    "date_precision": "year",
-    "id": "publication:sha256:8ec079bec2ca0ff732c1",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-z_wVstp3MssC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "A Two-On-One Differential Game for Imposing a Relative Intercept Angle",
-    "venue": "Proceedings of the 56th Israel Annual Conference on Aerospace Sciences",
     "year": 2016
   },
   {
@@ -9059,38 +6509,6 @@
   },
   {
     "authors": [
-      "A Tsukerman",
-      "Tal Shima",
-      "M Weiss",
-      "D Löbl",
-      "F Holzapfel"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3AbnK-pcrLprsC",
-    "date_precision": "year",
-    "id": "publication:sha256:6fc9a8eb804c5e78d390",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-bnK-pcrLprsC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Integrated guidance-autopilot approach for civil autonomous aerial refueling",
-    "venue": "IACAS 2016-56th Israel Annual Conference on Aerospace Sciences",
-    "year": 2016
-  },
-  {
-    "authors": [
       "T. Regev"
     ],
     "canonical_url": "https://anpl-technion.github.io/publications/",
@@ -9115,35 +6533,6 @@
     ],
     "title": "Multi-Robot Decentralized Belief Space Planning in Unknown Environments",
     "venue": "Technion - Israel Institute of Technology",
-    "year": 2016
-  },
-  {
-    "authors": [
-      "V Turetsky",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3A7T2F9Uy0os0C",
-    "date_precision": "year",
-    "id": "publication:sha256:7ee1a5bf12f0ee81fba0",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-7T2F9Uy0os0C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Target evasion strategy against a missile with switched guidance law",
-    "venue": "IACAS 2016-56th Israel Annual Conference on Aerospace Sciences",
     "year": 2016
   },
   {
@@ -9273,37 +6662,6 @@
   },
   {
     "authors": [
-      "Yoav Gottlieb",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.3390/s151129734",
-    "date_precision": "month",
-    "doi": "10.3390/s151129734",
-    "id": "publication:doi:10.3390/s151129734",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 11,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-xtRiw3GOFMkC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "UAVs Task and Motion Planning in the Presence of Obstacles and Prioritized Targets",
-    "venue": "Sensors",
-    "year": 2015
-  },
-  {
-    "authors": [
       "Shiyu Zhao",
       "Daniel Zelazo"
     ],
@@ -9420,37 +6778,6 @@
     ],
     "title": "Towards Multi-Robot Active Collaborative State Estimation via Belief Space Planning",
     "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-    "year": 2015
-  },
-  {
-    "authors": [
-      "Vitaly Shaferman",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g000568",
-    "date_precision": "month",
-    "doi": "10.2514/1.g000568",
-    "id": "publication:doi:10.2514/1.g000568",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-_Qo2XoVZTnwC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Cooperative Optimal Guidance Laws for Imposing a Relative Intercept Angle",
-    "venue": "Journal of Guidance, Control, and Dynamics",
     "year": 2015
   },
   {
@@ -9730,69 +7057,6 @@
   },
   {
     "authors": [
-      "Maital Levy",
-      "Tal Shima",
-      "Shaul Gutman"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g000171",
-    "date_precision": "month",
-    "doi": "10.2514/1.g000171",
-    "id": "publication:doi:10.2514/1.g000171",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 5,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-J_g5lzvAfSwC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Single Versus Two-Loop Full-State Multi-Input Missile Guidance",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2015
-  },
-  {
-    "authors": [
-      "Vitaly Shaferman",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1115/1.4028594",
-    "date_precision": "month",
-    "doi": "10.1115/1.4028594",
-    "id": "publication:doi:10.1115/1.4028594",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 5,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-a0OBvERweLwC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Tracking Multiple Ground Targets in Urban Environments Using Cooperating Unmanned Aerial Vehicles",
-    "venue": "Journal of Dynamic Systems, Measurement, and Control",
-    "year": 2015
-  },
-  {
-    "authors": [
       "V. Indelman",
       "E. Nelson",
       "N. Michael",
@@ -9821,69 +7085,6 @@
     ],
     "title": "Distributed Navigation with Unknown Initial Poses and Data Association via Expectation Maximization",
     "venue": "56th Israel Annual Conference on Aerospace Sciences",
-    "year": 2015
-  },
-  {
-    "authors": [
-      "Pantelis Isaiah",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1016/j.automatica.2014.12.041",
-    "date_precision": "month",
-    "doi": "10.1016/j.automatica.2014.12.041",
-    "id": "publication:doi:10.1016/j.automatica.2014.12.041",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 3,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-M05iB0D1s5AC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Motion planning algorithms for the Dubins Travelling Salesperson Problem",
-    "venue": "Automatica",
-    "year": 2015
-  },
-  {
-    "authors": [
-      "Yizhaq Meyer",
-      "Pantelis Isaiah",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1016/j.automatica.2014.12.039",
-    "date_precision": "month",
-    "doi": "10.1016/j.automatica.2014.12.039",
-    "id": "publication:doi:10.1016/j.automatica.2014.12.039",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 3,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-70eg2SAEIzsC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "On Dubins paths to intercept a moving target",
-    "venue": "Automatica",
     "year": 2015
   },
   {
@@ -9949,37 +7150,6 @@
   },
   {
     "authors": [
-      "Martin Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g000738",
-    "date_precision": "month",
-    "doi": "10.2514/1.g000738",
-    "id": "publication:doi:10.2514/1.g000738",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 2,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-cFHS6HbyZ2cC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Optimal Linear-Quadratic Missile Guidance Laws with Penalty on Command Variability",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2015
-  },
-  {
-    "authors": [
       "Daniel Zelazo",
       "Antonio Franchi",
       "Heinrich H Bülthoff",
@@ -10009,160 +7179,6 @@
     ],
     "title": "Decentralized Rigidity Maintenance Control with Range-only Measurements for Multi-Robot Systems",
     "venue": "International Journal of Robotics Research",
-    "year": 2015
-  },
-  {
-    "authors": [
-      "Ronny Tsalik",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g000468",
-    "date_precision": "month",
-    "doi": "10.2514/1.g000468",
-    "id": "publication:doi:10.2514/1.g000468",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-O3NaXMp0MMsC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Inscribed Angle Guidance",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2015
-  },
-  {
-    "authors": [
-      "Ashwini Ratnoo",
-      "Shmuel Y. Hayoun",
-      "Asaf Granot",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.g000300",
-    "date_precision": "month",
-    "doi": "10.2514/1.g000300",
-    "id": "publication:doi:10.2514/1.g000300",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-maZDTaKrznsC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Path Following Using Trajectory Shaping Guidance",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2015
-  },
-  {
-    "authors": [
-      "Shmuel Y. Hayoun",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1007/978-3-319-17518-8_14",
-    "date_precision": "year",
-    "doi": "10.1007/978-3-319-17518-8_14",
-    "id": "publication:doi:10.1007/978-3-319-17518-8_14",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-ZHo1McVdvXMC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "incollection",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Cooperative 2-On-1 Bounded-Control Linear Differential Games",
-    "venue": "Advances in Aerospace Guidance, Navigation and Control",
-    "year": 2015
-  },
-  {
-    "authors": [
-      "Ezra Tal",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1007/978-3-319-17518-8_11",
-    "date_precision": "year",
-    "doi": "10.1007/978-3-319-17518-8_11",
-    "id": "publication:doi:10.1007/978-3-319-17518-8_11",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-pqnbT2bcN3wC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "incollection",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Differential Games Based Autonomous Rendezvous for Aerial Refueling",
-    "venue": "Advances in Aerospace Guidance, Navigation and Control",
-    "year": 2015
-  },
-  {
-    "authors": [
-      "Maital Levy",
-      "Tal Shima",
-      "Shaul Gutman"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3AvbGhcppDl1QC",
-    "date_precision": "year",
-    "id": "publication:sha256:dca56fdcd53b54afac6c",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-vbGhcppDl1QC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Full-State Single-Loop vs. Full-State Two-Loop Bounded Control Guidance",
-    "venue": "Proceedings of the 55th Israel Annual Conference on Aerospace Sciences",
     "year": 2015
   },
   {
@@ -10349,37 +7365,6 @@
     ],
     "title": "Concurrent Filtering and Smoothing: A Parallel Architecture for Real-Time Navigation and Full Smoothing",
     "venue": "International Journal of Robotics Research (IJRR)",
-    "year": 2014
-  },
-  {
-    "authors": [
-      "Simone Battistini",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/taes.2014.130366",
-    "date_precision": "month",
-    "doi": "10.1109/taes.2014.130366",
-    "id": "publication:doi:10.1109/taes.2014.130366",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 10,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-rO6llkc54NcC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Differential games missile guidance with bearings-only measurements",
-    "venue": "IEEE Transactions on Aerospace and Electronic Systems",
     "year": 2014
   },
   {
@@ -10607,288 +7592,6 @@
   },
   {
     "authors": [
-      "Ilan Rusnak",
-      "Haim Weiss",
-      "Rei Eliav",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/taes.2014.120100",
-    "date_precision": "month",
-    "doi": "10.1109/taes.2014.120100",
-    "id": "publication:doi:10.1109/taes.2014.120100",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 4,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-Wp0gIr-vW9MC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Missile guidance with constrained intercept body angle",
-    "venue": "IEEE Transactions on Aerospace and Electronic Systems",
-    "year": 2014
-  },
-  {
-    "authors": [
-      "Leonid Mirkin",
-      "Tal Shima",
-      "Gilead Tadmor"
-    ],
-    "canonical_url": "https://doi.org/10.1109/tac.2013.2276046",
-    "date_precision": "month",
-    "doi": "10.1109/tac.2013.2276046",
-    "id": "publication:doi:10.1109/tac.2013.2276046",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 3,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-NMxIlDl6LWMC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Sampled-Data H^2 Optimization of Systems With I/O Delays via Analog Loop Shifting",
-    "venue": "IEEE Transactions on Automatic Control",
-    "year": 2014
-  },
-  {
-    "authors": [
-      "Matthew S. Cons",
-      "Tal Shima",
-      "Carmel Domshlak"
-    ],
-    "canonical_url": "https://doi.org/10.1142/s2301385014500022",
-    "date_precision": "month",
-    "doi": "10.1142/s2301385014500022",
-    "id": "publication:doi:10.1142/s2301385014500022",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-RHpTSmoSYBkC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Integrating Task and Motion Planning for Unmanned Aerial Vehicles",
-    "venue": "Unmanned Systems",
-    "year": 2014
-  },
-  {
-    "authors": [
-      "Pantelis Isaiah",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.3182/20140824-6-za-1003.00141",
-    "date_precision": "year",
-    "doi": "10.3182/20140824-6-za-1003.00141",
-    "id": "publication:doi:10.3182/20140824-6-za-1003.00141",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-NaGl4SEjCO4C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "A Task and Motion Planning Algorithm for the Dubins Travelling Salesperson Problem",
-    "venue": "IFAC Proceedings Volumes",
-    "year": 2014
-  },
-  {
-    "authors": [
-      "Maital Levy",
-      "Tal Shima",
-      "Shaul Gutman"
-    ],
-    "canonical_url": "https://doi.org/10.3182/20140824-6-za-1003.01240",
-    "date_precision": "year",
-    "doi": "10.3182/20140824-6-za-1003.01240",
-    "id": "publication:doi:10.3182/20140824-6-za-1003.01240",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-4OULZ7Gr8RgC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Full-State Autopilot-Guidance Design Under a Linear Quadratic Differential Game Formulation",
-    "venue": "IFAC Proceedings Volumes",
-    "year": 2014
-  },
-  {
-    "authors": [
-      "Martin Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.3182/20140824-6-za-1003.00844",
-    "date_precision": "year",
-    "doi": "10.3182/20140824-6-za-1003.00844",
-    "id": "publication:doi:10.3182/20140824-6-za-1003.00844",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-g5m5HwL7SMYC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Minimum Variation Guidance Laws for Interceptor Missiles",
-    "venue": "IFAC Proceedings Volumes",
-    "year": 2014
-  },
-  {
-    "authors": [
-      "Yizhaq Meyer",
-      "Pantelis Isaiah",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.3182/20140824-6-za-1003.01473",
-    "date_precision": "year",
-    "doi": "10.3182/20140824-6-za-1003.01473",
-    "id": "publication:doi:10.3182/20140824-6-za-1003.01473",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-BqipwSGYUEgC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "On Dubins Paths to Intercept a Moving Target at a Given Time",
-    "venue": "IFAC Proceedings Volumes",
-    "year": 2014
-  },
-  {
-    "authors": [
-      "Pantelis Isaiah",
-      "Martin Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.3182/20140824-6-za-1003.01463",
-    "date_precision": "year",
-    "doi": "10.3182/20140824-6-za-1003.01463",
-    "id": "publication:doi:10.3182/20140824-6-za-1003.01463",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-D03iK_w7-QYC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "The relaxed asymmetric Reeds–Shepp problem",
-    "venue": "IFAC Proceedings Volumes",
-    "year": 2014
-  },
-  {
-    "authors": [
-      "Leonid Mirkin",
-      "Tal Shima",
-      "Gilead Tadmor"
-    ],
-    "canonical_url": "https://doi.org/10.1109/cdc.2013.6760629",
-    "date_precision": "month",
-    "doi": "10.1109/cdc.2013.6760629",
-    "id": "publication:doi:10.1109/cdc.2013.6760629",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 12,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-EUQCXRtRnyEC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Analog loop shifting in H<sup>2</sup> optimization of input-delay sampled-data systems",
-    "venue": "52nd IEEE Conference on Decision and Control",
-    "year": 2013
-  },
-  {
-    "authors": [
       "V. Indelman",
       "L. Carlone",
       "F. Dellaert"
@@ -10947,69 +7650,6 @@
     ],
     "title": "Incremental Light Bundle Adjustment for Robotics Navigation",
     "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-    "year": 2013
-  },
-  {
-    "authors": [
-      "Maital Levy",
-      "Tal Shima",
-      "Shaul Gutman"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.61363",
-    "date_precision": "month",
-    "doi": "10.2514/1.61363",
-    "id": "publication:doi:10.2514/1.61363",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 11,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-hC7cP41nSMkC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Linear Quadratic Integrated Versus Separated Autopilot-Guidance Design",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2013
-  },
-  {
-    "authors": [
-      "Daniel Reisner",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.61258",
-    "date_precision": "month",
-    "doi": "10.2514/1.61258",
-    "id": "publication:doi:10.2514/1.61258",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 11,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-isC4tDSrTZIC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Optimal Guidance-to-Collision Law for an Accelerating Exoatmospheric Interceptor Missile",
-    "venue": "Journal of Guidance, Control, and Dynamics",
     "year": 2013
   },
   {
@@ -11079,38 +7719,6 @@
   },
   {
     "authors": [
-      "Maital Levy",
-      "Tal Y. Shima",
-      "Shaul Gutman"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2013-5012",
-    "date_precision": "month",
-    "doi": "10.2514/6.2013-5012",
-    "id": "publication:doi:10.2514/6.2013-5012",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-lSLTfruPkqcC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Single vs. Two-Loop Full-State Multi-Input Multi-Output Missile Guidance",
-    "venue": "AIAA Guidance, Navigation, and Control (GNC) Conference",
-    "year": 2013
-  },
-  {
-    "authors": [
       "Simone Schuler",
       "Daniel Zelazo",
       "F Allgöwer"
@@ -11143,38 +7751,6 @@
   },
   {
     "authors": [
-      "Maital Levy",
-      "Tal Shima",
-      "Shaul Gutman"
-    ],
-    "canonical_url": "https://doi.org/10.1109/icca.2013.6564961",
-    "date_precision": "month",
-    "doi": "10.1109/icca.2013.6564961",
-    "id": "publication:doi:10.1109/icca.2013.6564961",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 6,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-_xSYboBqXhAC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Integrated single vs. two loop autopilot-guidance design for dual controlled missiles",
-    "venue": "2013 10th IEEE International Conference on Control and Automation (ICCA)",
-    "year": 2013
-  },
-  {
-    "authors": [
       "A. Cunningham",
       "V. Indelman",
       "F. Dellaert"
@@ -11202,68 +7778,6 @@
     ],
     "title": "DDF-SAM 2.0: Consistent Distributed Smoothing and Mapping",
     "venue": "IEEE International Conference on Robotics and Automation (ICRA)",
-    "year": 2013
-  },
-  {
-    "authors": [
-      "Ilan Taub",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.59139",
-    "date_precision": "month",
-    "doi": "10.2514/1.59139",
-    "id": "publication:doi:10.2514/1.59139",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 5,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-mVmsd5A6BfQC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Intercept Angle Missile Guidance Under Time Varying Acceleration Bounds",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2013
-  },
-  {
-    "authors": [
-      "Oleg Prokopov",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.58531",
-    "date_precision": "month",
-    "doi": "10.2514/1.58531",
-    "id": "publication:doi:10.2514/1.58531",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 5,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-dhFuZR0502QC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Linear Quadratic Optimal Cooperative Strategies for Active Aircraft Protection",
-    "venue": "Journal of Guidance, Control, and Dynamics",
     "year": 2013
   },
   {
@@ -11458,97 +7972,6 @@
   },
   {
     "authors": [
-      "S Karaman",
-      "Tal Shima",
-      "E Frazzoli"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3AIWHjjKOFINEC",
-    "date_precision": "year",
-    "id": "publication:sha256:5f61a60f6e291c022fb9",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-IWHjjKOFINEC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Effective task assignment for complex uav operations using genetic algorithms",
-    "venue": "AIAA guidance, navigation, and control conference",
-    "year": 2013
-  },
-  {
-    "authors": [
-      "R Pryluk",
-      "Tal Shima",
-      "OM Golan"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3ASeFeTyx0c_EC",
-    "date_precision": "year",
-    "id": "publication:sha256:30afe5afaa050a298df5",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-SeFeTyx0c_EC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Guidance-Based missile allocation algorithm against a salvo attack",
-    "venue": "52nd IEEE conference on decision and control",
-    "year": 2013
-  },
-  {
-    "authors": [
-      "S Gutman",
-      "S Rubinsky",
-      "Tal Shima",
-      "M Levy"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3A5ugPr518TE4C",
-    "date_precision": "year",
-    "id": "publication:sha256:6558944161d0ba52af8f",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-5ugPr518TE4C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Single vs. Two-loop integrated guidance systems",
-    "venue": "Proceedings of the CEAS Euro GNC Conference, Dleft, The Netherlands",
-    "year": 2013
-  },
-  {
-    "authors": [
       "Simone Schuler",
       "Daniel Zelazo",
       "Frank Allgöwer"
@@ -11643,37 +8066,6 @@
   },
   {
     "authors": [
-      "Ashwini Ratnoo",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.57112",
-    "date_precision": "month",
-    "doi": "10.2514/1.57112",
-    "id": "publication:doi:10.2514/1.57112",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 11,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-blknAaTinKkC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Formation-Flying Guidance for Cooperative Radar Deception",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2012
-  },
-  {
-    "authors": [
       "V. Indelman",
       "R. Roberts",
       "C. Beall",
@@ -11706,38 +8098,6 @@
   },
   {
     "authors": [
-      "Sertac Karaman",
-      "Tal Shima",
-      "Emilio Frazzoli"
-    ],
-    "canonical_url": "https://doi.org/10.1109/tevc.2011.2160400",
-    "date_precision": "month",
-    "doi": "10.1109/tevc.2011.2160400",
-    "id": "publication:doi:10.1109/tevc.2011.2160400",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-bEWYMUwI8FkC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "A Process Algebra Genetic Algorithm",
-    "venue": "IEEE Transactions on Evolutionary Computation",
-    "year": 2012
-  },
-  {
-    "authors": [
       "V. Indelman",
       "P. Gurfil",
       "E. Rivlin",
@@ -11766,39 +8126,6 @@
     ],
     "title": "Graph-Based Distributed Cooperative Navigation for a General Multi-Robot Measurement Model",
     "venue": "International Journal of Robotics Research (IJRR)",
-    "year": 2012
-  },
-  {
-    "authors": [
-      "David Erdos",
-      "Tal Shima",
-      "Evgeny Kharisov",
-      "Naira Hovakimyan"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2012-4465",
-    "date_precision": "month",
-    "doi": "10.2514/6.2012-4465",
-    "id": "publication:doi:10.2514/6.2012-4465",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-e5wmG9Sq2KIC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "L1 Adaptive Control Integrated Missile Autopilot and Guidance",
-    "venue": "AIAA Guidance, Navigation, and Control Conference",
     "year": 2012
   },
   {
@@ -11897,37 +8224,6 @@
     ],
     "title": "Factor Graph Based Incremental Smoothing in Inertial Navigation Systems",
     "venue": "International Conference on Information Fusion",
-    "year": 2012
-  },
-  {
-    "authors": [
-      "Ashwini Ratnoo",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.56924",
-    "date_precision": "month",
-    "doi": "10.2514/1.56924",
-    "id": "publication:doi:10.2514/1.56924",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 7,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-_kc_bZDykSQC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Guidance Strategies Against Defended Aerial Targets",
-    "venue": "Journal of Guidance, Control, and Dynamics",
     "year": 2012
   },
   {
@@ -12087,37 +8383,6 @@
     ],
     "title": "Graph-Based Cooperative Navigation Using Three-View Constraints: Method Validation",
     "venue": "IEEE/ION Position Location and Navigation System (PLANS) Conference",
-    "year": 2012
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "Oded M. Golan"
-    ],
-    "canonical_url": "https://doi.org/10.1016/j.jfranklin.2011.06.024",
-    "date_precision": "month",
-    "doi": "10.1016/j.jfranklin.2011.06.024",
-    "id": "publication:doi:10.1016/j.jfranklin.2011.06.024",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 3,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-QIV2ME_5wuYC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Exo-atmospheric guidance of an accelerating interceptor missile",
-    "venue": "Journal of the Franklin Institute",
     "year": 2012
   },
   {
@@ -12312,132 +8577,6 @@
   },
   {
     "authors": [
-      "Ashwini Ratnoo",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2011-6419",
-    "date_precision": "month",
-    "doi": "10.2514/6.2011-6419",
-    "id": "publication:doi:10.2514/6.2011-6419",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-TFP_iSt0sucC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Guidance Laws Against Defended Aerial Targets",
-    "venue": "AIAA Guidance, Navigation, and Control Conference",
-    "year": 2011
-  },
-  {
-    "authors": [
-      "Matthew Cons",
-      "Tal Shima",
-      "Carmel Domshlak"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2011-6387",
-    "date_precision": "month",
-    "doi": "10.2514/6.2011-6387",
-    "id": "publication:doi:10.2514/6.2011-6387",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-hMod-77fHWUC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Integrating Task Assignment and Guidance via Motion Planning for Unmanned Aerial Vehicles",
-    "venue": "AIAA Guidance, Navigation, and Control Conference",
-    "year": 2011
-  },
-  {
-    "authors": [
-      "Daniel Reisner",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2011-6567",
-    "date_precision": "month",
-    "doi": "10.2514/6.2011-6567",
-    "id": "publication:doi:10.2514/6.2011-6567",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-SdhP9T11ey4C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Optimal Guidance-to-Collision for an Accelerating Exo-Atmospheric Interceptor Missile",
-    "venue": "AIAA Guidance, Navigation, and Control Conference",
-    "year": 2011
-  },
-  {
-    "authors": [
-      "Andrey Perelman",
-      "Tal Shima",
-      "Ilan Rusnak"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.51611",
-    "date_precision": "month",
-    "doi": "10.2514/1.51611",
-    "id": "publication:doi:10.2514/1.51611",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 5,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-_FxGoFyzp5QC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Cooperative Differential Games Strategies for Active Aircraft Protection from a Homing Missile",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2011
-  },
-  {
-    "authors": [
       "V. Indelman",
       "P. Gurfil",
       "E. Rivlin",
@@ -12564,128 +8703,6 @@
   },
   {
     "authors": [
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.51026",
-    "date_precision": "month",
-    "doi": "10.2514/1.51026",
-    "id": "publication:doi:10.2514/1.51026",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 3,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-eQOLeE2rZwMC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Intercept-Angle Guidance",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2011
-  },
-  {
-    "authors": [
-      "Ashwini Ratnoo",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.50572",
-    "date_precision": "month",
-    "doi": "10.2514/1.50572",
-    "id": "publication:doi:10.2514/1.50572",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 3,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-0EnyYjriUFMC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Line-of-Sight Interceptor Guidance for Defending an Aircraft",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2011
-  },
-  {
-    "authors": [
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.51765",
-    "date_precision": "month",
-    "doi": "10.2514/1.51765",
-    "id": "publication:doi:10.2514/1.51765",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 3,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-LkGwnXOMwfcC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Optimal Cooperative Pursuit and Evasion Strategies Against a Homing Missile",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2011
-  },
-  {
-    "authors": [
-      "Eugene Edison",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1016/j.cor.2010.06.001",
-    "date_precision": "month",
-    "doi": "10.1016/j.cor.2010.06.001",
-    "id": "publication:doi:10.1016/j.cor.2010.06.001",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-W7OEmFMy1HYC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Integrated task assignment and path optimization for cooperating uninhabited aerial vehicles using genetic algorithms",
-    "venue": "Computers & Operations Research",
-    "year": 2011
-  },
-  {
-    "authors": [
       "V. Indelman"
     ],
     "canonical_url": "https://anpl-technion.github.io/publications/",
@@ -12711,165 +8728,6 @@
     "title": "Navigation Performance Enhancement Using Online Mosaicking",
     "venue": "Technion - Israel Institute of Technology",
     "year": 2011
-  },
-  {
-    "authors": [
-      "Itay Sisso",
-      "Tal Shima",
-      "Yakov Ben-Haim"
-    ],
-    "canonical_url": "https://doi.org/10.1109/tro.2010.2073050",
-    "date_precision": "month",
-    "doi": "10.1109/tro.2010.2073050",
-    "id": "publication:doi:10.1109/tro.2010.2073050",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 12,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-qUcmZB5y_30C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Info-Gap Approach to Multiagent Search Under Severe Uncertainty",
-    "venue": "IEEE Transactions on Robotics",
-    "year": 2010
-  },
-  {
-    "authors": [
-      "Vitaly Shaferman",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.49515",
-    "date_precision": "month",
-    "doi": "10.2514/1.49515",
-    "id": "publication:doi:10.2514/1.49515",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 11,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-UebtZRa9Y70C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Cooperative Multiple-Model Adaptive Guidance for an Aircraft Defending Missile",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2010
-  },
-  {
-    "authors": [
-      "Ilan Rusnak",
-      "Haim Weiss",
-      "Rei Eliav",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/eeei.2010.5662094",
-    "date_precision": "month",
-    "doi": "10.1109/eeei.2010.5662094",
-    "id": "publication:doi:10.1109/eeei.2010.5662094",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 11,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-dQ2og3OwTAUC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Missile guidance with constrained terminal body angle",
-    "venue": "2010 IEEE 26-th Convention of Electrical and Electronics Engineers in Israel",
-    "year": 2010
-  },
-  {
-    "authors": [
-      "Yehuda Moran",
-      "Tal Shima",
-      "Yakov Ben-Haim"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2010-8438",
-    "date_precision": "month",
-    "doi": "10.2514/6.2010-8438",
-    "id": "publication:doi:10.2514/6.2010-8438",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-3s1wT3WcHBgC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Info-Gap Approach for UAV Tracking of Ground Moving Targets Under Severe Uncertainty",
-    "venue": "AIAA Guidance, Navigation, and Control Conference",
-    "year": 2010
-  },
-  {
-    "authors": [
-      "Ashwini Ratnoo",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2010-7877",
-    "date_precision": "month",
-    "doi": "10.2514/6.2010-7877",
-    "id": "publication:doi:10.2514/6.2010-7877",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-4JMBOYKVnBMC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Line of Sight Guidance for Defending an Aircraft",
-    "venue": "AIAA Guidance, Navigation, and Control Conference",
-    "year": 2010
   },
   {
     "authors": [
@@ -12936,39 +8794,6 @@
   },
   {
     "authors": [
-      "Ronen Atir",
-      "Gyorgy Hexner",
-      "Haim Weiss",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.47276",
-    "date_precision": "month",
-    "doi": "10.2514/1.47276",
-    "id": "publication:doi:10.2514/1.47276",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 5,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-L8Ckcad2t8MC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Target Maneuver Adaptive Guidance Law for a Bounded Acceleration Missile",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2010
-  },
-  {
-    "authors": [
       "Daniel Zelazo",
       "Mehran Mesbahi"
     ],
@@ -13026,35 +8851,6 @@
     ],
     "title": "Navigation Aiding Based on Coupled Online Mosaicking and Camera Scanning",
     "venue": "AIAA Journal of Guidance, Control and Dynamics",
-    "year": 2010
-  },
-  {
-    "authors": [
-      "P Isaiah",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3Adshw04ExmUIC",
-    "date_precision": "year",
-    "id": "publication:sha256:f82f0242a64a20996621",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-dshw04ExmUIC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "incollection",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Trajectory planning and guidance",
-    "venue": "Encyclopedia of aerospace engineering",
     "year": 2010
   },
   {
@@ -13154,37 +8950,6 @@
   },
   {
     "authors": [
-      "Vitaly Shaferman",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2009-5778",
-    "date_precision": "month",
-    "doi": "10.2514/6.2009-5778",
-    "id": "publication:doi:10.2514/6.2009-5778",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-HDshCWvjkbEC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Task Assignment and Motion Planning for Multiple UAVs Tracking Multiple Targets in Urban Environments",
-    "venue": "AIAA Guidance, Navigation, and Control Conference",
-    "year": 2009
-  },
-  {
-    "authors": [
       "Daniel Zelazo",
       "Mehran Mesbahi"
     ],
@@ -13247,221 +9012,6 @@
   },
   {
     "authors": [
-      "Corey Schumacher",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1137/1.9780898718584.ch3",
-    "date_precision": "month",
-    "doi": "10.1137/1.9780898718584.ch3",
-    "id": "publication:doi:10.1137/1.9780898718584.ch3",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-j3f4tGmQtD8C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "incollection",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "3. Single-Task Tours",
-    "venue": "UAV Cooperative Decision and Control",
-    "year": 2009
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "Corey Schumacher",
-      "Steven Rasmussen"
-    ],
-    "canonical_url": "https://doi.org/10.1137/1.9780898718584.ch4",
-    "date_precision": "month",
-    "doi": "10.1137/1.9780898718584.ch4",
-    "id": "publication:doi:10.1137/1.9780898718584.ch4",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-vV6vV6tmYwMC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "incollection",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "4. Multiple Assignments",
-    "venue": "UAV Cooperative Decision and Control",
-    "year": 2009
-  },
-  {
-    "authors": [
-      "Corey Schumacher",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1137/1.9780898718584.ch5",
-    "date_precision": "month",
-    "doi": "10.1137/1.9780898718584.ch5",
-    "id": "publication:doi:10.1137/1.9780898718584.ch5",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-fPk4N6BV_jEC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "incollection",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "5. Simultaneous Multiple Assignments",
-    "venue": "UAV Cooperative Decision and Control",
-    "year": 2009
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "Steven Rasmussen"
-    ],
-    "canonical_url": "https://doi.org/10.1137/1.9780898718584.ch6",
-    "date_precision": "month",
-    "doi": "10.1137/1.9780898718584.ch6",
-    "id": "publication:doi:10.1137/1.9780898718584.ch6",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-bFI3QPDXJZMC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "incollection",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "6. Estimation Algorithms for Improved Cooperation under Uncertainty",
-    "venue": "UAV Cooperative Decision and Control",
-    "year": 2009
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "C Schumacher"
-    ],
-    "canonical_url": "https://doi.org/10.1057/palgrave.jors.2602617",
-    "date_precision": "year",
-    "doi": "10.1057/palgrave.jors.2602617",
-    "id": "publication:doi:10.1057/palgrave.jors.2602617",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-4DMP91E08xMC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Assigning cooperating UAVs to simultaneous tasks on consecutive targets using genetic algorithms",
-    "venue": "Journal of the Operational Research Society",
-    "year": 2009
-  },
-  {
-    "authors": [
-      "Itay Sisso",
-      "Tal Shima",
-      "Yakov Ben-Haim"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3Aolpn-zPbct0C",
-    "date_precision": "year",
-    "id": "publication:sha256:428c0fa77cc5aac55ae8",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-olpn-zPbct0C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Info-gap approach to spatial search under severe uncertainty",
-    "venue": "Proceedings of the 49th Israel Annual Conference on Aerospace Sciences",
-    "year": 2009
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "Steven J. Rasmussen"
-    ],
-    "canonical_url": "https://doi.org/10.1137/1.9780898718584",
-    "date_precision": "year",
-    "doi": "10.1137/1.9780898718584",
-    "id": "publication:doi:10.1137/1.9780898718584",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-9yKSN-GCB0IC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "book",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "UAV Cooperative Decision and Control: Challenges and Practical Approaches",
-    "venue": "Society for Industrial and Applied Mathematics eBooks",
-    "year": 2009
-  },
-  {
-    "authors": [
       "Daniel Zelazo",
       "Mehran Mesbahi"
     ],
@@ -13489,130 +9039,6 @@
     ],
     "title": "On the Observability Properties of Homogeneous and Heterogeneous Networked Dynamic Systems",
     "venue": "47th IEEE Conference on Decision and Control",
-    "year": 2008
-  },
-  {
-    "authors": [
-      "Vitaly Shaferman",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.32836",
-    "date_precision": "month",
-    "doi": "10.2514/1.32836",
-    "id": "publication:doi:10.2514/1.32836",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 9,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-UeHWp8X0CEIC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Linear Quadratic Guidance Laws for Imposing a Terminal Intercept Angle",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2008
-  },
-  {
-    "authors": [
-      "Vitaly Shaferman",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.33721",
-    "date_precision": "month",
-    "doi": "10.2514/1.33721",
-    "id": "publication:doi:10.2514/1.33721",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 9,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-roLk4NBRz8UC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Unmanned Aerial Vehicles Cooperative Tracking of Moving Ground Target in Urban Environments",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2008
-  },
-  {
-    "authors": [
-      "Vitaly Shaferman",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2008-7136",
-    "date_precision": "month",
-    "doi": "10.2514/6.2008-7136",
-    "id": "publication:doi:10.2514/6.2008-7136",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-mB3voiENLucC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Cooperative UAV Tracking Under Urban Occlusions and Airspace Limitations",
-    "venue": "AIAA Guidance, Navigation and Control Conference and Exhibit",
-    "year": 2008
-  },
-  {
-    "authors": [
-      "Eugene Edison",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2008-6317",
-    "date_precision": "month",
-    "doi": "10.2514/6.2008-6317",
-    "id": "publication:doi:10.2514/6.2008-6317",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima--f6ydRqryjwC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Genetic Algorithm for Cooperative UAV Task Assignment and Path Optimization",
-    "venue": "AIAA Guidance, Navigation and Control Conference and Exhibit",
     "year": 2008
   },
   {
@@ -13682,99 +9108,6 @@
   },
   {
     "authors": [
-      "Vitaly Shaferman",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1115/esda2008-59590",
-    "date_precision": "month",
-    "doi": "10.1115/esda2008-59590",
-    "id": "publication:doi:10.1115/esda2008-59590",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-YFjsv_pBGBYC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Co-Evolution Genetic Algorithm for UAV Distributed Tracking in Urban Environments",
-    "venue": "Volume 1: Advanced Energy Systems; Advanced and Digital Manufacturing; Advanced Materials; Aerospace",
-    "year": 2008
-  },
-  {
-    "authors": [
-      "Steven J. Rasmussen",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1002/rnc.1257",
-    "date_precision": "month",
-    "doi": "10.1002/rnc.1257",
-    "id": "publication:doi:10.1002/rnc.1257",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-YsMSGLbcyi4C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Tree search algorithm for assigning cooperating UAVs to multiple tasks",
-    "venue": "International Journal of Robust and Nonlinear Control",
-    "year": 2008
-  },
-  {
-    "authors": [
-      "Gyorgy Hexner",
-      "Tal Shima",
-      "Haim Weiss"
-    ],
-    "canonical_url": "https://doi.org/10.1109/taes.2008.4516990",
-    "date_precision": "year",
-    "doi": "10.1109/taes.2008.4516990",
-    "id": "publication:doi:10.1109/taes.2008.4516990",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-M3ejUd6NZC8C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "LQC guidance law with bounded acceleration command",
-    "venue": "IEEE Transactions on Aerospace and Electronic Systems",
-    "year": 2008
-  },
-  {
-    "authors": [
       "Daniel Zelazo",
       "Amirreza Rahmani",
       "Mehran Mesbahi"
@@ -13803,99 +9136,6 @@
     ],
     "title": "Agreement via the Edge Laplacian",
     "venue": "46th IEEE Conference on Decision and Control",
-    "year": 2007
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "Oded M. Golan"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.27737",
-    "date_precision": "month",
-    "doi": "10.2514/1.27737",
-    "id": "publication:doi:10.2514/1.27737",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 9,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-Zph67rFs4hoC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Head Pursuit Guidance",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2007
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "Steven J. Rasmussen",
-      "Phillip Chandler"
-    ],
-    "canonical_url": "https://doi.org/10.1115/1.2764504",
-    "date_precision": "month",
-    "doi": "10.1115/1.2764504",
-    "id": "publication:doi:10.1115/1.2764504",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 9,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-zYLM7Y9cAGgC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "UAV Team Decision and Control Using Efficient Collaborative Estimation",
-    "venue": "Journal of Dynamic Systems, Measurement, and Control",
-    "year": 2007
-  },
-  {
-    "authors": [
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2007-6782",
-    "date_precision": "month",
-    "doi": "10.2514/6.2007-6782",
-    "id": "publication:doi:10.2514/6.2007-6782",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-4TOpqqG69KYC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Deviated Velocity Pursuit",
-    "venue": "AIAA Guidance, Navigation and Control Conference and Exhibit",
     "year": 2007
   },
   {
@@ -13933,748 +9173,6 @@
   },
   {
     "authors": [
-      "Gyorgy Hexner",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2007-6536",
-    "date_precision": "month",
-    "doi": "10.2514/6.2007-6536",
-    "id": "publication:doi:10.2514/6.2007-6536",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-35N4QoGY0k4C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Stochastic Optimal Guidance of Missiles with Nonlinear Dynamics",
-    "venue": "AIAA Guidance, Navigation and Control Conference and Exhibit",
-    "year": 2007
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "Steve Rasmussen",
-      "Dave Gross"
-    ],
-    "canonical_url": "https://doi.org/10.1109/tcst.2007.899154",
-    "date_precision": "month",
-    "doi": "10.1109/tcst.2007.899154",
-    "id": "publication:doi:10.1109/tcst.2007.899154",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 7,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-ufrVoPGSRksC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Assigning Micro UAVs to Task Tours in an Urban Terrain",
-    "venue": "IEEE Transactions on Control Systems Technology",
-    "year": 2007
-  },
-  {
-    "authors": [
-      "Moshe Idan",
-      "Tal Shima",
-      "Oded M. Golan"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.24953",
-    "date_precision": "month",
-    "doi": "10.2514/1.24953",
-    "id": "publication:doi:10.2514/1.24953",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 7,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-qjMakFHDy7sC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Integrated Sliding Mode Autopilot-Guidance for Dual-Control Missiles",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2007
-  },
-  {
-    "authors": [
-      "Gyorgy Hexner",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/taes.2007.357155",
-    "date_precision": "month",
-    "doi": "10.1109/taes.2007.357155",
-    "id": "publication:doi:10.1109/taes.2007.357155",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 1,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-qxL8FJ1GzNcC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Stochastic optimal control guidance law with bounded acceleration",
-    "venue": "IEEE Transactions on Aerospace and Electronic Systems",
-    "year": 2007
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "P Chandler",
-      "M Pachter"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3A9ZlFYXVOiuMC",
-    "date_precision": "year",
-    "id": "publication:sha256:0c25ac02a38e5c74bcbb",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-9ZlFYXVOiuMC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "incollection",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Decentralized estimation for cooperative phantom track generation",
-    "venue": "Cooperative Systems: Control and Optimization",
-    "year": 2007
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "O.M. Golan"
-    ],
-    "canonical_url": "https://doi.org/10.1109/taes.2007.4383577",
-    "date_precision": "year",
-    "doi": "10.1109/taes.2007.4383577",
-    "id": "publication:doi:10.1109/taes.2007.4383577",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-kNdYIx-mwKoC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Linear Quadratic Differential Games Guidance Law for Dual Controlled Missiles",
-    "venue": "IEEE Transactions on Aerospace and Electronic Systems",
-    "year": 2007
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "Steven J. Rasmussen",
-      "Andrew G. Sparks",
-      "Kevin M. Passino"
-    ],
-    "canonical_url": "https://doi.org/10.1016/j.cor.2005.02.039",
-    "date_precision": "month",
-    "doi": "10.1016/j.cor.2005.02.039",
-    "id": "publication:doi:10.1016/j.cor.2005.02.039",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 11,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-u-x6o8ySG0sC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Multiple task assignments for cooperating uninhabited aerial vehicles using genetic algorithms",
-    "venue": "Computers & Operations Research",
-    "year": 2006
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "Moshe Idan",
-      "Oded M. Golan"
-    ],
-    "canonical_url": "https://doi.org/10.2514/1.14951",
-    "date_precision": "month",
-    "doi": "10.2514/1.14951",
-    "id": "publication:doi:10.2514/1.14951",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 3,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-u5HHmVD_uO8C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Sliding-Mode Control for Integrated Missile Autopilot Guidance",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2006
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "O.M. Golan"
-    ],
-    "canonical_url": "https://doi.org/10.1109/tcst.2006.876642",
-    "date_precision": "year",
-    "doi": "10.1109/tcst.2006.876642",
-    "id": "publication:doi:10.1109/tcst.2006.876642",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-hqOjcs7Dif8C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Bounded differential games guidance law for dual-controlled missiles",
-    "venue": "IEEE Transactions on Control Systems Technology",
-    "year": 2006
-  },
-  {
-    "authors": [
-      "S.J. Rasmussen",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/acc.2006.1656541",
-    "date_precision": "year",
-    "doi": "10.1109/acc.2006.1656541",
-    "id": "publication:doi:10.1109/acc.2006.1656541",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-8k81kl-MbHgC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Branch and bound tree search for assigning cooperating UAVs to multiple tasks",
-    "venue": "Proceedings of the American Control Conference",
-    "year": 2006
-  },
-  {
-    "authors": [
-      "Zhipu Jin",
-      "Tal Shima",
-      "C.J. Schumacher"
-    ],
-    "canonical_url": "https://doi.org/10.1109/tro.2006.878793",
-    "date_precision": "year",
-    "doi": "10.1109/tro.2006.878793",
-    "id": "publication:doi:10.1109/tro.2006.878793",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-5nxA0vEk-isC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Optimal scheduling for refueling multiple autonomous aerial vehicles",
-    "venue": "IEEE Transactions on Robotics",
-    "year": 2006
-  },
-  {
-    "authors": [
-      "Z Jin",
-      "Tal Shima",
-      "CJ Schumacher"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3A7PzlFSSx8tAC",
-    "date_precision": "year",
-    "id": "publication:sha256:90c00d83a13b08535fb6",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-7PzlFSSx8tAC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Scheduling and sequence reshuffle for autonomous aerial refueling of multiple UAVs",
-    "venue": "2006 American Control Conference",
-    "year": 2006
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "Corey Schumacher"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2005-5829",
-    "date_precision": "month",
-    "doi": "10.2514/6.2005-5829",
-    "id": "publication:doi:10.2514/6.2005-5829",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-Tyk-4Ss8FVUC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Assignment of Cooperating UAVs to Simultaneous Tasks Using Genetic Algorithms",
-    "venue": "AIAA Guidance, Navigation, and Control Conference and Exhibit",
-    "year": 2005
-  },
-  {
-    "authors": [
-      "Oded Golan",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2005-5965",
-    "date_precision": "month",
-    "doi": "10.2514/6.2005-5965",
-    "id": "publication:doi:10.2514/6.2005-5965",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-YOwf2qJgpHMC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Precursor Interceptor Guidance Using Sliding Mode Approach",
-    "venue": "AIAA Guidance, Navigation, and Control Conference and Exhibit",
-    "year": 2005
-  },
-  {
-    "authors": [
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1007/s10957-005-5495-3",
-    "date_precision": "year",
-    "doi": "10.1007/s10957-005-5495-3",
-    "id": "publication:doi:10.1007/s10957-005-5495-3",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-KlAtU1dfN6UC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Capture Conditions in a Pursuit-Evasion Game between Players with Biproper Dynamics1",
-    "venue": "Journal of Optimization Theory and Applications",
-    "year": 2005
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "OM Golan"
-    ],
-    "canonical_url": "https://doi.org/10.1243/095441005x7249",
-    "date_precision": "year",
-    "doi": "10.1243/095441005x7249",
-    "id": "publication:doi:10.1243/095441005x7249",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-ZeXyd9-uunAC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "End-game guidance laws for dual-control missiles",
-    "venue": "Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering",
-    "year": 2005
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "S.J. Rasmussen",
-      "A.G. Sparks"
-    ],
-    "canonical_url": "https://doi.org/10.1109/acc.2005.1470429",
-    "date_precision": "year",
-    "doi": "10.1109/acc.2005.1470429",
-    "id": "publication:doi:10.1109/acc.2005.1470429",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-IjCSPb-OGe4C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "UAV cooperative multiple task assignments using genetic algorithms",
-    "venue": "Proceedings of the American Control Conference",
-    "year": 2005
-  },
-  {
-    "authors": [
-      "Oded Golan",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2004-4885",
-    "date_precision": "month",
-    "doi": "10.2514/6.2004-4885",
-    "id": "publication:doi:10.2514/6.2004-4885",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-Se3iqnhoufwC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Head Pursuit Guidance for Hypervelocity Interception",
-    "venue": "AIAA Guidance, Navigation, and Control Conference and Exhibit",
-    "year": 2004
-  },
-  {
-    "authors": [
-      "S.J. Rasmussen",
-      "Tal Shima",
-      "J.W. Mitchell",
-      "A.G. Sparks",
-      "P. Chandler"
-    ],
-    "canonical_url": "https://doi.org/10.1109/cdc.2004.1428908",
-    "date_precision": "year",
-    "doi": "10.1109/cdc.2004.1428908",
-    "id": "publication:doi:10.1109/cdc.2004.1428908",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-3fE2CSJIrl8C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "State-space search for improved autonomous UAVs assignment algorithm",
-    "venue": "IEEE Conference on Decision and Control (CDC)",
-    "year": 2004
-  },
-  {
-    "authors": [
-      "SJ Rasmussen",
-      "JW Mitchell",
-      "AG Sparks",
-      "Tal Shima",
-      "PR Chandler"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3ANhqRSupF_l8C",
-    "date_precision": "year",
-    "id": "publication:sha256:e6e43eceeaac83acaec7",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-NhqRSupF_l8C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Use of state-space search to improve the performance of assignment algorithms for autonomous UAVs",
-    "venue": "Proc. IEEE Conference on Decision and Control",
-    "year": 2004
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "Oded Golan"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2003-5652",
-    "date_precision": "month",
-    "doi": "10.2514/6.2003-5652",
-    "id": "publication:doi:10.2514/6.2003-5652",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-M3NEmzRMIkIC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Implementation of Guidance Laws in Missiles with Dual Control Systems",
-    "venue": "AIAA Guidance, Navigation, and Control Conference and Exhibit",
-    "year": 2003
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "Josef Shinar",
-      "Haim Weiss"
-    ],
-    "canonical_url": "https://doi.org/10.2514/2.5046",
-    "date_precision": "month",
-    "doi": "10.2514/2.5046",
-    "id": "publication:doi:10.2514/2.5046",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 3,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-WF5omc3nYNoC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "New Interceptor Guidance Law Integrating Time-Varying and Estimation-Delay Models",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2003
-  },
-  {
-    "authors": [
-      "G Hexner",
-      "Tal Shima",
-      "H Weiss"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3AiH-uZ7U-co4C",
-    "date_precision": "year",
-    "id": "publication:sha256:a7756e858734126b94ab",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-iH-uZ7U-co4C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "An LQG guidance law with bounded acceleration command",
-    "venue": "42nd IEEE Conference on Decision and Control",
-    "year": 2003
-  },
-  {
-    "authors": [
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.1109/cdc.2003.1272504",
-    "date_precision": "year",
-    "doi": "10.1109/cdc.2003.1272504",
-    "id": "publication:doi:10.1109/cdc.2003.1272504",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-TQgYirikUcIC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Capture zones in a pursuit-evasion game",
-    "venue": "42nd IEEE Conference on Decision and Control",
-    "year": 2003
-  },
-  {
-    "authors": [
       "Daniel Zelazo"
     ],
     "canonical_url": "https://doi.org/10.1109/icosp.2002.1180979",
@@ -14702,309 +9200,5 @@
     "title": "Boundary Filter Design for Biorthogonal Filter Banks",
     "venue": "6th International Conference on Signal Processing",
     "year": 2002
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "Oded Golan"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.2002-4841",
-    "date_precision": "month",
-    "doi": "10.2514/6.2002-4841",
-    "id": "publication:doi:10.2514/6.2002-4841",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-k_IJM867U9cC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Linear Quadratic Guidance Laws for Missiles Having Dual Control Systems",
-    "venue": "AIAA Guidance, Navigation, and Control Conference and Exhibit",
-    "year": 2002
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "Yaakov Oshman",
-      "Josef Shinar"
-    ],
-    "canonical_url": "https://doi.org/10.2514/2.4961",
-    "date_precision": "month",
-    "doi": "10.2514/2.4961",
-    "id": "publication:doi:10.2514/2.4961",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 7,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-Y0pCki6q_DkC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Efficient Multiple Model Adaptive Estimation in Ballistic Missile Interception Scenarios",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2002
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "Josef Shinar"
-    ],
-    "canonical_url": "https://doi.org/10.2514/2.4927",
-    "date_precision": "month",
-    "doi": "10.2514/2.4927",
-    "id": "publication:doi:10.2514/2.4927",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 5,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-d1gkVwhDpl0C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Time-Varying Linear Pursuit-Evasion Game Models with Bounded Controls",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2002
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "H Weiss"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3ARGFaLdJalmkC",
-    "date_precision": "year",
-    "id": "publication:sha256:c292799be2cd74b2498e",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-RGFaLdJalmkC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Differential game guidance considering interceptor’s direct lift and range dependent estimation delay",
-    "venue": "Proceedings of the 41st IEEE Conference on Decision and Control",
-    "year": 2002
-  },
-  {
-    "authors": [
-      "J. Shinar",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/2.4960",
-    "date_precision": "year",
-    "doi": "10.2514/2.4960",
-    "id": "publication:doi:10.2514/2.4960",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-2osOgNQ5qMEC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Nonorthodox Guidance Law Development Approach for Intercepting Maneuvering Targets",
-    "venue": "Journal of Guidance, Control, and Dynamics",
-    "year": 2002
-  },
-  {
-    "authors": [
-      "JOSEF SHINAR",
-      "Tal Shima",
-      "VALERY Y. GLIZER"
-    ],
-    "canonical_url": "https://doi.org/10.1142/s0219198900000160",
-    "date_precision": "month",
-    "doi": "10.1142/s0219198900000160",
-    "id": "publication:doi:10.1142/s0219198900000160",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 6,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-r0BpntZqJG4C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "article",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "ON THE COMPENSATION OF IMPERFECT INFORMATION IN DYNAMIC GAMES",
-    "venue": "International Game Theory Review",
-    "year": 2000
-  },
-  {
-    "authors": [
-      "J Shinar",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3AhFOr9nPyWt4C",
-    "date_precision": "year",
-    "id": "publication:sha256:af203084c367195d0547",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-hFOr9nPyWt4C",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "Guidance law evaluation in highly nonlinear scenarios-Comparison to linear analysis",
-    "venue": "Guidance, Navigation, and Control Conference and Exhibit",
-    "year": 1999
-  },
-  {
-    "authors": [
-      "Tal Shima",
-      "J Shinar"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3AR3hNpaxXUhUC",
-    "date_precision": "year",
-    "id": "publication:sha256:aa901c6b283d8a1f48d0",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-R3hNpaxXUhUC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "On the extension of linear pursuit-evasion game models applied for interception analysis",
-    "venue": "39th Israel Annual Conference on Aerospace Sciences",
-    "year": 1999
-  },
-  {
-    "authors": [
-      "Josef Shinar",
-      "Alexei Kebke",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://doi.org/10.2514/6.1998-4303",
-    "date_precision": "month",
-    "doi": "10.2514/6.1998-4303",
-    "id": "publication:doi:10.2514/6.1998-4303",
-    "lab_ids": [
-      "casy"
-    ],
-    "month": 8,
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-MXK_kJrjxJIC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "On the validity of linearized analysis in the interception of reentry vehicles",
-    "venue": "Guidance, Navigation, and Control Conference and Exhibit",
-    "year": 1998
-  },
-  {
-    "authors": [
-      "J Shinar",
-      "Tal Shima"
-    ],
-    "canonical_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=pp_nzaUAAAAJ&citation_for_view=pp_nzaUAAAAJ%3AULOm3_A8WrAC",
-    "date_precision": "year",
-    "id": "publication:sha256:e8cb10573060365466ea",
-    "lab_ids": [
-      "casy"
-    ],
-    "provenance": [
-      {
-        "lab_id": "casy",
-        "repository": "pfcl-technion/pfcl-technion.github.io",
-        "revision": "f0ac98270e12dffb4e306c225c46bfdd8e20c453",
-        "source_key": "shima-ULOm3_A8WrAC",
-        "source_name": "Tal Shima on Google Scholar",
-        "source_path": "_bibliography/TalShima.bib"
-      }
-    ],
-    "publication_type": "inproceedings",
-    "source_names": [
-      "Tal Shima on Google Scholar"
-    ],
-    "title": "A game theoretical interceptor guidance law for ballistic missile defence",
-    "venue": "Proceedings of 35th IEEE Conference on Decision and Control",
-    "year": 1996
   }
 ]
