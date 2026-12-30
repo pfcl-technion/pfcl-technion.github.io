@@ -68,11 +68,19 @@
       <p>{{ include.lab.summary }}</p>
     </div>
 
-    {% if include.lab.website %}
+    {% assign publication_source = site.data.external_sources.sources[include.lab.slug] %}
+    {% if include.lab.website or include.lab.scholar_profile %}
       <div class="pfcl-lab-footer">
-        <a href="{{ include.lab.website }}" target="_blank" rel="noopener noreferrer" class="button is-small is-primary is-outlined">
-          Visit website &rarr;
-        </a>
+        {% if include.lab.website %}
+          <a href="{{ include.lab.website }}" target="_blank" rel="noopener noreferrer" class="button is-small is-primary is-outlined">
+            Visit website &rarr;
+          </a>
+        {% endif %}
+        {% if include.lab.scholar_profile and publication_source.publications_url %}
+          <a href="{{ publication_source.publications_url | escape }}" class="button is-small is-primary is-outlined">
+            {{ include.lab.leader_names | first | escape }} on Google Scholar
+          </a>
+        {% endif %}
       </div>
     {% endif %}
   </div>

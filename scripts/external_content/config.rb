@@ -119,6 +119,8 @@ module PFCL
 
       def fetch(id)
         @sources.fetch(id.to_s) do
+        return yield if block_given?
+
           raise KeyError, "unknown external source '#{id}'"
         end
       end
