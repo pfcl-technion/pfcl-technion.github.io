@@ -31,14 +31,21 @@ permalink: /publications/
                   Research groups:
                   {% for lab_id in publication.lab_ids %}
                     {% assign lab = site.labs | where: 'slug', lab_id | first %}
-                    <span>{{ lab.short_name | default: lab.title | default: lab_id | escape }}</span>{% unless forloop.last %}, {% endunless %}
+                    <strong>{{ lab.short_name | default: lab.title | default: lab_id | escape }}</strong>{% unless forloop.last %}, {% endunless %}
                   {% endfor %}
                 </span>
                 <span aria-hidden="true"> · </span>
                 <span class="pfcl-publication-sources">
                   Source{% if publication.source_names.size > 1 %}s{% endif %}:
                   {% for source_name in publication.source_names %}
-                    <span>{{ source_name | escape }}</span>{% unless forloop.last %}, {% endunless %}
+                    {%- assign attribution = publication.provenance | where: 'source_name', source_name | first -%}
+                    {%- assign source = site.data.external_sources.sources[attribution.lab_id] -%}
+                    {%- if source.publication_source_label and source.publications_url -%}
+                      <a href="{{ source.publications_url | escape }}">{{ source.publication_source_label | escape }}</a>
+                    {%- else -%}
+                      <span>{{ source_name | escape }}</span>
+                    {%- endif -%}
+                    {%- unless forloop.last %}, {% endunless %}
                   {% endfor %}
                 </span>
               </p>
