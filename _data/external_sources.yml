@@ -26,3 +26,11 @@ sources:
       news: _news
       publications: _bibliography/DZ_Complete.bib
     legacy_project_slugs: {}
+  casy:
+    lab_id: casy
+    source_name: Tal Shima on Google Scholar
+    repository: pfcl-technion/pfcl-technion.github.io
+    site_url: https://casy.technion.ac.il/
+    publications_url: "https://scholar.google.com/citations?hl=en&user=pp_nzaUAAAAJ&view_op=list_works&sortby=pubdate"
+    paths:
+      publications: _bibliography/TalShima.bib

@@ -60,6 +60,16 @@ module PFCL
             warn_io: warnings
           )
         ]
+        if (casy = config.fetch("casy") { nil })
+          root = File.expand_path("..", File.dirname(@config_path))
+          publication_adapters << PublicationAdapter.new(
+            source: casy,
+            root: root,
+            revision: revision_for("casy", root),
+            as_of: @as_of,
+            warn_io: warnings
+          )
+        end
         publications = PublicationCatalog.merge(publication_adapters.map(&:records))
         catalog = Catalog.new(
           source_updates: source_updates,
@@ -109,7 +119,7 @@ module PFCL
       end
 
       def git_revision(root)
-        stdout, stderr, status = Open3.capture3("git", "-C", root, "rev-parse", "HEAD")
+        stdout, stderr, status = Open3.capture3("git", "-c", "safe.directory=#{root}", "-C", root, "rev-parse", "HEAD")
         return stdout.strip if status.success?
 
         raise SourceError, "cannot resolve source revision for #{root}: #{stderr.strip}"
